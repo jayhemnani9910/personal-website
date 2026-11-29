@@ -37,6 +37,14 @@
       "broken": "On a Monday, the weekly overview showed last week as this week, every older week a week late, and that day's expenses nowhere.",
       "changed": "The week now starts on the current Monday, counting today when today is a Monday.",
       "matters": "People checking their spending at the start of the week see the right totals."
+    },
+    {
+      "number": 1247,
+      "merged": "2026-11-29",
+      "title": "Re-importing a recipe with overwrite on no longer fails",
+      "broken": "Importing a household export with \"overwrite existing recipes\" crashed with a server error when a recipe already existed, and nothing after it was imported.",
+      "changed": "Overwriting a recipe now replaces its ingredients and tags the same way editing a recipe does.",
+      "matters": "People moving or restoring a household can import it again without the import stopping halfway."
     }
   ]
 }
