@@ -1107,6 +1107,8 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "slhck/ffmpeg-normalize", number: "#328", href: "https://github.com/slhck/ffmpeg-normalize/pull/328" },
   { repo: "dorny/test-reporter", number: "#870", href: "https://github.com/dorny/test-reporter/pull/870" },
   { repo: "matthart1983/netwatch-sdk", number: "#2", href: "https://github.com/matthart1983/netwatch-sdk/pull/2" },
+  { repo: "TomBursch/kitchenowl", number: "#1247", href: "https://github.com/TomBursch/kitchenowl/pull/1247" },
+  { repo: "dorny/test-reporter", number: "#871", href: "https://github.com/dorny/test-reporter/pull/871" },
 ];
 
 /**

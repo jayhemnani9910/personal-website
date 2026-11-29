@@ -10,6 +10,14 @@
       "broken": "When go test stopped a test for running too long, the report step crashed and produced no report at all.",
       "changed": "Tests stopped this way are now reported as failed.",
       "matters": "A slow test no longer hides every other result."
+    },
+    {
+      "number": 871,
+      "merged": "2026-11-29",
+      "title": "Go packages that fail to build are reported as failures",
+      "broken": "A Go package that did not compile, or crashed before its tests ran, was left out of the report, so the check showed green.",
+      "changed": "Such a package now shows as a failed test with the build output as its message.",
+      "matters": "A broken build can no longer pass a pull request's checks."
     }
   ]
 }
