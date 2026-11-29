@@ -4,12 +4,30 @@
   "stars": 1542,
   "prs": [
     {
+      "number": 327,
+      "merged": "2026-11-28",
+      "title": "MKV output keeps subtitle fonts",
+      "broken": "Normalizing an MKV file dropped its attachments, such as the fonts styled subtitles need, so subtitles showed in the wrong font.",
+      "changed": "Attachments are now copied into the output.",
+      "matters": "Normalized videos look the same as the originals.",
+      "top": true
+    },
+    {
+      "number": 328,
+      "merged": "2026-11-28",
+      "title": "The default audio track stays the default",
+      "broken": "After normalizing a file with several audio tracks, the output played a different track by default than the original did.",
+      "changed": "The input default track is now kept as the default.",
+      "matters": "Players start with the same language or commentary track as before."
+    },
+    {
       "number": 324,
       "merged": "2026-11-16",
       "title": "Files fixed in place keep their permissions",
       "broken": "Normalizing a file in place left it readable only by its owner, so media servers and shared folders could no longer open it.",
       "changed": "The new file now gets the same permissions as the original.",
-      "matters": "People can normalize a music library in place without breaking their media server."
+      "matters": "People can normalize a music library in place without breaking their media server.",
+      "top": true
     },
     {
       "number": 325,
@@ -17,7 +35,8 @@
       "title": "FLAC files keep their cover art",
       "broken": "Normalizing the volume of a FLAC song threw away its album cover, with a warning that FLAC cannot hold pictures, which is not true.",
       "changed": "Cover pictures are now kept when the output is FLAC. Real video tracks are still left out, as before.",
-      "matters": "Music libraries keep their album art after normalizing."
+      "matters": "Music libraries keep their album art after normalizing.",
+      "top": true
     }
   ]
 }

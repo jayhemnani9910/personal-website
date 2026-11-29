@@ -1,0 +1,15 @@
+{
+  "repo": "rubyzip/rubyzip",
+  "about": "The standard Ruby library for reading and writing zip files.",
+  "stars": 1435,
+  "prs": [
+    {
+      "number": 694,
+      "merged": "2026-11-28",
+      "title": "Read-only folders in zips extract fully",
+      "broken": "Extracting a zip with a read-only folder failed with \"permission denied\", because the folder was locked before its files were written.",
+      "changed": "Folder permissions and times are now set after their contents are extracted.",
+      "matters": "Archives that unzip handles also extract fully from Ruby."
+    }
+  ]
+}

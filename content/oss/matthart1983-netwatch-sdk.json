@@ -1,0 +1,15 @@
+{
+  "repo": "matthart1983/netwatch-sdk",
+  "about": "Shared code that collects system data for NetWatch and syswatch.",
+  "stars": 0,
+  "prs": [
+    {
+      "number": 2,
+      "merged": "2026-11-29",
+      "title": "Disk activity is no longer counted twice",
+      "broken": "On Linux, disk reads and writes were added up for each disk and again for its partitions, so the disk panel showed about twice the real activity.",
+      "changed": "Partitions of a listed disk are now skipped.",
+      "matters": "Disk activity shown in syswatch matches what the system really does."
+    }
+  ]
+}

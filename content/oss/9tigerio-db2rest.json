@@ -4,6 +4,14 @@
   "stars": 473,
   "prs": [
     {
+      "number": 993,
+      "merged": "2026-11-28",
+      "title": "Dates, times and IDs save correctly on PostgreSQL",
+      "broken": "On PostgreSQL, inserting or updating a row with a date, time or UUID column failed, because the values were sent as plain text.",
+      "changed": "Those values are now converted to the right column type before saving.",
+      "matters": "Apps using the REST API can write dates and IDs without errors."
+    },
+    {
       "number": 977,
       "merged": "2026-11-23",
       "title": "Filters on decimal columns work on PostgreSQL",

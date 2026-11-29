@@ -4,6 +4,14 @@
   "stars": 3435,
   "prs": [
     {
+      "number": 607,
+      "merged": "2026-11-28",
+      "title": "Patch files show no fake deleted line",
+      "broken": "Every patch made by git format-patch, or downloaded from GitHub, showed a made-up deleted line at the end of its last file.",
+      "changed": "The reader now stops at the line counts the patch gives.",
+      "matters": "Patch files display exactly the changes they contain."
+    },
+    {
       "number": 601,
       "merged": "2026-11-27",
       "title": "Non-English file names show properly",

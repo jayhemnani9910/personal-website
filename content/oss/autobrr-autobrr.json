@@ -4,6 +4,14 @@
   "stars": 3217,
   "prs": [
     {
+      "number": 2864,
+      "merged": "2026-11-28",
+      "title": "\"All\" except-tags filters work as written",
+      "broken": "A filter set to reject releases having all of some tags rejected releases that had only one of them.",
+      "changed": "Releases are now rejected only when every listed tag is present.",
+      "matters": "Downloads that should pass the filter are no longer silently skipped."
+    },
+    {
       "number": 2842,
       "merged": "2026-11-19",
       "title": "Freeleech filters check every range in the list",

@@ -4,12 +4,30 @@
   "stars": 35,
   "prs": [
     {
+      "number": 278,
+      "merged": "2026-11-28",
+      "title": "Backups keep transaction tags",
+      "broken": "A backup left out which transactions carry which tags, so after a restore every tag existed but no transaction had any, and tag reports came back empty.",
+      "changed": "Backups now include those links, and restore puts them back on the right transactions.",
+      "matters": "Restoring a backup brings back tagged history, not just the tag names.",
+      "top": true
+    },
+    {
+      "number": 279,
+      "merged": "2026-11-28",
+      "title": "Editing a transaction keeps other years intact",
+      "broken": "Changing a transaction rebuilt balance history from its month, but also wiped the same months in every other year, so balances jumped to wrong values.",
+      "changed": "Only the months after the change, in the right years, are rebuilt now.",
+      "matters": "Account balances stay right after adding or editing transactions."
+    },
+    {
       "number": 273,
       "merged": "2026-11-07",
       "title": "Expenses late on the last day of a month now count in the budget",
       "broken": "The Essential total stopped at the very start of the last day of the month, so an expense dated later that day was missed.",
       "changed": "The range now runs to the end of that day.",
-      "matters": "Budget totals match what was actually spent."
+      "matters": "Budget totals match what was actually spent.",
+      "top": true
     },
     {
       "number": 274,
@@ -17,7 +35,8 @@
       "title": "Transactions late on December 31 now count in that year",
       "broken": "Yearly amounts by category, entity and tag stopped at the start of December 31, leaving out anything dated later that day.",
       "changed": "All three now run to the end of the day.",
-      "matters": "Year-by-year reports no longer come up short."
+      "matters": "Year-by-year reports no longer come up short.",
+      "top": true
     }
   ]
 }

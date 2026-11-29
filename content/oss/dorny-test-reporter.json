@@ -1,0 +1,15 @@
+{
+  "repo": "dorny/test-reporter",
+  "about": "A GitHub Action that shows test results from many test tools right in GitHub.",
+  "stars": 1187,
+  "prs": [
+    {
+      "number": 870,
+      "merged": "2026-11-29",
+      "title": "Go test timeouts show up as failures",
+      "broken": "When go test stopped a test for running too long, the report step crashed and produced no report at all.",
+      "changed": "Tests stopped this way are now reported as failed.",
+      "matters": "A slow test no longer hides every other result."
+    }
+  ]
+}
