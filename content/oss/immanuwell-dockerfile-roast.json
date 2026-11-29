@@ -1,0 +1,23 @@
+{
+  "repo": "immanuwell/dockerfile-roast",
+  "about": "An opinionated linter for Dockerfiles that points out mistakes and bad habits.",
+  "stars": 1149,
+  "prs": [
+    {
+      "number": 63,
+      "merged": "2026-11-28",
+      "title": "Shell tests in RUN are no longer called bad JSON",
+      "broken": "A RUN line starting with a shell test like [ \"$x\" = y ] was reported as invalid JSON, though Docker builds it fine.",
+      "changed": "Such lines are now read as shell commands, the way Docker reads them.",
+      "matters": "Valid Dockerfiles pass the linter without false errors."
+    },
+    {
+      "number": 64,
+      "merged": "2026-11-28",
+      "title": ".dockerignore rules match like Docker",
+      "broken": "The linter said some copied files were excluded by .dockerignore when Docker in fact includes them, such as files in an allowed folder.",
+      "changed": "Ignore patterns are now matched the way Docker matches them.",
+      "matters": "Builds that work are no longer flagged as broken."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "howeyc/ledger",
+  "about": "A command line program for double-entry accounting with plain text files.",
+  "stars": 504,
+  "prs": [
+    {
+      "number": 73,
+      "merged": "2026-11-28",
+      "title": "Bank imports book money the right way round",
+      "broken": "Importing a bank OFX or QFX file booked every transaction with the wrong sign, so deposits lowered the account and purchases raised it.",
+      "changed": "Amounts are now booked on the imported account with their real sign.",
+      "matters": "Imported bank statements match the real balance."
+    },
+    {
+      "number": 75,
+      "merged": "2026-11-28",
+      "title": "Import says unknown when it cannot tell",
+      "broken": "When guessing the account for an imported payment, a close second choice was never noticed, so it confidently picked an account that could easily be wrong.",
+      "changed": "The best guess is now compared with the real runner-up.",
+      "matters": "Unclear payments are left for the user to choose, instead of booked wrongly."
+    }
+  ]
+}

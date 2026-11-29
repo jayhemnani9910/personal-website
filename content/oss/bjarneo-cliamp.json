@@ -4,6 +4,14 @@
   "stars": 4509,
   "prs": [
     {
+      "number": 752,
+      "merged": "2026-11-28",
+      "title": "Online playlists play their relative entries",
+      "broken": "Songs listed by a relative name in an online playlist were looked for on the local disk, so they failed to play or played the wrong file.",
+      "changed": "Those entries are now resolved against the playlist web address.",
+      "matters": "Internet radio and shared playlists play every track they list."
+    },
+    {
       "number": 643,
       "merged": "2026-10-22",
       "title": "Playlists with file:// links now play",

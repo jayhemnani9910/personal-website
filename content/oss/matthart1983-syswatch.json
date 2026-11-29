@@ -1,0 +1,15 @@
+{
+  "repo": "matthart1983/syswatch",
+  "about": "A terminal tool for checking system resource use on macOS and Linux.",
+  "stars": 947,
+  "prs": [
+    {
+      "number": 49,
+      "merged": "2026-11-28",
+      "title": "Snapshots show real CPU and I/O use",
+      "broken": "The snapshot command always reported 0% CPU and zero disk and network rates, whatever the machine was doing.",
+      "changed": "It now takes a second sample, so the rates have something to compare against.",
+      "matters": "Quick snapshots and scripts using them show real numbers."
+    }
+  ]
+}

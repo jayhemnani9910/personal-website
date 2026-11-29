@@ -1,0 +1,15 @@
+{
+  "repo": "netalertx/NetAlertX",
+  "about": "A self-hosted tool that watches your network and alerts you about new or missing devices.",
+  "stars": 7469,
+  "prs": [
+    {
+      "number": 1892,
+      "merged": "2026-11-28",
+      "title": "CSV backups write empty values, not \"None\"",
+      "broken": "The CSV backup wrote the word \"None\" for empty fields, so restoring it filled devices with that text.",
+      "changed": "Empty fields are now written as empty, and zero values stay zero.",
+      "matters": "Restoring a backup gives back the same device data."
+    }
+  ]
+}

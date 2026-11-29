@@ -1,0 +1,15 @@
+{
+  "repo": "janeczku/calibre-web",
+  "about": "A web app for browsing, reading and downloading ebooks from a Calibre library.",
+  "stars": 18632,
+  "prs": [
+    {
+      "number": 3758,
+      "merged": "2026-11-28",
+      "title": "EPUB 3 books get their ISBN",
+      "broken": "Uploading an EPUB 3 book saved its ISBN under an internal label instead of \"isbn\", so ISBN links and lookups did not work.",
+      "changed": "The identifier type is now read from the value itself.",
+      "matters": "Uploaded books link to their ISBN and can be looked up."
+    }
+  ]
+}
