@@ -10,6 +10,14 @@
       "broken": "The checker flagged a permission even on the line that removes it. Apps that stripped risky permissions were still marked blocked.",
       "changed": "I made four permission checks read each manifest entry and skip ones marked for removal.",
       "matters": "Apps that drop risky permissions pass instead of being blocked by mistake."
+    },
+    {
+      "number": 2458,
+      "merged": "2026-11-30",
+      "title": "A URL helper no longer looks like an outside payment system",
+      "broken": "The checker blocked any app whose dependencies included a small Braintree URL helper, which many diagram and markdown tools pull in, as if the app took payments outside the store.",
+      "changed": "I made the two payment checks look for Braintree's real payment libraries instead of any mention of the name.",
+      "matters": "Apps that only render diagrams or markdown pass instead of being blocked, without turning the check off."
     }
   ]
 }
