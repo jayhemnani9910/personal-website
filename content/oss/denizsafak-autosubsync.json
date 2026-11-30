@@ -53,6 +53,14 @@
       "broken": "MicroDVD subtitle files came out with every time 2.5 to 4 times too small, and the frame rate line showed up as a subtitle.",
       "changed": "The numbers are now read as frame numbers, using the frame rate given in the file.",
       "matters": "MicroDVD subtitles line up with the video."
+    },
+    {
+      "number": 113,
+      "merged": "2026-11-30",
+      "title": "Shifting MicroDVD subtitles moves them",
+      "broken": "Shifting a MicroDVD subtitle file by hand reported success but wrote the file back unchanged.",
+      "changed": "Each line is now moved by the right number of frames, using the frame rate given in the file.",
+      "matters": "Manual timing fixes work for MicroDVD subtitles too."
     }
   ]
 }

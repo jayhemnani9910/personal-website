@@ -1125,6 +1125,16 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "grokability/snipe-it", number: "#20172", href: "https://github.com/grokability/snipe-it/pull/20172" },
   { repo: "johannesboyne/gofakes3", number: "#132", href: "https://github.com/johannesboyne/gofakes3/pull/132" },
   { repo: "johannesboyne/gofakes3", number: "#133", href: "https://github.com/johannesboyne/gofakes3/pull/133" },
+  { repo: "RARgames/4gaBoards", number: "#1184", href: "https://github.com/RARgames/4gaBoards/pull/1184" },
+  { repo: "cachethq/core", number: "#503", href: "https://github.com/cachethq/core/pull/503" },
+  { repo: "databacker/mysql-backup", number: "#559", href: "https://github.com/databacker/mysql-backup/pull/559" },
+  { repo: "databacker/mysql-backup", number: "#560", href: "https://github.com/databacker/mysql-backup/pull/560" },
+  { repo: "dbcli/mycli", number: "#2485", href: "https://github.com/dbcli/mycli/pull/2485" },
+  { repo: "denizsafak/AutoSubSync", number: "#113", href: "https://github.com/denizsafak/AutoSubSync/pull/113" },
+  { repo: "dutchcoders/transfer.sh", number: "#688", href: "https://github.com/dutchcoders/transfer.sh/pull/688" },
+  { repo: "karimz1/imgcompress", number: "#1073", href: "https://github.com/karimz1/imgcompress/pull/1073" },
+  { repo: "radareorg/radare2", number: "#27613", href: "https://github.com/radareorg/radare2/pull/27613" },
+  { repo: "skatkov/devtui", number: "#261", href: "https://github.com/skatkov/devtui/pull/261" },
 ];
 
 /**

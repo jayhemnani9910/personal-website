@@ -45,6 +45,22 @@
       "broken": "A table with a very large unsigned number broke the backup. Sometimes it failed, and sometimes it reported success with most of the table missing.",
       "changed": "These numbers are read correctly, and a row that cannot be read now fails the backup instead of being skipped.",
       "matters": "A backup that says it worked holds the whole table."
+    },
+    {
+      "number": 559,
+      "merged": "2026-11-30",
+      "title": "Created and updated times survive a backup on MySQL 8",
+      "broken": "On MySQL 8, columns that default to the current time were left out of the dump, so a restore set every row's created and updated time to the restore time.",
+      "changed": "Only real computed columns are skipped now. Columns with a time default are backed up like any other.",
+      "matters": "Restored rows keep their original timestamps."
+    },
+    {
+      "number": 560,
+      "merged": "2026-11-30",
+      "title": "Restoring a backup under a new database name works",
+      "broken": "Restoring a backup into a database with a different name failed every time with an unknown database error, because the database was still created under the old name.",
+      "changed": "Comment lines before each statement are now skipped, so the create step gets the new name as documented.",
+      "matters": "Backups can be restored into a copy of the database, for testing or recovery."
     }
   ]
 }

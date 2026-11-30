@@ -533,6 +533,14 @@
       "broken": "Some sized arm64 loads and stores, and loads into float registers, quietly became a different instruction, with no error.",
       "changed": "I made the assembler read the size from the instruction name and refuse register types it cannot encode.",
       "matters": "Patched arm64 code does what was written, or fails loudly."
+    },
+    {
+      "number": 27613,
+      "merged": "2026-11-30",
+      "title": "The RISC-V assembler handles everyday instructions",
+      "broken": "The built-in RISC-V assembler refused most common instructions, such as add, branches, jumps, return and system calls, so most RISC-V code could not be patched.",
+      "changed": "These instructions now assemble to the same bytes the standard GNU assembler writes, with branch targets worked out from the current address.",
+      "matters": "RISC-V programs can be patched in place like other architectures."
     }
   ]
 }
