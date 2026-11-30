@@ -37,6 +37,14 @@
       "changed": "Each trigger is now written with the timing it really has.",
       "matters": "Databases that use triggers restore and keep working as before.",
       "top": true
+    },
+    {
+      "number": 558,
+      "merged": "2026-11-30",
+      "title": "Backups no longer stop at very large unsigned numbers",
+      "broken": "A table with a very large unsigned number broke the backup. Sometimes it failed, and sometimes it reported success with most of the table missing.",
+      "changed": "These numbers are read correctly, and a row that cannot be read now fails the backup instead of being skipped.",
+      "matters": "A backup that says it worked holds the whole table."
     }
   ]
 }

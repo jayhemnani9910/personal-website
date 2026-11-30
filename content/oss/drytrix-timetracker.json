@@ -77,6 +77,14 @@
       "broken": "Restoring the JSON backup the same page creates said \"Backup restored successfully\" but wrote nothing, so a user moving servers or undoing a bad import thought their data was back.",
       "changed": "A JSON backup is now refused with a clear message that points to restoring a ZIP backup from the admin page.",
       "matters": "People are no longer told their data came back when it did not."
+    },
+    {
+      "number": 1008,
+      "merged": "2026-11-30",
+      "title": "Imported time entries keep their local clock times",
+      "broken": "Entries imported from Toggl, or from a CSV with UTC times, were stored at their UTC clock time. A 09:00 entry in Rome showed as 07:00, and evening entries in the Americas moved to the previous day.",
+      "changed": "Imported times are now converted to the app's timezone first, as the calendar integrations already did.",
+      "matters": "Reports, timesheets and invoices for a date range pick up the right imported entries."
     }
   ]
 }

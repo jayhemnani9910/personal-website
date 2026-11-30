@@ -1,0 +1,15 @@
+{
+  "repo": "antvis/X6",
+  "about": "A JavaScript library for drawing diagrams and flowcharts in the browser.",
+  "stars": 6776,
+  "prs": [
+    {
+      "number": 5124,
+      "merged": "2026-11-30",
+      "title": "X6 installs with everything it needs to build",
+      "broken": "The published package used a small helper library but did not list it as needed. A new project with only X6 failed to build in esbuild, Vite and pnpm with dozens of errors.",
+      "changed": "The helper library is now listed as a normal dependency, so it installs with X6.",
+      "matters": "New projects build on the first try without hunting for a missing package."
+    }
+  ]
+}

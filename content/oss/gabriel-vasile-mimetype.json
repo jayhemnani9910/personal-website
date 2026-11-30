@@ -1,0 +1,15 @@
+{
+  "repo": "gabriel-vasile/mimetype",
+  "about": "A Go library that tells what kind of file something is by reading its first bytes.",
+  "stars": 2031,
+  "prs": [
+    {
+      "number": 862,
+      "merged": "2026-11-30",
+      "title": "Subtitle files with a hidden start mark are recognized",
+      "broken": "SRT subtitle files saved with a hidden mark at the start, which Subtitle Edit adds by default, were detected as plain text instead of subtitles.",
+      "changed": "The subtitle check now skips that mark first, as the check for the other common subtitle format already did.",
+      "matters": "Apps that sort or serve uploads by type handle these subtitle files correctly."
+    }
+  ]
+}

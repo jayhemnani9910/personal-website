@@ -1,0 +1,15 @@
+{
+  "repo": "franciscoBSalgueiro/en-croissant",
+  "about": "A desktop chess app for studying games, building opening repertoires and analyzing with engines.",
+  "stars": 2070,
+  "prs": [
+    {
+      "number": 1107,
+      "merged": "2026-11-29",
+      "title": "One odd game no longer stops a whole game import",
+      "broken": "Importing a game file stopped at the first game with a custom start position, so one player got only 500 of their 9000 games.",
+      "changed": "Games whose start position cannot be set up are now skipped, and the rest of the file is imported.",
+      "matters": "Players can bring in their full game history from sites like Chess.com."
+    }
+  ]
+}

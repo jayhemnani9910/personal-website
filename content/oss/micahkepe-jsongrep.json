@@ -1,0 +1,15 @@
+{
+  "repo": "micahkepe/jsongrep",
+  "about": "A query language and command-line tool for searching JSON, YAML, TOML and similar files.",
+  "stars": 678,
+  "prs": [
+    {
+      "number": 67,
+      "merged": "2026-11-30",
+      "title": "Optional groups at the start of a query match correctly",
+      "broken": "A query starting with an optional or repeated group of several steps returned the wrong results or missed matches.",
+      "changed": "The query engine now works out where such a group ends correctly.",
+      "matters": "Queries return the same results wherever the group sits."
+    }
+  ]
+}

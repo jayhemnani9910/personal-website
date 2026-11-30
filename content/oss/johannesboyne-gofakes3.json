@@ -9,7 +9,8 @@
       "title": "Partial downloads work with current AWS tools",
       "broken": "Current AWS tools send a checksum with every upload. The fake server sent it back on partial downloads too, so the tools checked a piece against the whole file and failed. Big downloads broke the same way.",
       "changed": "I made partial downloads leave out the whole-file checksum, as real S3 does.",
-      "matters": "Tests using current AWS tools against the fake server pass again."
+      "matters": "Tests using current AWS tools against the fake server pass again.",
+      "top": true
     },
     {
       "number": 130,
@@ -17,7 +18,25 @@
       "title": "File metadata names come back in lowercase, as on S3",
       "broken": "Custom metadata on stored files came back with capitalized names, so code that works against Amazon S3 failed with missing-key errors in tests.",
       "changed": "Metadata header names are now sent in lowercase in every storage backend.",
-      "matters": "Tests against this fake S3 behave like the real service."
+      "matters": "Tests against this fake S3 behave like the real service.",
+      "top": true
+    },
+    {
+      "number": 132,
+      "merged": "2026-11-30",
+      "title": "Listing an empty folder works with the file system backends",
+      "broken": "With the file system backends, listing a folder that had no files yet failed with a missing bucket error or a raw file error, while real S3 returns an empty list.",
+      "changed": "Both file system backends now return an empty list, and still report a missing bucket when it is really missing.",
+      "matters": "Tests that list a folder before writing to it behave the same as on real S3."
+    },
+    {
+      "number": 133,
+      "merged": "2026-11-30",
+      "title": "Folder listings split across pages no longer repeat folders",
+      "broken": "With the memory backend, a folder listing that spanned more than one page returned the same folder again on the next page.",
+      "changed": "When a page ends on a folder, the next page now starts after everything in it, as the bolt backend already did.",
+      "matters": "Apps that page through a bucket see each folder once, the same as on real S3.",
+      "top": true
     }
   ]
 }
