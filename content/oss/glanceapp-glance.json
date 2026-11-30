@@ -1,0 +1,15 @@
+{
+  "repo": "glanceapp/glance",
+  "about": "A self-hosted dashboard that puts your feeds, weather and other widgets on one page.",
+  "stars": 38423,
+  "prs": [
+    {
+      "number": 1116,
+      "merged": "2026-11-29",
+      "title": "The weather widget shows the right current temperature",
+      "broken": "The current and feels-like temperatures were cut off instead of rounded, so the big number was often a degree lower than the real reading.",
+      "changed": "Both numbers are now rounded the same way as the rest of the chart.",
+      "matters": "The weather on the dashboard matches the forecast it comes from."
+    }
+  ]
+}

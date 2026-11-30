@@ -18,6 +18,14 @@
       "broken": "From page 2 of the asset list, opening a view with only one page of results reused the old page number, and the table said no records were found.",
       "changed": "When a response says records exist but returns none, the table now fetches once more from the first page.",
       "matters": "People see their assets in every view instead of an empty table."
+    },
+    {
+      "number": 20172,
+      "merged": "2026-11-30",
+      "title": "Backups work in Docker against MySQL 8.4 and newer",
+      "broken": "With SSL skipped for backups, the Docker images passed a setting their dump tool does not know when the database was MySQL 8.4 or newer. Backups failed, and so did restores.",
+      "changed": "The SSL setting can now be chosen, and the Docker images pick the one their dump tool understands.",
+      "matters": "Teams on current MySQL can back up and restore their asset data again."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "repo": "docat-org/docat",
+  "about": "A simple self-hosted server for publishing versioned project docs.",
+  "stars": 916,
+  "prs": [
+    {
+      "number": 948,
+      "merged": "2026-11-30",
+      "title": "Re-uploading docs keeps the version's tags and the project icon",
+      "broken": "Uploading over an existing version deleted its tags like latest, so those links broke. With an icon and one version, the upload failed with an error and the docs were gone.",
+      "changed": "An upload now replaces only that version's files. Deleting the last version removes the whole project, icon included.",
+      "matters": "Teams can publish a fixed build of their docs without losing links or the docs themselves."
+    }
+  ]
+}

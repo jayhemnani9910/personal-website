@@ -1109,6 +1109,22 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "matthart1983/netwatch-sdk", number: "#2", href: "https://github.com/matthart1983/netwatch-sdk/pull/2" },
   { repo: "TomBursch/kitchenowl", number: "#1247", href: "https://github.com/TomBursch/kitchenowl/pull/1247" },
   { repo: "dorny/test-reporter", number: "#871", href: "https://github.com/dorny/test-reporter/pull/871" },
+  { repo: "franciscoBSalgueiro/en-croissant", number: "#1107", href: "https://github.com/franciscoBSalgueiro/en-croissant/pull/1107" },
+  { repo: "glanceapp/glance", number: "#1116", href: "https://github.com/glanceapp/glance/pull/1116" },
+  { repo: "invoice-x/invoice2data", number: "#800", href: "https://github.com/invoice-x/invoice2data/pull/800" },
+  { repo: "rustmailer/bichon", number: "#423", href: "https://github.com/rustmailer/bichon/pull/423" },
+  { repo: "databacker/mysql-backup", number: "#558", href: "https://github.com/databacker/mysql-backup/pull/558" },
+  { repo: "micahkepe/jsongrep", number: "#67", href: "https://github.com/micahkepe/jsongrep/pull/67" },
+  { repo: "DRYTRIX/TimeTracker", number: "#1008", href: "https://github.com/DRYTRIX/TimeTracker/pull/1008" },
+  { repo: "NationalSecurityAgency/ghidra", number: "#9977", href: "https://github.com/NationalSecurityAgency/ghidra/pull/9977" },
+  { repo: "Paymenter/Paymenter", number: "#1435", href: "https://github.com/Paymenter/Paymenter/pull/1435" },
+  { repo: "antvis/X6", number: "#5124", href: "https://github.com/antvis/X6/pull/5124" },
+  { repo: "cachethq/core", number: "#498", href: "https://github.com/cachethq/core/pull/498" },
+  { repo: "docat-org/docat", number: "#948", href: "https://github.com/docat-org/docat/pull/948" },
+  { repo: "gabriel-vasile/mimetype", number: "#862", href: "https://github.com/gabriel-vasile/mimetype/pull/862" },
+  { repo: "grokability/snipe-it", number: "#20172", href: "https://github.com/grokability/snipe-it/pull/20172" },
+  { repo: "johannesboyne/gofakes3", number: "#132", href: "https://github.com/johannesboyne/gofakes3/pull/132" },
+  { repo: "johannesboyne/gofakes3", number: "#133", href: "https://github.com/johannesboyne/gofakes3/pull/133" },
 ];
 
 /**

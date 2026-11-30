@@ -1,0 +1,15 @@
+{
+  "repo": "rustmailer/bichon",
+  "about": "A lightweight email archiver with a web interface.",
+  "stars": 2114,
+  "prs": [
+    {
+      "number": 423,
+      "merged": "2026-11-29",
+      "title": "Mailbox exports keep every email whole",
+      "broken": "An email with a line starting with \"From \" was split into two messages when the export was opened in another mail program or imported back.",
+      "changed": "Those lines are now marked in the export the standard way, so readers keep each message together.",
+      "matters": "Exported mail archives open with the same emails that went in."
+    }
+  ]
+}

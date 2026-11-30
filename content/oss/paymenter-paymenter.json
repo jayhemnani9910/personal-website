@@ -10,6 +10,14 @@
       "broken": "A coupon expiring today was rejected from midnight, because the expiry date was read as the very start of that day. One applied the day before stopped working at checkout.",
       "changed": "A coupon now stays valid until the end of its expiry date and is rejected from the next day.",
       "matters": "Customers get the discount for the whole last day the shop promised."
+    },
+    {
+      "number": 1435,
+      "merged": "2026-11-30",
+      "title": "Service upgrades charge tax on top of the price",
+      "broken": "On stores that add tax on top of prices, an upgrade was billed with the tax taken out of the price. A $4.00 upgrade with 21% VAT came to $4.00 in total instead of $4.84.",
+      "changed": "Upgrade and downgrade prices now add tax the same way renewals already did.",
+      "matters": "Hosting companies collect the full price and the right tax on every upgrade."
     }
   ]
 }

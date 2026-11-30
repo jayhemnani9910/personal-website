@@ -1,0 +1,15 @@
+{
+  "repo": "invoice-x/invoice2data",
+  "about": "A tool that pulls structured data such as dates, totals and invoice numbers out of PDF invoices.",
+  "stars": 2257,
+  "prs": [
+    {
+      "number": 800,
+      "merged": "2026-11-29",
+      "title": "Invoice dates read day-first for non-English templates",
+      "broken": "For French, German or Dutch invoices, a date like 05/03/2026 was read as 3 May instead of 5 March, silently, on the first twelve days of every month.",
+      "changed": "Templates set to non-English languages now read numeric dates with the day first.",
+      "matters": "Invoices from European suppliers get the right date."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "repo": "NationalSecurityAgency/ghidra",
+  "about": "A tool from the NSA for taking apart and studying compiled programs.",
+  "stars": 101756,
+  "prs": [
+    {
+      "number": 9977,
+      "merged": "2026-11-30",
+      "title": "Linux kernel modules load with all their links filled in",
+      "broken": "Ghidra skipped one kind of 64-bit address fix-up when loading x86-64 programs. Linux kernel modules use it in every jump table entry, so those entries were left pointing at nothing.",
+      "changed": "Ghidra now applies that fix-up, the same way it handles the 32-bit version.",
+      "matters": "People studying kernel modules see the real links between code and its switches, with no warnings on import."
+    }
+  ]
+}
