@@ -37,6 +37,14 @@
       "changed": "Those characters are now escaped, so the XML is valid and reads back the same text.",
       "matters": "Converted files open in any XML tool without errors.",
       "top": true
+    },
+    {
+      "number": 261,
+      "merged": "2026-11-30",
+      "title": "CSV to Markdown keeps tables whole",
+      "broken": "Converting CSV or TSV to a Markdown table copied cells as they were, so a pipe character added a column and a cell with a line break ended the table.",
+      "changed": "Pipes are now escaped and line breaks become break tags, which is what GitHub tables need.",
+      "matters": "Converted tables show the same rows and columns as the file."
     }
   ]
 }

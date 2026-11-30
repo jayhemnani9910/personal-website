@@ -10,6 +10,14 @@
       "broken": "With server-side encryption on, any file over about 4 KB was stored as a tiny stub, and the download failed, so the file was lost.",
       "changed": "The encryption step now reads the whole file before closing, and tests cover several read sizes.",
       "matters": "Encrypted uploads can be downloaded again intact."
+    },
+    {
+      "number": 688,
+      "merged": "2026-11-30",
+      "title": "Files from tar bundles can be opened",
+      "broken": "Downloading several files as a tar bundle gave files with no permissions at all, so they could not be opened after unpacking.",
+      "changed": "Files in the bundle are now marked as normal readable files, as the zip bundle already did.",
+      "matters": "Bundled downloads work straight away without fixing permissions by hand."
     }
   ]
 }

@@ -18,6 +18,14 @@
       "broken": "The form says the created time is used when the start time is left empty, but the dashboard showed a blank time and sorted such incidents below older ones.",
       "changed": "The incident list and the open incidents widget now show and sort by the created time when no start time is set.",
       "matters": "The newest incident is at the top of the dashboard, where staff look first."
+    },
+    {
+      "number": 503,
+      "merged": "2026-11-30",
+      "title": "Collapsed component groups show their real status",
+      "broken": "With the system status view on, a collapsed group always showed a green check, even when one of its components had a major outage.",
+      "changed": "When the setting to show group status is on, the group row shows its worst component status. When it is off, the row shows no status.",
+      "matters": "Visitors no longer see an all-clear for a group that is down."
     }
   ]
 }

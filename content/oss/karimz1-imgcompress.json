@@ -18,6 +18,14 @@
       "broken": "Converting a transparent GIF or a compressed PNG logo to JPEG filled the see-through parts with black, while other transparent PNGs got white.",
       "changed": "I made these images go through the same step as other transparent images, so they land on white.",
       "matters": "Logos and icons convert to JPEG looking clean instead of sitting on a black box."
+    },
+    {
+      "number": 1073,
+      "merged": "2026-11-30",
+      "title": "Transparent GIFs and small PNGs get a white background in PDF",
+      "broken": "Converting a transparent GIF or a compressed PNG to PDF filled the see-through parts with black, while other transparent PNGs got white.",
+      "changed": "These images now go through the same step as other transparent images, so they land on white.",
+      "matters": "Logos and icons converted to PDF look clean instead of sitting on a black box."
     }
   ]
 }

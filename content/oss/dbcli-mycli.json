@@ -18,6 +18,14 @@
       "broken": "Scripts often write use db without a semicolon, as the mysql client allows. Piped into mycli, that line swallowed the next statement and the run stopped with an unknown database error.",
       "changed": "mycli now ends use and source lines at the newline, the same way the mysql client does.",
       "matters": "SQL scripts written for the mysql client run the same in mycli."
+    },
+    {
+      "number": 2485,
+      "merged": "2026-11-30",
+      "title": "A vertical-output line no longer eats the next statement",
+      "broken": "In scripts piped into mycli, a statement ending in the vertical output mark was sent together with the next one, so the run stopped with a syntax error.",
+      "changed": "mycli now ends a statement at that mark too, as the mysql client does, and still prints the result vertically.",
+      "matters": "SQL scripts written for the mysql client run the same in mycli."
     }
   ]
 }
