@@ -1135,6 +1135,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "karimz1/imgcompress", number: "#1073", href: "https://github.com/karimz1/imgcompress/pull/1073" },
   { repo: "radareorg/radare2", number: "#27613", href: "https://github.com/radareorg/radare2/pull/27613" },
   { repo: "skatkov/devtui", number: "#261", href: "https://github.com/skatkov/devtui/pull/261" },
+  { repo: "mjmirza/app-store-compliance", number: "#2458", href: "https://github.com/mjmirza/app-store-compliance/pull/2458" },
 ];
 
 /**
