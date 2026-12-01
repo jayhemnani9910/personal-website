@@ -1147,6 +1147,18 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "Difegue/LANraragi", number: "#1775", href: "https://github.com/Difegue/LANraragi/pull/1775" },
   { repo: "howeyc/ledger", number: "#76", href: "https://github.com/howeyc/ledger/pull/76" },
   { repo: "image-rs/image-webp", number: "#214", href: "https://github.com/image-rs/image-webp/pull/214" },
+  { repo: "MathNya/umya-spreadsheet", number: "#425", href: "https://github.com/MathNya/umya-spreadsheet/pull/425" },
+  { repo: "MathNya/umya-spreadsheet", number: "#428", href: "https://github.com/MathNya/umya-spreadsheet/pull/428" },
+  { repo: "Rohithgilla12/data-peek", number: "#380", href: "https://github.com/Rohithgilla12/data-peek/pull/380" },
+  { repo: "callowayproject/bump-my-version", number: "#471", href: "https://github.com/callowayproject/bump-my-version/pull/471" },
+  { repo: "clidey/whodb", number: "#1498", href: "https://github.com/clidey/whodb/pull/1498" },
+  { repo: "dennisklappe/CloudMeet", number: "#46", href: "https://github.com/dennisklappe/CloudMeet/pull/46" },
+  { repo: "sivchari/kumo", number: "#1063", href: "https://github.com/sivchari/kumo/pull/1063" },
+  { repo: "sivchari/kumo", number: "#1064", href: "https://github.com/sivchari/kumo/pull/1064" },
+  { repo: "sivchari/kumo", number: "#1068", href: "https://github.com/sivchari/kumo/pull/1068" },
+  { repo: "slothflowlabs/duckle", number: "#411", href: "https://github.com/slothflowlabs/duckle/pull/411" },
+  { repo: "tj/git-extras", number: "#1293", href: "https://github.com/tj/git-extras/pull/1293" },
+  { repo: "tj/git-extras", number: "#1297", href: "https://github.com/tj/git-extras/pull/1297" },
 ];
 
 /**

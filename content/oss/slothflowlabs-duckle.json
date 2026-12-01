@@ -1,0 +1,15 @@
+{
+  "repo": "slothflowlabs/duckle",
+  "about": "A self-hosted data pipeline tool built on DuckDB, with visual pipelines or SQL.",
+  "stars": 1572,
+  "prs": [
+    {
+      "number": 411,
+      "merged": "2026-12-01",
+      "title": "Python expressions round and divide like Python",
+      "broken": "In the Python expression step, int(3.7) gave 4 instead of 3, and -7 % 3 gave -1 instead of 2, so pipelines wrote different numbers than the expression said.",
+      "changed": "Both now follow Python's rules.",
+      "matters": "Pipelines produce the numbers the expression promises."
+    }
+  ]
+}
