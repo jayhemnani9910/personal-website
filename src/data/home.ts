@@ -1136,6 +1136,17 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "radareorg/radare2", number: "#27613", href: "https://github.com/radareorg/radare2/pull/27613" },
   { repo: "skatkov/devtui", number: "#261", href: "https://github.com/skatkov/devtui/pull/261" },
   { repo: "mjmirza/app-store-compliance", number: "#2458", href: "https://github.com/mjmirza/app-store-compliance/pull/2458" },
+  { repo: "Hyacinthe-primus/File-Converter-Pro", number: "#40", href: "https://github.com/Hyacinthe-primus/File-Converter-Pro/pull/40" },
+  { repo: "Hyacinthe-primus/File-Converter-Pro", number: "#41", href: "https://github.com/Hyacinthe-primus/File-Converter-Pro/pull/41" },
+  { repo: "getfider/fider", number: "#1767", href: "https://github.com/getfider/fider/pull/1767" },
+  { repo: "php-gettext/Gettext", number: "#317", href: "https://github.com/php-gettext/Gettext/pull/317" },
+  { repo: "php-gettext/Gettext", number: "#318", href: "https://github.com/php-gettext/Gettext/pull/318" },
+  { repo: "seaweedfs/seaweedfs", number: "#13144", href: "https://github.com/seaweedfs/seaweedfs/pull/13144" },
+  { repo: "umputun/spot", number: "#384", href: "https://github.com/umputun/spot/pull/384" },
+  { repo: "umputun/spot", number: "#385", href: "https://github.com/umputun/spot/pull/385" },
+  { repo: "Difegue/LANraragi", number: "#1775", href: "https://github.com/Difegue/LANraragi/pull/1775" },
+  { repo: "howeyc/ledger", number: "#76", href: "https://github.com/howeyc/ledger/pull/76" },
+  { repo: "image-rs/image-webp", number: "#214", href: "https://github.com/image-rs/image-webp/pull/214" },
 ];
 
 /**

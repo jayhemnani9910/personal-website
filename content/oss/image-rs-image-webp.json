@@ -1,0 +1,15 @@
+{
+  "repo": "image-rs/image-webp",
+  "about": "A Rust library for reading and writing WebP images.",
+  "stars": 84,
+  "prs": [
+    {
+      "number": 214,
+      "merged": "2026-12-01",
+      "title": "Animated WebP images no longer leave trails",
+      "broken": "In some animated WebP images, a moving object left copies of itself behind on each frame. This is common in animations made by the standard WebP tools or converted from GIFs.",
+      "changed": "The area a frame clears is now cleared before every next frame, as the reference decoder does.",
+      "matters": "Animated WebP images play the way they look in browsers."
+    }
+  ]
+}

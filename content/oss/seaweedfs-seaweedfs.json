@@ -253,6 +253,14 @@
       "broken": "Files uploaded over WebDAV had no checksum, so their ETag never changed. Clients were told an edited file had not changed and kept stale copies.",
       "changed": "Each uploaded chunk now stores its checksum, so the ETag follows the content.",
       "matters": "Sync clients and browsers see edits to WebDAV files."
+    },
+    {
+      "number": 13144,
+      "merged": "2026-11-30",
+      "title": "Empty WebDAV files get the right date",
+      "broken": "An empty file saved over WebDAV, or a file emptied by an upload, showed as last changed on 1 January 1970.",
+      "changed": "Files are now given the current time when they are created.",
+      "matters": "File lists and sync tools show real dates for empty files."
     }
   ]
 }
