@@ -37,6 +37,22 @@
       "broken": "Appending a line to a file that did not end with a newline glued the new text onto the last line, turning name=a into name=adebug=true, and still reported success.",
       "changed": "The append now adds a newline first when the file is missing one.",
       "matters": "Config changes made by deploy tasks land as separate lines instead of silently corrupting the setting before them."
+    },
+    {
+      "number": 384,
+      "merged": "2026-11-30",
+      "title": "Appending a line that starts with a dash works once",
+      "broken": "When the text to look for started with a dash, like a Java memory setting, the check failed and the line was added again on every run.",
+      "changed": "The text is now passed to the search so it can never be read as an option.",
+      "matters": "Config files keep one copy of the line instead of growing on each deploy."
+    },
+    {
+      "number": 385,
+      "merged": "2026-11-30",
+      "title": "Local mode runs without an SSH key",
+      "broken": "Running in local mode stopped with an error when there was no default SSH key, as on many CI machines, even though local mode never connects anywhere.",
+      "changed": "Local mode now skips looking for the key.",
+      "matters": "Playbooks run locally on CI runners and machines with other key types."
     }
   ]
 }

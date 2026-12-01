@@ -25,7 +25,26 @@
       "title": "Translations keep their plural rules by default",
       "broken": "Translation files made the way the guide shows left out the plural rules, so Russian, Polish, Arabic and others used English plurals and showed wrong words.",
       "changed": "I made it write the header with the plural rules by default, as the standard tool does.",
-      "matters": "Plural words come out right in languages with more than two forms."
+      "matters": "Plural words come out right in languages with more than two forms.",
+      "top": true
+    },
+    {
+      "number": 317,
+      "merged": "2026-11-30",
+      "title": "Unsure translations are left out of compiled files",
+      "broken": "Translations marked as unsure, which happens to every changed text after an update, were still compiled in. Apps showed the old translation for the new text instead of the original.",
+      "changed": "Unsure translations are now left out by default, as the standard gettext tool does. An option keeps them for those who want it.",
+      "matters": "Users see the original text until a translator checks the change, not an outdated translation.",
+      "top": true
+    },
+    {
+      "number": 318,
+      "merged": "2026-11-30",
+      "title": "Merging with a template keeps plural translations",
+      "broken": "Updating a translation from a new template threw away its plural translations, because the template's empty plural slots were treated as real values.",
+      "changed": "Plural translations now count as set only when one of them has text, so the existing ones are kept.",
+      "matters": "Updating translation files no longer wipes the plural forms translators already wrote.",
+      "top": true
     }
   ]
 }

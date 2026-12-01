@@ -18,6 +18,14 @@
       "broken": "When guessing the account for an imported payment, a close second choice was never noticed, so it confidently picked an account that could easily be wrong.",
       "changed": "The best guess is now compared with the real runner-up.",
       "matters": "Unclear payments are left for the user to choose, instead of booked wrongly."
+    },
+    {
+      "number": 76,
+      "merged": "2026-12-01",
+      "title": "A space after an amount no longer drops it",
+      "broken": "A space or tab after an amount on a posting line turned the amount into part of the account name. The money vanished from every report and no error was shown.",
+      "changed": "Posting lines are now trimmed before they are read.",
+      "matters": "Balances are right even when a file has stray spaces at line ends."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "repo": "getfider/fider",
+  "about": "An open platform to collect and prioritize feedback from users.",
+  "stars": 4640,
+  "prs": [
+    {
+      "number": 1767,
+      "merged": "2026-11-30",
+      "title": "Search finds Chinese, Japanese and Korean words inside posts",
+      "broken": "Searching for a Chinese word did not find posts that had it in the middle of a longer phrase, because the search treats a run of these characters as one word.",
+      "changed": "Searches with Chinese, Japanese or Korean characters now also match the text anywhere in a post's title or description.",
+      "matters": "Boards in these languages can find their posts by searching."
+    }
+  ]
+}

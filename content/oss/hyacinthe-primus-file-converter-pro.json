@@ -45,6 +45,22 @@
       "broken": "Phones store portrait photos sideways with a tag saying how to turn them. Image to PDF ignored the tag, so portrait photos landed sideways on the page.",
       "changed": "I made it turn each photo upright before putting it in the PDF, keeping its quality and size.",
       "matters": "Photos taken on a phone show the right way up in the PDF."
+    },
+    {
+      "number": 40,
+      "merged": "2026-11-30",
+      "title": "Wide spreadsheets stay inside the page in PDFs",
+      "broken": "Without Excel installed, turning a wide spreadsheet into a PDF cut off the first and last columns, and very wide sheets lost whole columns. It still reported success.",
+      "changed": "Sheets too wide for the page now wrap their cells into columns that fit, with the header row on every page. Sheets that fit are unchanged.",
+      "matters": "Every column of a wide sheet shows up in the PDF."
+    },
+    {
+      "number": 41,
+      "merged": "2026-11-30",
+      "title": "OpenDocument sheets keep empty cells when turned into Excel",
+      "broken": "Without Excel or LibreOffice, an empty cell in a row made the values after it shift left into the wrong columns. Numbers also came out as text, so sums gave zero.",
+      "changed": "Empty cells now keep their place, and numbers, percentages and money stay numbers.",
+      "matters": "Converted sheets have every value under the right heading and their totals add up."
     }
   ]
 }

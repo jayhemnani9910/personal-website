@@ -1,0 +1,15 @@
+{
+  "repo": "Difegue/LANraragi",
+  "about": "A self-hosted web app for storing and reading manga and comics.",
+  "stars": 3160,
+  "prs": [
+    {
+      "number": 1775,
+      "merged": "2026-12-01",
+      "title": "Restoring a backup works with Japanese series names",
+      "broken": "Restoring a backup failed partway when a series had a name in Japanese, Chinese or Korean. The database was already cleared, so archives lost their titles and tags.",
+      "changed": "The old series name is now removed using the exact value that was stored.",
+      "matters": "Backups restore fully for libraries with non-English series names."
+    }
+  ]
+}
