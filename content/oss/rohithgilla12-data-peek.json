@@ -9,7 +9,8 @@
       "title": "Database exports keep mixed-case table names",
       "broken": "Exporting a Postgres database with mixed-case table names, the default for Prisma, stopped with an error and left a half-written file.",
       "changed": "Names with capital letters are now quoted in the export, and each export uses the right SQL style for its database.",
-      "matters": "Exports from Prisma and similar projects finish and restore with the same table names."
+      "matters": "Exports from Prisma and similar projects finish and restore with the same table names.",
+      "top": true
     },
     {
       "number": 373,
@@ -25,7 +26,17 @@
       "title": "MySQL exports keep backslashes in text",
       "broken": "SQL exports for MySQL wrote backslashes in text as they were, which MySQL reads as escapes, so restored data changed or the import failed.",
       "changed": "Backslashes are now escaped in exported strings.",
-      "matters": "Exported data restores exactly as it was."
+      "matters": "Exported data restores exactly as it was.",
+      "top": true
+    },
+    {
+      "number": 380,
+      "merged": "2026-12-01",
+      "title": "MySQL exports write dates MySQL accepts",
+      "broken": "SQL exports from MySQL wrote dates and times in a form MySQL rejects, so the import failed. Outside UTC the times were also shifted.",
+      "changed": "Dates and times are now written in MySQL's own format, in the time stored.",
+      "matters": "Exported MySQL tables with dates restore cleanly, with the right times.",
+      "top": true
     }
   ]
 }

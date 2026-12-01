@@ -10,6 +10,14 @@
       "broken": "A replacement with a backslash, like a LaTeX command or a Windows path, was mangled into control characters or stopped the version bump with an error.",
       "changed": "The replacement text is now written exactly as configured; only the search pattern is treated as a pattern.",
       "matters": "Projects that keep a version in LaTeX files or Windows paths can bump it without corrupting the file."
+    },
+    {
+      "number": 471,
+      "merged": "2026-12-01",
+      "title": "Version in pyproject.toml is no longer written twice",
+      "broken": "Bumping 1.2 to 1.2.1 wrote 1.2.1.1 into pyproject.toml, while the commit and tag said 1.2.1. The package was built with the wrong version.",
+      "changed": "A version that already holds the new value is now left alone.",
+      "matters": "The released package carries the same version as its tag."
     }
   ]
 }

@@ -9,7 +9,8 @@
       "title": "Batch writes no longer crash the standard Python client",
       "broken": "When every item in a batch write was saved, the reply left out a field real AWS always sends. The common Python batch writer crashed and the rest of the items were never sent.",
       "changed": "The reply now always includes the field, empty when nothing is left over.",
-      "matters": "Code that writes data in batches works against the emulator the same as against AWS."
+      "matters": "Code that writes data in batches works against the emulator the same as against AWS.",
+      "top": true
     },
     {
       "number": 1051,
@@ -17,7 +18,33 @@
       "title": "Reading part of a nested record returns that part",
       "broken": "Asking for a value inside a nested record or list returned nothing, as if the record did not exist.",
       "changed": "Requests for nested values now pick out and return just those values, as AWS does.",
-      "matters": "Apps that read only part of a record get correct results when tested locally."
+      "matters": "Apps that read only part of a record get correct results when tested locally.",
+      "top": true
+    },
+    {
+      "number": 1063,
+      "merged": "2026-12-01",
+      "title": "Adding items to a list in a record works",
+      "broken": "The usual way to add items to a list in a stored record reported success but left the record unchanged.",
+      "changed": "The list update is now applied, including when the list does not exist yet.",
+      "matters": "Tests catch real bugs instead of passing on writes that never happened.",
+      "top": true
+    },
+    {
+      "number": 1064,
+      "merged": "2026-12-01",
+      "title": "Number updates keep every digit",
+      "broken": "Adding to stored numbers lost precision, so 10.10 plus 0.20 gave 10.299999999999999 and large counters were off by one.",
+      "changed": "Sums are now done exactly, as AWS does.",
+      "matters": "Money amounts and counters stay correct in local tests."
+    },
+    {
+      "number": 1068,
+      "merged": "2026-12-01",
+      "title": "Folder listings no longer repeat on every page",
+      "broken": "Listing a large bucket by folder showed every folder again on each page of results.",
+      "changed": "Folders and files are now paged together, in order, as S3 does.",
+      "matters": "Tools and scripts see each folder once, the same as on AWS."
     }
   ]
 }

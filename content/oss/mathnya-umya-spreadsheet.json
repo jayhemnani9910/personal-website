@@ -61,6 +61,22 @@
       "broken": "After inserting rows, dropdown lists and conditional formatting rules still pointed at the old cells, so a dropdown showed blanks and rules checked the wrong row.",
       "changed": "The formulas inside dropdowns and formatting rules now move along with the cells.",
       "matters": "Dropdowns keep their choices and highlighting keeps working after rows are added or removed."
+    },
+    {
+      "number": 425,
+      "merged": "2026-12-01",
+      "title": "Zero-padded number formats keep their leading zeros",
+      "broken": "Showing a number with a zero-padded format dropped the padding, so a ZIP code like 00501 showed as 501.",
+      "changed": "The whole-number part is now padded to as many digits as the format asks for.",
+      "matters": "ZIP codes, IDs and other padded numbers read the same as in Excel."
+    },
+    {
+      "number": 428,
+      "merged": "2026-12-01",
+      "title": "Saved files with pictures open again in Python",
+      "broken": "Opening and saving a workbook made by Python tools, with a logo or other picture, lost the picture's shape, and Python could no longer open the file.",
+      "changed": "The picture's shape is now read correctly in the short form those tools write.",
+      "matters": "Reports made in Python can be edited and saved without breaking them."
     }
   ]
 }

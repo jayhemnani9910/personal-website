@@ -37,6 +37,22 @@
       "broken": "Merging another repository into the current folder left out its hidden files, and could apply an old saved change by mistake.",
       "changed": "Hidden files are now included, and only the change saved during the merge is restored.",
       "matters": "Merged repositories arrive complete, without surprise edits."
+    },
+    {
+      "number": 1293,
+      "merged": "2026-12-01",
+      "title": "delete-branch deletes the right remote branch",
+      "broken": "For a branch started from main, git delete-branch deleted the remote main branch and left the branch you named.",
+      "changed": "It now deletes the remote branch with the same name.",
+      "matters": "Cleaning up a branch can no longer wipe the main branch on the server."
+    },
+    {
+      "number": 1297,
+      "merged": "2026-12-01",
+      "title": "git sed leaves binary files alone",
+      "broken": "git sed also replaced text inside binary files like jars and PDFs, breaking them, and could commit the broken files.",
+      "changed": "It now edits only text files.",
+      "matters": "A search and replace across a repo no longer corrupts its binary files."
     }
   ]
 }
