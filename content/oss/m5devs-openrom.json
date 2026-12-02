@@ -1,0 +1,15 @@
+{
+  "repo": "M5Devs/OpenROM",
+  "about": "A desktop toolkit for converting, patching and compressing retro game disc images.",
+  "stars": 327,
+  "prs": [
+    {
+      "number": 202,
+      "merged": "2026-12-02",
+      "title": "Merged disc images start each music track on time",
+      "broken": "Merging a multi-file game disc wrote every track's start point two seconds early when tracks had a lead-in gap, so music started early and the data track was cut short.",
+      "changed": "Track start points are now placed from where each file begins in the merged image.",
+      "matters": "Merged discs play and load the same as the original files."
+    }
+  ]
+}

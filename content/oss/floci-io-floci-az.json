@@ -45,6 +45,14 @@
       "broken": "Only one of the five header overrides a shared download link can set was checked by a test, so the others could break unnoticed.",
       "changed": "A new test checks that all of them replace the values stored on the file, and that links without overrides keep them.",
       "matters": "The emulator keeps matching real Azure storage as it changes."
+    },
+    {
+      "number": 849,
+      "merged": "2026-12-02",
+      "title": "Large uploads keep the default file type",
+      "broken": "A blob uploaded in blocks without a file type, which is how the Azure SDKs send large files, was stored as XML, so downloads came back labelled as XML.",
+      "changed": "These uploads now get the generic binary type, the same default as real Azure.",
+      "matters": "Large files download with the same type on the emulator as on Azure."
     }
   ]
 }

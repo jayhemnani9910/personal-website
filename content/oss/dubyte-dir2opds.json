@@ -18,6 +18,14 @@
       "broken": "A book or folder with a percent sign in its name could not be opened. The server gave an error, or served a different file.",
       "changed": "The server no longer decodes the address a second time.",
       "matters": "Every book in the folder can be downloaded, whatever its name."
+    },
+    {
+      "number": 83,
+      "merged": "2026-12-02",
+      "title": "Books with several authors list all of them",
+      "broken": "An EPUB with more than one author showed only the last one, and a book with a subtitle was listed by its subtitle instead of its title.",
+      "changed": "All authors are now kept and joined, and the first title is used.",
+      "matters": "Reading apps show the right title and every author for each book."
     }
   ]
 }
