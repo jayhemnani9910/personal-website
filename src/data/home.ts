@@ -1159,6 +1159,11 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "slothflowlabs/duckle", number: "#411", href: "https://github.com/slothflowlabs/duckle/pull/411" },
   { repo: "tj/git-extras", number: "#1293", href: "https://github.com/tj/git-extras/pull/1293" },
   { repo: "tj/git-extras", number: "#1297", href: "https://github.com/tj/git-extras/pull/1297" },
+  { repo: "M5Devs/OpenROM", number: "#202", href: "https://github.com/M5Devs/OpenROM/pull/202" },
+  { repo: "dubyte/dir2opds", number: "#83", href: "https://github.com/dubyte/dir2opds/pull/83" },
+  { repo: "floci-io/floci-az", number: "#849", href: "https://github.com/floci-io/floci-az/pull/849" },
+  { repo: "holistics/dbml", number: "#1062", href: "https://github.com/holistics/dbml/pull/1062" },
+  { repo: "rohitkumbhar/surmai", number: "#404", href: "https://github.com/rohitkumbhar/surmai/pull/404" },
 ];
 
 /**

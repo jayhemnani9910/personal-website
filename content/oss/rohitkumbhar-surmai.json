@@ -9,7 +9,8 @@
       "title": "Hotel stays count the right number of nights",
       "broken": "The lodging stats rounded the time of a stay up, so checking in at 11:00 and out at 15:00 two days later counted as 3 nights.",
       "changed": "Nights are now counted by the calendar days a stay crosses. A stay inside one day still counts as one night.",
-      "matters": "Travel stats show the nights people actually stayed."
+      "matters": "Travel stats show the nights people actually stayed.",
+      "top": true
     },
     {
       "number": 369,
@@ -17,7 +18,8 @@
       "title": "Travel Board travel time now counts time zones",
       "broken": "Travel time just subtracted the two local times, so a 7 hour flight from New York to London counted as 12 hours.",
       "changed": "When both ends have a time zone, each time is now read in its own zone.",
-      "matters": "Travel stats show how long trips really took."
+      "matters": "Travel stats show how long trips really took.",
+      "top": true
     },
     {
       "number": 370,
@@ -25,7 +27,16 @@
       "title": "Trips on New Year's Day show in the right year",
       "broken": "East of UTC, a trip starting on 1 January was counted in the previous year in the yearly lists.",
       "changed": "Year boundaries now use the browser's midnight, the same as saved trip dates.",
-      "matters": "Travel boards group trips by the year they happen."
+      "matters": "Travel boards group trips by the year they happen.",
+      "top": true
+    },
+    {
+      "number": 404,
+      "merged": "2026-12-02",
+      "title": "Trip export and import keep expense splits",
+      "broken": "Exporting a trip and importing it again dropped every expense split, so who owes what had to be entered again.",
+      "changed": "Splits are now saved in the export and restored on import, linked to the right travellers.",
+      "matters": "Trips moved to another server or shared with a fellow traveller keep their shared costs."
     }
   ]
 }

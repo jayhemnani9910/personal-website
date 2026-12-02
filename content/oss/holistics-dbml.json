@@ -9,7 +9,8 @@
       "title": "JSON column defaults from Postgres survive the round trip",
       "broken": "Reading a Postgres database into DBML lost the quotes and type on JSON column defaults, so turning it back into SQL gave code Postgres refused to run.",
       "changed": "JSON defaults are now kept exactly as Postgres reports them, the same way the SQL importer already writes them.",
-      "matters": "Schemas pulled from a live Postgres database can be turned back into working SQL."
+      "matters": "Schemas pulled from a live Postgres database can be turned back into working SQL.",
+      "top": true
     },
     {
       "number": 1060,
@@ -17,7 +18,8 @@
       "title": "Postgres imports keep the double precision type",
       "broken": "Importing a Postgres schema with a float column wrote its type as doubleprecision, so the SQL exported from it failed to load in Postgres.",
       "changed": "The importer now keeps the space between the two words of the type.",
-      "matters": "Schemas from pg_dump round-trip back into Postgres."
+      "matters": "Schemas from pg_dump round-trip back into Postgres.",
+      "top": true
     },
     {
       "number": 1059,
@@ -25,7 +27,16 @@
       "title": "SQL Server exports no longer try to create dbo",
       "broken": "SQL Server exports began with a command to create the dbo schema, which always exists, so SQL Server stopped there and created no tables.",
       "changed": "The export now skips creating the built-in dbo schema.",
-      "matters": "Exported SQL runs on SQL Server as it is."
+      "matters": "Exported SQL runs on SQL Server as it is.",
+      "top": true
+    },
+    {
+      "number": 1062,
+      "merged": "2026-12-02",
+      "title": "Text defaults with quotes convert both ways",
+      "broken": "A text default with a quote in it, such as Don't panic, broke conversion. Imports kept the SQL escaping, and exports wrote the quote bare, so the database rejected it.",
+      "changed": "Importers now read escaped quotes back to plain text, and exporters escape them the way each database expects.",
+      "matters": "Schemas with quotes in their defaults move between SQL and DBML without breaking."
     }
   ]
 }
