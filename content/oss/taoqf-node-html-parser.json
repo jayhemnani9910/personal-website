@@ -1,0 +1,23 @@
+{
+  "repo": "taoqf/node-html-parser",
+  "about": "A fast HTML parser for Node.js with simple element queries.",
+  "stars": 1246,
+  "prs": [
+    {
+      "number": 339,
+      "merged": "2026-12-03",
+      "title": "Text of a block holding a script keeps the script as written",
+      "broken": "Reading the text of an element that held a script decoded everything inside it, so the script's code came back changed along with the normal text around it.",
+      "changed": "Text around a script is still decoded, but the script's own part is left as written, as in browsers. Setting a script's text also keeps it as is.",
+      "matters": "Pulling text from a page section gives what a browser would."
+    },
+    {
+      "number": 335,
+      "merged": "2026-12-03",
+      "title": "Script and style text is returned as written",
+      "broken": "Reading the text of a script or style tag decoded escaped characters such as ampersands, which browsers never do. Structured data scripts then failed to parse as JSON.",
+      "changed": "Script and style tags now give back their text unchanged, and setting their text stores it unchanged. Other tags work as before.",
+      "matters": "Tools that read a page's structured data get valid JSON."
+    }
+  ]
+}

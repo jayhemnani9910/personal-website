@@ -37,6 +37,22 @@
       "broken": "Migrating a VitePress site set up with TypeScript stopped with a missing config error, because the tool did not look for config.mts.",
       "changed": "The migration now also looks for config.mts.",
       "matters": "TypeScript VitePress sites can be migrated."
+    },
+    {
+      "number": 314,
+      "merged": "2026-12-02",
+      "title": "MkDocs migration keeps outside links and untitled pages",
+      "broken": "Moving a site from MkDocs turned menu links to other websites into broken links inside the site, and menu pages listed without a title became labels that could not be clicked.",
+      "changed": "Outside links now point to their real address, and untitled pages become links named after their file.",
+      "matters": "Every menu item of a migrated site leads somewhere."
+    },
+    {
+      "number": 315,
+      "merged": "2026-12-02",
+      "title": "Docusaurus migration keeps images and downloads",
+      "broken": "After moving a site from Docusaurus, every image and download in the docs was missing, because the static folder that holds them was left in the backup folder.",
+      "changed": "The static folder is now kept next to the docs, where the new site serves it from.",
+      "matters": "Migrated docs show their pictures and files."
     }
   ]
 }

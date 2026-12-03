@@ -9,7 +9,8 @@
       "title": "The Incidents badge counts every open incident",
       "broken": "The dashboard badge counted only incidents guests can see. With an open incident visible only to users, it showed 0 in green while the same page listed it.",
       "changed": "The badge now uses the same count as the open incidents card. The public status page is unchanged.",
-      "matters": "Admins no longer see an all-clear badge while an incident is open."
+      "matters": "Admins no longer see an all-clear badge while an incident is open.",
+      "top": true
     },
     {
       "number": 498,
@@ -17,7 +18,8 @@
       "title": "Incidents with no start time show and sort by when they were made",
       "broken": "The form says the created time is used when the start time is left empty, but the dashboard showed a blank time and sorted such incidents below older ones.",
       "changed": "The incident list and the open incidents widget now show and sort by the created time when no start time is set.",
-      "matters": "The newest incident is at the top of the dashboard, where staff look first."
+      "matters": "The newest incident is at the top of the dashboard, where staff look first.",
+      "top": true
     },
     {
       "number": 503,
@@ -25,7 +27,16 @@
       "title": "Collapsed component groups show their real status",
       "broken": "With the system status view on, a collapsed group always showed a green check, even when one of its components had a major outage.",
       "changed": "When the setting to show group status is on, the group row shows its worst component status. When it is off, the row shows no status.",
-      "matters": "Visitors no longer see an all-clear for a group that is down."
+      "matters": "Visitors no longer see an all-clear for a group that is down.",
+      "top": true
+    },
+    {
+      "number": 497,
+      "merged": "2026-12-02",
+      "title": "Deleting an incident update puts the incident back on the right status",
+      "broken": "Deleting or editing an update from an incident's dashboard tab left the incident on the old status. Deleting a mistaken \"Fixed\" update kept it Fixed, and a Fixed incident takes no new updates.",
+      "changed": "Editing or deleting updates from that tab now sets the incident's status from the updates that remain.",
+      "matters": "Admins can correct a mistake, and the status page shows the true state."
     }
   ]
 }
