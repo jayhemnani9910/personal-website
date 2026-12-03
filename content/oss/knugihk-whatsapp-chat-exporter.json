@@ -1,0 +1,23 @@
+{
+  "repo": "KnugiHK/WhatsApp-Chat-Exporter",
+  "about": "A tool that turns WhatsApp chat backups and exports into readable HTML or JSON.",
+  "stars": 1333,
+  "prs": [
+    {
+      "number": 267,
+      "merged": "2026-12-02",
+      "title": "Importing a chat in an unknown layout stops with an error",
+      "broken": "Importing an exported chat whose first line was not in the expected layout, such as an iPhone export or a blank first line, hung forever at full CPU with no message.",
+      "changed": "A blank first line is now skipped. Any other unknown first line stops the import with an error naming the line.",
+      "matters": "People get a clear answer instead of a frozen program they have to kill."
+    },
+    {
+      "number": 266,
+      "merged": "2026-12-02",
+      "title": "A dash in a multi-line message no longer stops a chat import",
+      "broken": "Importing an exported chat crashed and wrote nothing when a later line of a message held a spaced dash, like \"Option A - leaves at 7\".",
+      "changed": "A line now starts a new message only when it begins with a real date and time. Otherwise it joins the message above.",
+      "matters": "Ordinary chats with lists or notes in them export in full."
+    }
+  ]
+}

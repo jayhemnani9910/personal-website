@@ -1164,6 +1164,21 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "floci-io/floci-az", number: "#849", href: "https://github.com/floci-io/floci-az/pull/849" },
   { repo: "holistics/dbml", number: "#1062", href: "https://github.com/holistics/dbml/pull/1062" },
   { repo: "rohitkumbhar/surmai", number: "#404", href: "https://github.com/rohitkumbhar/surmai/pull/404" },
+  { repo: "Archmonger/django-dbbackup", number: "#690", href: "https://github.com/Archmonger/django-dbbackup/pull/690" },
+  { repo: "KnugiHK/WhatsApp-Chat-Exporter", number: "#266", href: "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/pull/266" },
+  { repo: "KnugiHK/WhatsApp-Chat-Exporter", number: "#267", href: "https://github.com/KnugiHK/WhatsApp-Chat-Exporter/pull/267" },
+  { repo: "anufrievroman/calcure", number: "#175", href: "https://github.com/anufrievroman/calcure/pull/175" },
+  { repo: "cachethq/core", number: "#497", href: "https://github.com/cachethq/core/pull/497" },
+  { repo: "docmd-io/docmd", number: "#314", href: "https://github.com/docmd-io/docmd/pull/314" },
+  { repo: "docmd-io/docmd", number: "#315", href: "https://github.com/docmd-io/docmd/pull/315" },
+  { repo: "garritfra/cell", number: "#130", href: "https://github.com/garritfra/cell/pull/130" },
+  { repo: "garritfra/cell", number: "#131", href: "https://github.com/garritfra/cell/pull/131" },
+  { repo: "garritfra/cell", number: "#133", href: "https://github.com/garritfra/cell/pull/133" },
+  { repo: "joke2k/faker", number: "#2525", href: "https://github.com/joke2k/faker/pull/2525" },
+  { repo: "productdevbook/hucre", number: "#656", href: "https://github.com/productdevbook/hucre/pull/656" },
+  { repo: "productdevbook/hucre", number: "#657", href: "https://github.com/productdevbook/hucre/pull/657" },
+  { repo: "taoqf/node-html-parser", number: "#335", href: "https://github.com/taoqf/node-html-parser/pull/335" },
+  { repo: "taoqf/node-html-parser", number: "#339", href: "https://github.com/taoqf/node-html-parser/pull/339" },
 ];
 
 /**

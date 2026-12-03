@@ -1,0 +1,15 @@
+{
+  "repo": "Archmonger/django-dbbackup",
+  "about": "A Django app that backs up and restores a site's database and media files.",
+  "stars": 1113,
+  "prs": [
+    {
+      "number": 690,
+      "merged": "2026-12-02",
+      "title": "Restoring a SQLite backup really brings the old data back",
+      "broken": "On a SQLite database in WAL mode, a restore copied the backup over the file, then SQLite replayed its leftover log on top. The command said it worked, but the data stayed unchanged.",
+      "changed": "The restore now goes through SQLite's own backup feature into the live connection, the same way backups are made.",
+      "matters": "A restore after a mistake gives back the saved data instead of quietly keeping the bad state."
+    }
+  ]
+}

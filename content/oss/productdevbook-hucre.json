@@ -1,0 +1,23 @@
+{
+  "repo": "productdevbook/hucre",
+  "about": "A TypeScript library that reads and writes spreadsheets as XLSX, CSV and ODS.",
+  "stars": 2279,
+  "prs": [
+    {
+      "number": 657,
+      "merged": "2026-12-02",
+      "title": "Timestamps without a time zone read the same on every computer",
+      "broken": "Reading CSV or JSON with type detection treated a timestamp without a zone as local time, so the same file gave a different moment on each computer. Plain dates were already read as UTC.",
+      "changed": "Such timestamps are now read as UTC, like plain dates. Timestamps with a zone are unchanged.",
+      "matters": "Data imported on servers in different places agrees."
+    },
+    {
+      "number": 656,
+      "merged": "2026-12-02",
+      "title": "Currency cells keep their cents when saved as ODS",
+      "broken": "Saving to ODS dropped the decimals of currency formats that Excel writes with the currency's country code first, so 1234.50 euros showed as 1,235.",
+      "changed": "The country code is now skipped when counting decimal places.",
+      "matters": "Money amounts look the same after saving as they did in Excel."
+    }
+  ]
+}

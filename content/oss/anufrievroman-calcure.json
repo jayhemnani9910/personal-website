@@ -1,0 +1,15 @@
+{
+  "repo": "anufrievroman/calcure",
+  "about": "A calendar and task manager that runs in the terminal.",
+  "stars": 2408,
+  "prs": [
+    {
+      "number": 175,
+      "merged": "2026-12-02",
+      "title": "Imported events keep the right time across clock changes",
+      "broken": "Events from an imported calendar showed one hour off when they fell on the other side of a daylight saving change from today, like a summer meeting viewed in winter.",
+      "changed": "Event times now use the local time zone's rules for each date, not today's offset for every date.",
+      "matters": "People see their meetings at the hour they really happen, all year."
+    }
+  ]
+}

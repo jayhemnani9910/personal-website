@@ -1,0 +1,15 @@
+{
+  "repo": "joke2k/faker",
+  "about": "A Python library that makes fake data, like names and addresses, for tests.",
+  "stars": 19506,
+  "prs": [
+    {
+      "number": 2525,
+      "merged": "2026-12-02",
+      "title": "Czech and Slovak birth numbers use real dates",
+      "broken": "Fake Czech and Slovak birth numbers picked the month apart from the day, so about 1 in 80 had dates like 31 September and failed a real check. Years ending in 00 lost a digit.",
+      "changed": "The month now comes from a real birth date, and the number is padded correctly.",
+      "matters": "Tests that check these numbers stop failing at random."
+    }
+  ]
+}

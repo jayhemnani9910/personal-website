@@ -1,0 +1,31 @@
+{
+  "repo": "garritfra/cell",
+  "about": "A fast spreadsheet editor for the terminal with Vim keys.",
+  "stars": 331,
+  "prs": [
+    {
+      "number": 130,
+      "merged": "2026-12-02",
+      "title": "Saving a CSV keeps the cells exactly as they were",
+      "broken": "Saving a CSV rewrote every cell that looked like a number, even untouched ones. ZIP codes lost leading zeros, phone numbers lost the plus sign, and long IDs were rounded.",
+      "changed": "Cells are now saved as the text that was read or typed. Formulas are still saved as their results.",
+      "matters": "Editing one cell no longer quietly damages the rest of the file."
+    },
+    {
+      "number": 133,
+      "merged": "2026-12-02",
+      "title": "Sorting a column of numbers and text no longer crashes",
+      "broken": "Sorting a column of mostly numbers with a few text cells, like \"5 kg\", could crash the editor and lose unsaved work.",
+      "changed": "Numbers now sort before text, and text sorts as before. Columns of only numbers or only text sort as they did.",
+      "matters": "Sorting real-world data is safe, and nobody loses edits to a crash."
+    },
+    {
+      "number": 131,
+      "merged": "2026-12-02",
+      "title": "CSV files with uneven rows open",
+      "broken": "A CSV whose rows had different numbers of fields would not open at all. Bank exports with a title line and hand-made files hit this.",
+      "changed": "Short rows now leave the missing cells empty, and a longer row widens the sheet.",
+      "matters": "Common exports open in the editor instead of failing with an error."
+    }
+  ]
+}
