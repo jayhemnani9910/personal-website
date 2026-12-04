@@ -10,6 +10,14 @@
       "broken": "Restoring a FreshRSS export encoded article titles and authors twice, so a title with an ampersand showed the raw code, and each restore added another layer.",
       "changed": "Titles and authors are decoded before they are encoded again on import.",
       "matters": "Moving or restoring a FreshRSS install keeps every article title as it was."
+    },
+    {
+      "number": 9686,
+      "merged": "2026-12-04",
+      "title": "Imported articles keep their podcast audio",
+      "broken": "Exporting a user and importing it again dropped every article's attachments, so a starred podcast episode came back without its audio, and refreshing the feed could not bring it back.",
+      "changed": "The import now reads the attachments the export already writes.",
+      "matters": "Moving or restoring a FreshRSS account keeps saved episodes playable."
     }
   ]
 }
