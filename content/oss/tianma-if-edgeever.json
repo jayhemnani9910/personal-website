@@ -10,6 +10,14 @@
       "broken": "When an Evernote note had tasks, each task's title and dates were glued onto the note's own, so the title got longer and the note lost its original dates.",
       "changed": "The importer now reads the title and dates only from the note itself, not from the tasks inside it.",
       "matters": "Notes moved over from Evernote look the same and stay in the right order by date."
+    },
+    {
+      "number": 969,
+      "merged": "2026-12-04",
+      "title": "Code blocks from older Evernote notes stay code",
+      "broken": "Notes written in Evernote before version 10 mark code blocks a little differently, so importing them turned code into separate, escaped paragraphs.",
+      "changed": "The import now accepts both ways of marking a code block.",
+      "matters": "Old notes with code come in as clean code blocks."
     }
   ]
 }

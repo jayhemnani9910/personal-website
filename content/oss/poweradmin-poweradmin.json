@@ -10,6 +10,14 @@
       "broken": "Importing a zone file stored @ literally in records, so www and mail pointed at a name like @.example.org that does not exist.",
       "changed": "@ in record data now means the zone itself, as in any zone file.",
       "matters": "Imported zones work right away, with no broken mail or web records."
+    },
+    {
+      "number": 1973,
+      "merged": "2026-12-03",
+      "title": "Imported zone files without an origin get full names",
+      "broken": "Importing a zone file with no $ORIGIN line stored short names like mail as they were, so the DNS server read them as wrong full names and mail could go astray.",
+      "changed": "Short names are now completed with the zone name on import.",
+      "matters": "Mail, name server and service records work right after an import."
     }
   ]
 }

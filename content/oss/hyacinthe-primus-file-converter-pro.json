@@ -61,6 +61,22 @@
       "broken": "Without Excel or LibreOffice, an empty cell in a row made the values after it shift left into the wrong columns. Numbers also came out as text, so sums gave zero.",
       "changed": "Empty cells now keep their place, and numbers, percentages and money stay numbers.",
       "matters": "Converted sheets have every value under the right heading and their totals add up."
+    },
+    {
+      "number": 44,
+      "merged": "2026-12-03",
+      "title": "Phone photos keep the right way up when converted",
+      "broken": "Converting a portrait phone photo to PNG, WEBP, JPG or other image formats gave a sideways picture, because the rotation note in the photo was dropped.",
+      "changed": "Photos are now turned upright before they are saved, and the rotation note is cleared so nothing turns twice.",
+      "matters": "Converted photos look the same as they did on the phone."
+    },
+    {
+      "number": 45,
+      "merged": "2026-12-03",
+      "title": "Text files with Russian or Greek turn into readable PDFs",
+      "broken": "Turning a text file into a PDF used a font with only Western letters, so Russian and Greek text came out as boxes while the app reported success.",
+      "changed": "The PDF now uses a common system font that has these letters, and falls back to the old font only when none is found.",
+      "matters": "Users of the app's Russian translation can turn their own text files into PDFs."
     }
   ]
 }

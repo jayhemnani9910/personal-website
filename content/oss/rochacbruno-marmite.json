@@ -18,6 +18,14 @@
       "broken": "A draft post in a series showed up on the public series page, and published parts linked to it as the next part.",
       "changed": "Series pages and next and previous links now leave drafts out, as tag and archive pages already did.",
       "matters": "Unfinished posts stay private until you publish them."
+    },
+    {
+      "number": 588,
+      "merged": "2026-12-03",
+      "title": "Drafts stay out of published pages' back-links",
+      "broken": "A draft that linked to a published post showed up in that post's back-links, with its title and address, for every reader to see.",
+      "changed": "Back-links on published content now skip drafts.",
+      "matters": "Unfinished posts stay hidden until they are published."
     }
   ]
 }

@@ -10,6 +10,14 @@
       "broken": "For French, German or Dutch invoices, a date like 05/03/2026 was read as 3 May instead of 5 March, silently, on the first twelve days of every month.",
       "changed": "Templates set to non-English languages now read numeric dates with the day first.",
       "matters": "Invoices from European suppliers get the right date."
+    },
+    {
+      "number": 804,
+      "merged": "2026-12-03",
+      "title": "Amounts written like 12 500 are read",
+      "broken": "An amount grouped with spaces, as on many European invoices, made the whole invoice fail with a missing template error.",
+      "changed": "The check for separators now really looks for spaces, so the space is stripped before the number is read.",
+      "matters": "Invoices from countries that group digits with spaces extract correctly."
     }
   ]
 }

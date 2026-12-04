@@ -1,0 +1,15 @@
+{
+  "repo": "darold/pgFormatter",
+  "about": "A tool that neatly formats PostgreSQL queries, from the command line or the web.",
+  "stars": 1963,
+  "prs": [
+    {
+      "number": 441,
+      "merged": "2026-12-03",
+      "title": "Removing comments no longer deletes text that has --",
+      "broken": "With comments turned off, a text value spread over several lines that had -- in it was deleted as if it were a comment, leaving broken SQL.",
+      "changed": "Only parts that start with -- are now treated as comments.",
+      "matters": "Formatting keeps the data in queries and the SQL still runs."
+    }
+  ]
+}

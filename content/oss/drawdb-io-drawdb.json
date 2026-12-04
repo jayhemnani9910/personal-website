@@ -18,6 +18,14 @@
       "broken": "Importing a MySQL or MariaDB schema dropped every index written inside the table definition, so the diagram and its exported SQL were missing them.",
       "changed": "Those indexes are now imported, unnamed ones get a generated name, and full-text and spatial keys are left out.",
       "matters": "Imported schemas keep their indexes, and exports run without errors."
+    },
+    {
+      "number": 1220,
+      "merged": "2026-12-03",
+      "title": "Imported Postgres time columns keep their time zone",
+      "broken": "Importing Postgres SQL turned TIMESTAMP WITH TIME ZONE into a plain TIMESTAMP. That is how database dumps write it, so every such column lost its zone, also in exported SQL.",
+      "changed": "That spelling is now read as TIMESTAMPTZ, and TIME WITH TIME ZONE as TIMETZ.",
+      "matters": "Diagrams made from a real database export the same column types back."
     }
   ]
 }
