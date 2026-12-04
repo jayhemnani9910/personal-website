@@ -69,6 +69,7 @@ export default async function RootLayout({
   return (
     <html lang="en" className={FONT_VARIABLES}>
       <head>
+        <link rel="describedby" href="/llms.txt" type="text/plain" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: jsonLd(SITE_GRAPH) }}
