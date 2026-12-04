@@ -1194,6 +1194,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "slhck/ffmpeg-normalize", number: "#329", href: "https://github.com/slhck/ffmpeg-normalize/pull/329" },
   { repo: "tianma-if/edgeever", number: "#969", href: "https://github.com/tianma-if/edgeever/pull/969" },
   { repo: "umputun/spot", number: "#393", href: "https://github.com/umputun/spot/pull/393" },
+  { repo: "FreshRSS/FreshRSS", number: "#9686", href: "https://github.com/FreshRSS/FreshRSS/pull/9686" },
 ];
 
 /**
