@@ -53,6 +53,14 @@
       "broken": "Running in local mode stopped with an error when there was no default SSH key, as on many CI machines, even though local mode never connects anywhere.",
       "changed": "Local mode now skips looking for the key.",
       "matters": "Playbooks run locally on CI runners and machines with other key types."
+    },
+    {
+      "number": 393,
+      "merged": "2026-12-04",
+      "title": "Local sync keeps excluded files",
+      "broken": "Syncing with delete turned on removed excluded files, like a database or .env, when run locally, while the same task over SSH kept them.",
+      "changed": "The local cleanup now skips excluded paths, and a pattern like .* no longer stops it from running.",
+      "matters": "Local deploys no longer wipe data and secrets that were meant to stay."
     }
   ]
 }

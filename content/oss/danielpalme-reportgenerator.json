@@ -10,6 +10,14 @@
       "broken": "Some coverage files add a checksum to each line. The tool read it as part of the hit count, so every line looked covered and an 80% project showed 100%.",
       "changed": "I made it read only the hit count and ignore the checksum.",
       "matters": "Coverage reports show the real number instead of a reassuring wrong one."
+    },
+    {
+      "number": 798,
+      "merged": "2026-12-03",
+      "title": "Coverage reports read the newer LCOV function lines",
+      "broken": "Newer LCOV files can list where a function ends. The reader took that number as part of the name, so methods were named like 8,unused and their ranges ran into the next class.",
+      "changed": "The end line is now read as the end line, and the name starts after it.",
+      "matters": "Function names and coverage numbers are right for reports from newer Python and C coverage tools."
     }
   ]
 }

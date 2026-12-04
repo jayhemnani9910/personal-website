@@ -45,6 +45,14 @@
       "changed": "Plural translations now count as set only when one of them has text, so the existing ones are kept.",
       "matters": "Updating translation files no longer wipes the plural forms translators already wrote.",
       "top": true
+    },
+    {
+      "number": 319,
+      "merged": "2026-12-03",
+      "title": "A string used again can get its translation back",
+      "broken": "When a text came back into the code after being removed, merging kept it marked as old, so its saved translation never reached the app.",
+      "changed": "A new opt-in merge setting keeps the active state from the fresh scan.",
+      "matters": "Translations come back when the text does, like the standard gettext tools do."
     }
   ]
 }

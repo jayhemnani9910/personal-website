@@ -37,6 +37,14 @@
       "changed": "Cover pictures are now kept when the output is FLAC. Real video tracks are still left out, as before.",
       "matters": "Music libraries keep their album art after normalizing.",
       "top": true
+    },
+    {
+      "number": 329,
+      "merged": "2026-12-03",
+      "title": "Audio tracks keep their own language and title",
+      "broken": "When choosing which audio tracks to normalize, the output tracks could get another track's language and title, so an English track was labelled Japanese.",
+      "changed": "Each output track now takes its labels from the track it came from.",
+      "matters": "Players pick and show the right language after normalizing."
     }
   ]
 }

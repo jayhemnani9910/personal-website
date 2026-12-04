@@ -1179,6 +1179,21 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "productdevbook/hucre", number: "#657", href: "https://github.com/productdevbook/hucre/pull/657" },
   { repo: "taoqf/node-html-parser", number: "#335", href: "https://github.com/taoqf/node-html-parser/pull/335" },
   { repo: "taoqf/node-html-parser", number: "#339", href: "https://github.com/taoqf/node-html-parser/pull/339" },
+  { repo: "Hyacinthe-primus/File-Converter-Pro", number: "#44", href: "https://github.com/Hyacinthe-primus/File-Converter-Pro/pull/44" },
+  { repo: "Hyacinthe-primus/File-Converter-Pro", number: "#45", href: "https://github.com/Hyacinthe-primus/File-Converter-Pro/pull/45" },
+  { repo: "danielpalme/ReportGenerator", number: "#798", href: "https://github.com/danielpalme/ReportGenerator/pull/798" },
+  { repo: "darold/pgFormatter", number: "#441", href: "https://github.com/darold/pgFormatter/pull/441" },
+  { repo: "drawdb-io/drawdb", number: "#1220", href: "https://github.com/drawdb-io/drawdb/pull/1220" },
+  { repo: "invoice-x/invoice2data", number: "#804", href: "https://github.com/invoice-x/invoice2data/pull/804" },
+  { repo: "itzg/docker-mc-backup", number: "#343", href: "https://github.com/itzg/docker-mc-backup/pull/343" },
+  { repo: "kz26/PyExcelerate", number: "#300", href: "https://github.com/kz26/PyExcelerate/pull/300" },
+  { repo: "php-gettext/Gettext", number: "#319", href: "https://github.com/php-gettext/Gettext/pull/319" },
+  { repo: "piratuks/invoice-builder", number: "#368", href: "https://github.com/piratuks/invoice-builder/pull/368" },
+  { repo: "poweradmin/poweradmin", number: "#1973", href: "https://github.com/poweradmin/poweradmin/pull/1973" },
+  { repo: "rochacbruno/marmite", number: "#588", href: "https://github.com/rochacbruno/marmite/pull/588" },
+  { repo: "slhck/ffmpeg-normalize", number: "#329", href: "https://github.com/slhck/ffmpeg-normalize/pull/329" },
+  { repo: "tianma-if/edgeever", number: "#969", href: "https://github.com/tianma-if/edgeever/pull/969" },
+  { repo: "umputun/spot", number: "#393", href: "https://github.com/umputun/spot/pull/393" },
 ];
 
 /**

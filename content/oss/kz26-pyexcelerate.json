@@ -10,6 +10,14 @@
       "broken": "A sheet named something like \"R&D\" produced a broken Excel file that other programs refused to open.",
       "changed": "Sheet names are now escaped when written into the file.",
       "matters": "Workbooks with any sheet name open in Excel and other tools."
+    },
+    {
+      "number": 300,
+      "merged": "2026-12-03",
+      "title": "A missing date no longer breaks the whole spreadsheet",
+      "broken": "A table with an empty date wrote a value Excel files cannot hold, so the saved file could not be opened by pandas or openpyxl.",
+      "changed": "A missing date is now written as an error cell, the same as a missing number.",
+      "matters": "Spreadsheets with gaps in a date column open normally."
     }
   ]
 }
