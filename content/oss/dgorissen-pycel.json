@@ -4,6 +4,22 @@
   "stars": 634,
   "prs": [
     {
+      "number": 193,
+      "merged": "2026-12-05",
+      "title": "Number comparisons match Excel at 15 digits",
+      "broken": "Formulas like 0.1 + 0.2 = 0.3 came out false, unlike Excel, so balance checks in spreadsheets went to their error branch.",
+      "changed": "Comparisons now round numbers to the 15 digits Excel keeps before comparing them.",
+      "matters": "Spreadsheets give the same yes or no answers in pycel as in Excel."
+    },
+    {
+      "number": 192,
+      "merged": "2026-12-05",
+      "title": "Conditional sums and counts match dates typed as text",
+      "broken": "A date typed into a condition, like on or after 2024-02-01, matched nothing, so conditional sums and counts over dates returned zero.",
+      "changed": "A condition that reads as a date is now compared as a date.",
+      "matters": "Monthly and date-range totals come out the same as in Excel."
+    },
+    {
       "number": 183,
       "merged": "2026-11-28",
       "title": "Sums over OFFSET and INDIRECT ranges work",

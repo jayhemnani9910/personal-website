@@ -4,6 +4,14 @@
   "stars": 35933,
   "prs": [
     {
+      "number": 3680,
+      "merged": "2026-12-05",
+      "title": "A broken record at the end of a stream is reported once",
+      "broken": "In record-separated mode, a broken record at the end of the input was reported twice, and with error streaming it became an extra error value.",
+      "changed": "jq now remembers it already reported the broken record and ends quietly if the input stops before the next record.",
+      "matters": "Scripts reading jq's errors see each problem once, as in the last release."
+    },
+    {
       "number": 3679,
       "merged": "2026-10-25",
       "title": "Dates without a day land on the 1st, not the month before",
