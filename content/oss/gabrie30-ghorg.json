@@ -4,6 +4,14 @@
   "stars": 2166,
   "prs": [
     {
+      "number": 722,
+      "merged": "2026-12-05",
+      "title": "Protect mode keeps unpushed commits on the main branch",
+      "broken": "With the protect option on, cloning again reset the main branch and lost its unpushed commits whenever a different branch was checked out.",
+      "changed": "ghorg now also checks the branch it updates and skips the repo when that branch has unpushed commits.",
+      "matters": "People who refresh many repos at once don't lose local work."
+    },
+    {
       "number": 713,
       "merged": "2026-11-13",
       "title": "Pruning a Gitea backup no longer deletes every clone",

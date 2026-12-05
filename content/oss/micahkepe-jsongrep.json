@@ -4,6 +4,14 @@
   "stars": 678,
   "prs": [
     {
+      "number": 68,
+      "merged": "2026-12-05",
+      "title": "Dates in TOML files print as plain text",
+      "broken": "Querying a date in a TOML file printed an internal wrapper object instead of the date itself.",
+      "changed": "Dates and times from TOML now come out as their plain text value.",
+      "matters": "Config file queries return the dates people expect, ready for scripts."
+    },
+    {
       "number": 67,
       "merged": "2026-11-30",
       "title": "Optional groups at the start of a query match correctly",

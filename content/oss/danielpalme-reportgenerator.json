@@ -4,6 +4,14 @@
   "stars": 3114,
   "prs": [
     {
+      "number": 799,
+      "merged": "2026-12-05",
+      "title": "GCC coverage reports keep partly covered lines",
+      "broken": "Lines that GCC marks as only partly run were dropped from coverage reports, and their branch counts were added to the wrong line.",
+      "changed": "The gcov reader now understands the mark GCC adds to those lines.",
+      "matters": "C and C++ reports point at exactly the lines whose other paths were never tested."
+    },
+    {
       "number": 796,
       "merged": "2026-11-20",
       "title": "Coverage files with line checksums report the right coverage",

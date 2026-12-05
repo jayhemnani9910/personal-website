@@ -4,6 +4,14 @@
   "stars": 553,
   "prs": [
     {
+      "number": 395,
+      "merged": "2026-12-05",
+      "title": "Copying one matched file into a folder works",
+      "broken": "A copy step that matched files by pattern failed when exactly one file matched and the target was a folder, so deploys broke depending on how many files there were.",
+      "changed": "A single file now goes inside the target when it is an existing folder or ends with a slash, like cp, and marking it executable happens as it is written.",
+      "matters": "Deploys behave the same whether one file matches or many."
+    },
+    {
       "number": 377,
       "merged": "2026-11-19",
       "title": "Replacing a line only changes the lines that match",
