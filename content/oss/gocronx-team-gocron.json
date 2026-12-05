@@ -1,0 +1,15 @@
+{
+  "repo": "gocronx-team/gocron",
+  "about": "A web-based scheduler that runs timed jobs across many servers.",
+  "stars": 786,
+  "prs": [
+    {
+      "number": 303,
+      "merged": "2026-12-05",
+      "title": "A single-instance task no longer runs twice at once",
+      "broken": "A task set to run one copy at a time still started a second copy when the first was busy. The log said Cancel and then showed Success.",
+      "changed": "The overlapping run is now really skipped, and the first run keeps its running mark.",
+      "matters": "Jobs like backups or billing no longer run twice and step on each other."
+    }
+  ]
+}

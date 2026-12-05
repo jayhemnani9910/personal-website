@@ -1210,6 +1210,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "piratuks/invoice-builder", number: "#372", href: "https://github.com/piratuks/invoice-builder/pull/372" },
   { repo: "studyzy/imewlconverter", number: "#439", href: "https://github.com/studyzy/imewlconverter/pull/439" },
   { repo: "umputun/spot", number: "#394", href: "https://github.com/umputun/spot/pull/394" },
+  { repo: "gocronx-team/gocron", number: "#303", href: "https://github.com/gocronx-team/gocron/pull/303" },
 ];
 
 /**
