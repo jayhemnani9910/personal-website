@@ -1222,6 +1222,10 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "dgorissen/pycel", number: "#192", href: "https://github.com/dgorissen/pycel/pull/192" },
   { repo: "dgorissen/pycel", number: "#193", href: "https://github.com/dgorissen/pycel/pull/193" },
   { repo: "jqlang/jq", number: "#3680", href: "https://github.com/jqlang/jq/pull/3680" },
+  { repo: "danielpalme/ReportGenerator", number: "#799", href: "https://github.com/danielpalme/ReportGenerator/pull/799" },
+  { repo: "gabrie30/ghorg", number: "#722", href: "https://github.com/gabrie30/ghorg/pull/722" },
+  { repo: "micahkepe/jsongrep", number: "#68", href: "https://github.com/micahkepe/jsongrep/pull/68" },
+  { repo: "umputun/spot", number: "#395", href: "https://github.com/umputun/spot/pull/395" },
 ];
 
 /**
