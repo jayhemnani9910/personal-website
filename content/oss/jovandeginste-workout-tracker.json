@@ -18,6 +18,14 @@
       "broken": "Uploading a zip or a FitoTrack backup with the type left on auto gave every workout the type of the first one, so a ride after a run was saved as a run.",
       "changed": "The type is now worked out for each workout in the upload.",
       "matters": "People importing a batch of workouts get rides, runs and other activities saved correctly."
+    },
+    {
+      "number": 945,
+      "merged": "2026-12-04",
+      "title": "Climb totals no longer jump to hundreds of kilometers",
+      "broken": "Workouts from Garmin or MapMyFitness files with points missing a height counted each one as 0 m. An 18 km skate showed 126 km of climbing.",
+      "changed": "Points with no height are now left out of the climb and lowest-height numbers.",
+      "matters": "Elevation stats for imported workouts are believable again."
     }
   ]
 }

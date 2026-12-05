@@ -18,6 +18,14 @@
       "broken": "Notes written in Evernote before version 10 mark code blocks a little differently, so importing them turned code into separate, escaped paragraphs.",
       "changed": "The import now accepts both ways of marking a code block.",
       "matters": "Old notes with code come in as clean code blocks."
+    },
+    {
+      "number": 970,
+      "merged": "2026-12-04",
+      "title": "Imported notes keep their struck-through text",
+      "broken": "Struck-through text in imported Evernote notes came out plain, so finished tasks and old prices read as current.",
+      "changed": "Strikethrough from imported notes is now kept and shown as struck through.",
+      "matters": "Notes keep their meaning after moving over from Evernote or Flomo."
     }
   ]
 }

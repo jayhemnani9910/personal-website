@@ -10,6 +10,14 @@
       "broken": "A monthly recurring transaction on the 29th to 31st moved to the 28th for good after February, so rent and projected balances drifted.",
       "changed": "Each next date now goes back to the original day when the month has it.",
       "matters": "Budgets and future balances use the right dates all year."
+    },
+    {
+      "number": 705,
+      "merged": "2026-12-05",
+      "title": "QIF imports read comma-decimal amounts right",
+      "broken": "QIF files from banks that write amounts like 19,78 were imported wrong with no warning: a 19.78 coffee became 1978.00 and a 1,234.56 rent became 1.23.",
+      "changed": "A comma followed by one or two final digits is now read as the decimal point. Other amounts parse as before.",
+      "matters": "Bank imports from Europe and other comma-decimal places get the right numbers."
     }
   ]
 }

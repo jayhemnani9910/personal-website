@@ -9,7 +9,8 @@
       "title": "Word documents turn into Markdown without stray text",
       "broken": "Converting a Word file printed deleted tracked changes, hidden page number codes, and split a heading at the very top onto two lines.",
       "changed": "Only the visible text of the document is now kept.",
-      "matters": "The Markdown reads like the document you see in Word."
+      "matters": "The Markdown reads like the document you see in Word.",
+      "top": true
     },
     {
       "number": 118,
@@ -17,7 +18,25 @@
       "title": "Spreadsheet dates show as dates",
       "broken": "Date cells in Excel files came out as raw serial numbers like 45366 instead of a date.",
       "changed": "Dates are now written as year, month and day, with the time when the cell has one.",
-      "matters": "Tables made from spreadsheets can be read without decoding the numbers."
+      "matters": "Tables made from spreadsheets can be read without decoding the numbers.",
+      "top": true
+    },
+    {
+      "number": 120,
+      "merged": "2026-12-04",
+      "title": "Line breaks inside Word and PowerPoint text are kept",
+      "broken": "Line breaks inside a Word paragraph or a PowerPoint text box were lost, so lines like a name and an address ran together. Some paragraphs also started with stray tabs.",
+      "changed": "Line breaks and tabs are now placed where they are in the document.",
+      "matters": "Addresses, poems and lists come out readable instead of glued together."
+    },
+    {
+      "number": 121,
+      "merged": "2026-12-04",
+      "title": "Tables stay intact when a cell has a line break or a bar",
+      "broken": "A table cell with a line break or a | character split the row or added a column, so the values after it landed in the wrong columns.",
+      "changed": "Those characters are now escaped inside cells, so each value stays in its own cell.",
+      "matters": "Spreadsheets and document tables turn into Markdown tables you can trust.",
+      "top": true
     }
   ]
 }

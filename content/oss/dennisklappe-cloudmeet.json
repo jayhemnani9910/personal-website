@@ -18,6 +18,14 @@
       "broken": "The reschedule link let a guest move a meeting outside the host's hours, onto another booking, or onto a busy calendar slot.",
       "changed": "A new time is now checked the same way as a fresh booking, with the meeting's usual length.",
       "matters": "Hosts no longer get meetings at hours they never offered."
+    },
+    {
+      "number": 47,
+      "merged": "2026-12-04",
+      "title": "Outlook vacations and later events now block bookings",
+      "broken": "Visitors could book a host during an Outlook out-of-office, such as a vacation. Events past the first page of the calendar were also treated as free.",
+      "changed": "Out-of-office time now counts as busy, and every page of the calendar is read.",
+      "matters": "People can no longer book meetings when the host is away or already busy."
     }
   ]
 }

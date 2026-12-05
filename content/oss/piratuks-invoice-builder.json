@@ -18,6 +18,14 @@
       "broken": "A discount over the whole invoice was rounded line by line, so the shares did not add up and item prices in the e-invoice file were changed to cover the gap.",
       "changed": "The discount is now split once, in whole cents, and the e-invoice, totals and PDF all use the same split.",
       "matters": "E-invoices pass validation and show the prices that were actually charged."
+    },
+    {
+      "number": 372,
+      "merged": "2026-12-05",
+      "title": "Reports put invoices in the right month",
+      "broken": "An invoice issued on the evening of 30 November in Los Angeles was counted in December's report, and its date picker showed 1 December.",
+      "changed": "Report ranges and the date picker now use the local start and end of each day.",
+      "matters": "Monthly totals match the dates on the invoices, in any time zone."
     }
   ]
 }
