@@ -4,12 +4,30 @@
   "stars": 881,
   "prs": [
     {
+      "number": 496,
+      "merged": "2026-12-05",
+      "title": "Merged PDFs keep their page size and fonts",
+      "broken": "Merging or copying pages lost settings a page takes from its parent, so A4 pages from XeLaTeX came out Letter size, and pages could lose their fonts and text.",
+      "changed": "Copied pages now carry their inherited page size, crop box, rotation and fonts with them.",
+      "matters": "Merged documents look the same as the files they came from.",
+      "top": true
+    },
+    {
+      "number": 505,
+      "merged": "2026-12-05",
+      "title": "Redacting a LibreOffice PDF no longer blanks the page",
+      "broken": "Redacting text in a PDF made by LibreOffice, Chrome or Word reported success, but every page it touched came out blank.",
+      "changed": "Redaction now writes the page's text and tags back in the same form it read them.",
+      "matters": "Redacted documents keep their content, with only the chosen text blacked out."
+    },
+    {
       "number": 490,
       "merged": "2026-11-18",
       "title": "Text extraction reads text inside templates",
       "broken": "Pulling text out of a page skipped anything inside an embedded template, so some pages came out empty.",
       "changed": "Text extraction now follows those templates and reads their text too.",
-      "matters": "Pages built from templates, like many saved by macOS, give back all their text."
+      "matters": "Pages built from templates, like many saved by macOS, give back all their text.",
+      "top": true
     },
     {
       "number": 489,
@@ -17,7 +35,8 @@
       "title": "Optimizing a PDF no longer loses its text",
       "broken": "Shrinking some PDFs pointed fonts at the wrong parts of the file, so text disappeared from the result.",
       "changed": "Shared parts of the file are now renumbered once, so every font keeps pointing at the right place.",
-      "matters": "Optimized PDFs look the same as the originals."
+      "matters": "Optimized PDFs look the same as the originals.",
+      "top": true
     }
   ]
 }

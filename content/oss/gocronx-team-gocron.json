@@ -4,6 +4,14 @@
   "stars": 786,
   "prs": [
     {
+      "number": 304,
+      "merged": "2026-12-05",
+      "title": "Exported tasks stay disabled and keep their secrets list",
+      "broken": "Exporting and importing tasks turned disabled tasks back on, so they ran again, and widened each task's secrets list to every secret.",
+      "changed": "Export now saves whether a task is disabled and which secrets it may use, and import restores both.",
+      "matters": "Moving or restoring tasks does not start jobs or expose secrets by surprise."
+    },
+    {
       "number": 303,
       "merged": "2026-12-05",
       "title": "A single-instance task no longer runs twice at once",

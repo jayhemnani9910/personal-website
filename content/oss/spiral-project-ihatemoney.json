@@ -1,0 +1,15 @@
+{
+  "repo": "spiral-project/ihatemoney",
+  "about": "A web app for sharing expenses within a group.",
+  "stars": 1400,
+  "prs": [
+    {
+      "number": 1483,
+      "merged": "2026-12-05",
+      "title": "Importing the same file twice no longer doubles bills",
+      "broken": "Importing an export a second time added every bill shared by several people again, so all balances doubled.",
+      "changed": "Bills already in the project are now recognised whatever order their people are listed in.",
+      "matters": "Group balances stay right when a file is imported again."
+    }
+  ]
+}

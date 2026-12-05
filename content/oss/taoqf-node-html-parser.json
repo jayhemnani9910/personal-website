@@ -4,6 +4,14 @@
   "stars": 1246,
   "prs": [
     {
+      "number": 346,
+      "merged": "2026-12-05",
+      "title": "Dropdowns without closing tags keep all their options",
+      "broken": "A dropdown written without closing option tags, common on minified pages, kept only one of its options, and the content after it ended up inside the dropdown.",
+      "changed": "A new option or group now closes the one before it, as browsers do.",
+      "matters": "Pages scraped with the parser keep every choice in their dropdowns."
+    },
+    {
       "number": 339,
       "merged": "2026-12-03",
       "title": "Text of a block holding a script keeps the script as written",

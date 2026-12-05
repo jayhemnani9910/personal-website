@@ -4,6 +4,14 @@
   "stars": 2945,
   "prs": [
     {
+      "number": 834,
+      "merged": "2026-12-05",
+      "title": "1Password import keeps typed-in two-factor secrets",
+      "broken": "Importing a 1Password export silently dropped two-factor secrets that had been typed in rather than scanned from a QR code.",
+      "changed": "The import now keeps those secrets as well as QR code links.",
+      "matters": "People moving from 1Password keep all their two-factor logins."
+    },
+    {
       "number": 812,
       "merged": "2026-11-28",
       "title": "Bitwarden import keeps two-factor secrets",

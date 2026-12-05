@@ -1211,6 +1211,13 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "studyzy/imewlconverter", number: "#439", href: "https://github.com/studyzy/imewlconverter/pull/439" },
   { repo: "umputun/spot", number: "#394", href: "https://github.com/umputun/spot/pull/394" },
   { repo: "gocronx-team/gocron", number: "#303", href: "https://github.com/gocronx-team/gocron/pull/303" },
+  { repo: "carlos7ags/folio", number: "#496", href: "https://github.com/carlos7ags/folio/pull/496" },
+  { repo: "carlos7ags/folio", number: "#505", href: "https://github.com/carlos7ags/folio/pull/505" },
+  { repo: "gocronx-team/gocron", number: "#304", href: "https://github.com/gocronx-team/gocron/pull/304" },
+  { repo: "mr-fatalyst/oxyde", number: "#61", href: "https://github.com/mr-fatalyst/oxyde/pull/61" },
+  { repo: "padloc/padloc", number: "#834", href: "https://github.com/padloc/padloc/pull/834" },
+  { repo: "spiral-project/ihatemoney", number: "#1483", href: "https://github.com/spiral-project/ihatemoney/pull/1483" },
+  { repo: "taoqf/node-html-parser", number: "#346", href: "https://github.com/taoqf/node-html-parser/pull/346" },
 ];
 
 /**
