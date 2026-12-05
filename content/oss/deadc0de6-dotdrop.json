@@ -4,6 +4,14 @@
   "stars": 1957,
   "prs": [
     {
+      "number": 499,
+      "merged": "2026-12-05",
+      "title": "Update no longer deletes files another profile needs",
+      "broken": "Running update removed files from the dotfiles folder that the install was told to skip, even though another profile still needed them.",
+      "changed": "Update now leaves alone the files that install skips on purpose.",
+      "matters": "People who share one dotfiles folder across machines don't lose files for their other setups."
+    },
+    {
       "number": 497,
       "merged": "2026-11-17",
       "title": "Uninstall no longer deletes your saved dotfiles",
