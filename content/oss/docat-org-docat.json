@@ -10,6 +10,14 @@
       "broken": "Uploading over an existing version deleted its tags like latest, so those links broke. With an icon and one version, the upload failed with an error and the docs were gone.",
       "changed": "An upload now replaces only that version's files. Deleting the last version removes the whole project, icon included.",
       "matters": "Teams can publish a fixed build of their docs without losing links or the docs themselves."
+    },
+    {
+      "number": 950,
+      "merged": "2026-12-04",
+      "title": "A crafted version name can no longer delete every project",
+      "broken": "Deleting a version named with two dots, sent in encoded form, removed the docs of every project on the server, not just one version.",
+      "changed": "Names that are a single or double dot are now rejected on every route.",
+      "matters": "One project's token can no longer wipe out everyone's documentation."
     }
   ]
 }

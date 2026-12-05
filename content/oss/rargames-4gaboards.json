@@ -10,6 +10,14 @@
       "broken": "Importing a Trello board turned every label the same red. Boards exported from older versions of 4ga Boards had the same problem.",
       "changed": "Trello's colour names and the old 4ga Boards names are now matched to the closest board colour.",
       "matters": "Moved boards keep the label colours teams use to sort their work."
+    },
+    {
+      "number": 1193,
+      "merged": "2026-12-04",
+      "title": "Imported boards keep their done lists",
+      "broken": "Exporting a board and importing it again lost which list was the done list, unless it had a name like Done. Its cards came back as not done, and an extra empty list appeared.",
+      "changed": "The import now reads the done flag from the export correctly.",
+      "matters": "Moving a board between servers keeps finished work marked as finished."
     }
   ]
 }

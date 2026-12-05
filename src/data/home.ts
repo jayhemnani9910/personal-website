@@ -1195,6 +1195,21 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "tianma-if/edgeever", number: "#969", href: "https://github.com/tianma-if/edgeever/pull/969" },
   { repo: "umputun/spot", number: "#393", href: "https://github.com/umputun/spot/pull/393" },
   { repo: "FreshRSS/FreshRSS", number: "#9686", href: "https://github.com/FreshRSS/FreshRSS/pull/9686" },
+  { repo: "RARgames/4gaBoards", number: "#1193", href: "https://github.com/RARgames/4gaBoards/pull/1193" },
+  { repo: "Skardyy/mcat", number: "#120", href: "https://github.com/Skardyy/mcat/pull/120" },
+  { repo: "Skardyy/mcat", number: "#121", href: "https://github.com/Skardyy/mcat/pull/121" },
+  { repo: "darrenburns/posting", number: "#413", href: "https://github.com/darrenburns/posting/pull/413" },
+  { repo: "dennisklappe/CloudMeet", number: "#47", href: "https://github.com/dennisklappe/CloudMeet/pull/47" },
+  { repo: "docat-org/docat", number: "#950", href: "https://github.com/docat-org/docat/pull/950" },
+  { repo: "gcovr/gcovr", number: "#1345", href: "https://github.com/gcovr/gcovr/pull/1345" },
+  { repo: "jovandeginste/workout-tracker", number: "#945", href: "https://github.com/jovandeginste/workout-tracker/pull/945" },
+  { repo: "tashfeenahmed/freellmapi", number: "#2254", href: "https://github.com/tashfeenahmed/freellmapi/pull/2254" },
+  { repo: "tianma-if/edgeever", number: "#970", href: "https://github.com/tianma-if/edgeever/pull/970" },
+  { repo: "PHPOffice/PhpSpreadsheet", number: "#5145", href: "https://github.com/PHPOffice/PhpSpreadsheet/pull/5145" },
+  { repo: "eitchtee/WYGIWYH", number: "#705", href: "https://github.com/eitchtee/WYGIWYH/pull/705" },
+  { repo: "piratuks/invoice-builder", number: "#372", href: "https://github.com/piratuks/invoice-builder/pull/372" },
+  { repo: "studyzy/imewlconverter", number: "#439", href: "https://github.com/studyzy/imewlconverter/pull/439" },
+  { repo: "umputun/spot", number: "#394", href: "https://github.com/umputun/spot/pull/394" },
 ];
 
 /**

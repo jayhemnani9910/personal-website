@@ -1,0 +1,15 @@
+{
+  "repo": "darrenburns/posting",
+  "about": "A terminal app for testing HTTP APIs, like Postman in the terminal.",
+  "stars": 12672,
+  "prs": [
+    {
+      "number": 413,
+      "merged": "2026-12-04",
+      "title": "Pasted curl commands send form fields correctly",
+      "broken": "Pasting a curl command with a login form encoded the form values a second time. The server got garbled values, such as an email with %40 instead of @.",
+      "changed": "Form values from the pasted command are now decoded first, so they are sent once, as curl sends them.",
+      "matters": "Requests copied from the browser work in the app straight away."
+    }
+  ]
+}

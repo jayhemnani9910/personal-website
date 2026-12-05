@@ -18,6 +18,14 @@
       "broken": "VLOOKUP and HLOOKUP with an exact match treated an empty cell as a match for an empty lookup value, returning a result where Excel gives #N/A.",
       "changed": "An exact match now skips empty cells, the same way MATCH already did, for both lookups.",
       "matters": "Spreadsheets with blank rows give the same lookup results as in Excel."
+    },
+    {
+      "number": 5145,
+      "merged": "2026-12-05",
+      "title": "COUNTIF now counts empty cells",
+      "broken": "Counting empty cells with COUNTIF, or cells not equal to a value, gave wrong totals. Empty cells were thrown away before the check, so they could never match.",
+      "changed": "Empty cells now stay in the range and are matched the way Excel matches them.",
+      "matters": "Spreadsheets that count blanks or exclusions give the same numbers as in Excel."
     }
   ]
 }

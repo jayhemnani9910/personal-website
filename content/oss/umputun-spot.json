@@ -61,6 +61,14 @@
       "broken": "Syncing with delete turned on removed excluded files, like a database or .env, when run locally, while the same task over SSH kept them.",
       "changed": "The local cleanup now skips excluded paths, and a pattern like .* no longer stops it from running.",
       "matters": "Local deploys no longer wipe data and secrets that were meant to stay."
+    },
+    {
+      "number": 394,
+      "merged": "2026-12-05",
+      "title": "Scripts run when a secret has a path-like name",
+      "broken": "A multi-line script using a secret named like myapp/db-password stopped before its first line with a shell error. One-line commands printed an error first.",
+      "changed": "Secrets whose names cannot be shell variables are now left out of the script's variables.",
+      "matters": "Deploys that follow the README's own secret naming no longer fail."
     }
   ]
 }

@@ -10,6 +10,14 @@
       "broken": "Asking for a Coveralls report from a source tarball or a Docker build without git history made the tool crash and write no reports at all.",
       "changed": "I made the git check accept a no, so the report is simply written without the git details.",
       "matters": "Builds from release tarballs and containers get their coverage reports again."
+    },
+    {
+      "number": 1345,
+      "merged": "2026-12-04",
+      "title": "Writing a report to /dev/null no longer deletes it",
+      "broken": "Sending a report to /dev/null crashed for normal users. Run as root, as in most CI containers, gcovr deleted /dev/null and replaced it with a plain file.",
+      "changed": "The write check no longer removes a path that already existed.",
+      "matters": "CI jobs keep a working /dev/null, so later steps do not break in strange ways."
     }
   ]
 }

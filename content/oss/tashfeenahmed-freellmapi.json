@@ -61,6 +61,14 @@
       "broken": "Through the Ollama-style connection, long answers were cut at 1024 tokens, and asking for no limit returned a single token.",
       "changed": "I made the length limit apply only when a real positive number is given, and use a larger default otherwise.",
       "matters": "Chat apps like Open WebUI get full answers instead of cut-off ones."
+    },
+    {
+      "number": 2254,
+      "merged": "2026-12-04",
+      "title": "Image prompts on the generate endpoint reach a vision model",
+      "broken": "Images sent to the Ollama-style generate endpoint were dropped. The prompt went to a text-only model that answered without ever seeing the picture. Stop words were dropped too.",
+      "changed": "The generate endpoint now passes images and stop words through, the same way chat does.",
+      "matters": "Apps that ask about pictures get real answers instead of guesses."
     }
   ]
 }
