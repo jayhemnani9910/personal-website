@@ -1218,6 +1218,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "padloc/padloc", number: "#834", href: "https://github.com/padloc/padloc/pull/834" },
   { repo: "spiral-project/ihatemoney", number: "#1483", href: "https://github.com/spiral-project/ihatemoney/pull/1483" },
   { repo: "taoqf/node-html-parser", number: "#346", href: "https://github.com/taoqf/node-html-parser/pull/346" },
+  { repo: "deadc0de6/dotdrop", number: "#499", href: "https://github.com/deadc0de6/dotdrop/pull/499" },
 ];
 
 /**
