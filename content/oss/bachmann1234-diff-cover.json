@@ -4,6 +4,14 @@
   "stars": 851,
   "prs": [
     {
+      "number": 669,
+      "merged": "2026-12-06",
+      "title": "ESLint checks work on errors and TypeScript files",
+      "broken": "The ESLint check crashed whenever ESLint found an error, and skipped TypeScript files, so a change full of problems could pass.",
+      "changed": "ESLint findings are now reported normally, and TypeScript and other JavaScript file types are checked.",
+      "matters": "Teams that gate pull requests on lint quality get real results."
+    },
+    {
       "number": 657,
       "merged": "2026-11-17",
       "title": "LCOV reports work from a subfolder",

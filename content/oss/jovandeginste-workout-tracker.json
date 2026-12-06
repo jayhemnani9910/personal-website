@@ -4,12 +4,21 @@
   "stars": 1255,
   "prs": [
     {
+      "number": 950,
+      "merged": "2026-12-05",
+      "title": "Multisport workouts import with their full distance",
+      "broken": "A run, bike and run file imported with only the first leg's numbers, so a 37 km workout showed as 5 km with over an hour of pause.",
+      "changed": "Files with several legs now take their totals from the whole track.",
+      "matters": "Triathletes see the right distance, time and speed."
+    },
+    {
       "number": 932,
       "merged": "2026-11-28",
       "title": "Fast GPS tracks keep their real timing",
       "broken": "For tracks recorded several times a second, gaps under one second were rounded to zero, so speed and pace on the map came out wrong.",
       "changed": "Time between track points now keeps fractions of a second.",
-      "matters": "Speed and pace are right for watches and apps that record often."
+      "matters": "Speed and pace are right for watches and apps that record often.",
+      "top": true
     },
     {
       "number": 920,
@@ -17,7 +26,8 @@
       "title": "Each workout in a zip upload gets its own type",
       "broken": "Uploading a zip or a FitoTrack backup with the type left on auto gave every workout the type of the first one, so a ride after a run was saved as a run.",
       "changed": "The type is now worked out for each workout in the upload.",
-      "matters": "People importing a batch of workouts get rides, runs and other activities saved correctly."
+      "matters": "People importing a batch of workouts get rides, runs and other activities saved correctly.",
+      "top": true
     },
     {
       "number": 945,
@@ -25,7 +35,8 @@
       "title": "Climb totals no longer jump to hundreds of kilometers",
       "broken": "Workouts from Garmin or MapMyFitness files with points missing a height counted each one as 0 m. An 18 km skate showed 126 km of climbing.",
       "changed": "Points with no height are now left out of the climb and lowest-height numbers.",
-      "matters": "Elevation stats for imported workouts are believable again."
+      "matters": "Elevation stats for imported workouts are believable again.",
+      "top": true
     }
   ]
 }

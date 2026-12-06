@@ -1226,6 +1226,13 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "gabrie30/ghorg", number: "#722", href: "https://github.com/gabrie30/ghorg/pull/722" },
   { repo: "micahkepe/jsongrep", number: "#68", href: "https://github.com/micahkepe/jsongrep/pull/68" },
   { repo: "umputun/spot", number: "#395", href: "https://github.com/umputun/spot/pull/395" },
+  { repo: "Hyacinthe-primus/File-Converter-Pro", number: "#48", href: "https://github.com/Hyacinthe-primus/File-Converter-Pro/pull/48" },
+  { repo: "coderaiser/putout", number: "#249", href: "https://github.com/coderaiser/putout/pull/249" },
+  { repo: "dorny/test-reporter", number: "#886", href: "https://github.com/dorny/test-reporter/pull/886" },
+  { repo: "dorny/test-reporter", number: "#887", href: "https://github.com/dorny/test-reporter/pull/887" },
+  { repo: "floci-io/floci-az", number: "#886", href: "https://github.com/floci-io/floci-az/pull/886" },
+  { repo: "jovandeginste/workout-tracker", number: "#950", href: "https://github.com/jovandeginste/workout-tracker/pull/950" },
+  { repo: "Bachmann1234/diff_cover", number: "#669", href: "https://github.com/Bachmann1234/diff_cover/pull/669" },
 ];
 
 /**
