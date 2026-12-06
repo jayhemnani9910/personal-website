@@ -4,6 +4,14 @@
   "stars": 804,
   "prs": [
     {
+      "number": 249,
+      "merged": "2026-12-05",
+      "title": "Auto-fix no longer breaks files that export an empty function",
+      "broken": "Auto-fixing a file that exported an empty function removed the function's declaration, so loading the file crashed.",
+      "changed": "Two rules no longer undo each other's change on that pattern, so the declaration stays.",
+      "matters": "Running the fixer on a project can't leave it with code that fails to load."
+    },
+    {
       "number": 248,
       "merged": "2026-11-28",
       "title": "Exported variables are left alone",

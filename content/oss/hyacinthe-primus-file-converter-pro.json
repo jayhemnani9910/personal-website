@@ -4,6 +4,14 @@
   "stars": 605,
   "prs": [
     {
+      "number": 48,
+      "merged": "2026-12-05",
+      "title": "TAR archives keep their folders",
+      "broken": "Compressing folders to TAR flattened every file to its bare name, so files with the same name overwrote each other, and with delete originals on, photos were lost.",
+      "changed": "TAR archives now keep each file inside its folder, as ZIP and 7Z already did.",
+      "matters": "Backing up folders to TAR no longer loses files that share a name."
+    },
+    {
       "number": 35,
       "merged": "2026-11-18",
       "title": "Optimizing Word and PowerPoint files keeps transparent images",

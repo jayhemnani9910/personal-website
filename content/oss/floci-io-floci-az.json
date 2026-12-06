@@ -4,6 +4,14 @@
   "stars": 866,
   "prs": [
     {
+      "number": 886,
+      "merged": "2026-12-05",
+      "title": "Counts and totals come back in the shape Azure uses",
+      "broken": "Queries asking for a count or maximum under a name returned a bare number, or one empty row per document, unlike Azure.",
+      "changed": "These queries now return one row keyed by the chosen name, as Azure does.",
+      "matters": "Code tested against the emulator works the same against real Azure."
+    },
+    {
       "number": 629,
       "merged": "2026-11-05",
       "title": "Shared download links keep the file name and type they ask for",
