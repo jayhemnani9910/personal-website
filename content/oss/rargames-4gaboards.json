@@ -18,6 +18,14 @@
       "broken": "Exporting a board and importing it again lost which list was the done list, unless it had a name like Done. Its cards came back as not done, and an extra empty list appeared.",
       "changed": "The import now reads the done flag from the export correctly.",
       "matters": "Moving a board between servers keeps finished work marked as finished."
+    },
+    {
+      "number": 1195,
+      "merged": "2026-12-07",
+      "title": "Deleting a list also removes its cards",
+      "broken": "After deleting a list, its cards still counted in the project progress, came back from the board's data and showed up in board exports.",
+      "changed": "Deleting a list now removes its cards too and updates the board totals.",
+      "matters": "Progress numbers and exports only show cards that still exist."
     }
   ]
 }

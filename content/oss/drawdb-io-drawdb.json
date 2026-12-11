@@ -9,7 +9,8 @@
       "title": "Importing Postgres SQL keeps list-type columns",
       "broken": "When importing Postgres SQL, columns that hold lists lost that. Some turned into a type Postgres does not have, so the exported SQL failed to run.",
       "changed": "The importer now spots list columns and keeps them as lists, so the export writes them back correctly.",
-      "matters": "A Postgres schema can go in and come back out without breaking."
+      "matters": "A Postgres schema can go in and come back out without breaking.",
+      "top": true
     },
     {
       "number": 1216,
@@ -17,7 +18,8 @@
       "title": "MySQL imports keep the table indexes",
       "broken": "Importing a MySQL or MariaDB schema dropped every index written inside the table definition, so the diagram and its exported SQL were missing them.",
       "changed": "Those indexes are now imported, unnamed ones get a generated name, and full-text and spatial keys are left out.",
-      "matters": "Imported schemas keep their indexes, and exports run without errors."
+      "matters": "Imported schemas keep their indexes, and exports run without errors.",
+      "top": true
     },
     {
       "number": 1220,
@@ -25,7 +27,16 @@
       "title": "Imported Postgres time columns keep their time zone",
       "broken": "Importing Postgres SQL turned TIMESTAMP WITH TIME ZONE into a plain TIMESTAMP. That is how database dumps write it, so every such column lost its zone, also in exported SQL.",
       "changed": "That spelling is now read as TIMESTAMPTZ, and TIME WITH TIME ZONE as TIMETZ.",
-      "matters": "Diagrams made from a real database export the same column types back."
+      "matters": "Diagrams made from a real database export the same column types back.",
+      "top": true
+    },
+    {
+      "number": 1228,
+      "merged": "2026-12-09",
+      "title": "Index names survive a SQLite import",
+      "broken": "Importing a SQLite database design named every index \"[object Object]\". Exporting it again created only one index, so a rule against duplicate entries was lost.",
+      "changed": "The importer now reads the real index name from SQLite designs.",
+      "matters": "Designs round-trip with their indexes and rules intact."
     }
   ]
 }

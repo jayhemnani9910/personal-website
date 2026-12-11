@@ -17,7 +17,8 @@
       "title": "The AI tool for updating a machine updates it",
       "broken": "The AI assistant tool for updating a Fly Machine tried to create a new one instead, and failed. Fixing that alone would have reset start and stop settings on every update.",
       "changed": "The tool now runs the update command, only passes the settings the caller gave, and passes the start command too.",
-      "matters": "AI assistants can change a running machine without breaking it or quietly changing its other settings."
+      "matters": "AI assistants can change a running machine without breaking it or quietly changing its other settings.",
+      "top": true
     },
     {
       "number": 5576,
@@ -25,7 +26,17 @@
       "title": "Every environment variable reaches the machine",
       "broken": "Giving the AI machine tools several environment variables or metadata entries produced one variable with all the values glued together by commas.",
       "changed": "Each entry is now passed to the command line on its own.",
-      "matters": "Machines started by AI assistants get every variable they were given, with the right values."
+      "matters": "Machines started by AI assistants get every variable they were given, with the right values.",
+      "top": true
+    },
+    {
+      "number": 5812,
+      "merged": "2026-12-07",
+      "title": "New Go apps can make secure web requests",
+      "broken": "Go apps set up with the launch command deployed fine, then every secure web request failed because the server image had no list of trusted certificates.",
+      "changed": "The generated setup now installs those certificates.",
+      "matters": "New Go apps can call other services from the first deploy.",
+      "top": true
     }
   ]
 }

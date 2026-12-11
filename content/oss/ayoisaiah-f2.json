@@ -9,7 +9,34 @@
       "title": "Removing text from file names no longer crashes",
       "broken": "On the development branch, renaming with an empty replacement, the usual way to delete part of a name, crashed with a nil pointer error.",
       "changed": "The step that skipped setup for an empty replacement is gone, so the rename runs normally.",
-      "matters": "Removing a word such as -draft from many file names works again."
+      "matters": "Removing a word such as -draft from many file names works again.",
+      "top": true
+    },
+    {
+      "number": 147,
+      "merged": "2026-12-08",
+      "title": "Undoing a rename that changed folder names works",
+      "broken": "Undoing a rename that changed both folders and the files inside them failed. With the suggested fix option, only the top folder went back, yet the report said everything was restored and the undo record was deleted.",
+      "changed": "Undo now restores folders first, then the files inside them.",
+      "matters": "A mistaken batch rename can really be taken back.",
+      "top": true
+    },
+    {
+      "number": 149,
+      "merged": "2026-12-08",
+      "title": "Preview of a rename from a spreadsheet list shows the new names",
+      "broken": "Previewing a rename driven by a CSV list showed only the status where the new names should be, so there was no way to check them before running it.",
+      "changed": "The preview now lists each new name next to the old one.",
+      "matters": "People can check a list-based rename before doing it."
+    },
+    {
+      "number": 148,
+      "merged": "2026-12-10",
+      "title": "Shifting numbered files up renames them in the right order",
+      "broken": "Renaming page1, page2, page3 to page2, page3, page4 with the auto-fix option added (1) to the names instead of doing the renames in a safe order.",
+      "changed": "The auto-fix now leaves those names alone and orders the renames so none clash.",
+      "matters": "Renumbering a series of files gives the names asked for.",
+      "top": true
     }
   ]
 }

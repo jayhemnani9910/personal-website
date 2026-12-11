@@ -85,6 +85,30 @@
       "broken": "Turning a text file into a PDF used a font with only Western letters, so Russian and Greek text came out as boxes while the app reported success.",
       "changed": "The PDF now uses a common system font that has these letters, and falls back to the old font only when none is found.",
       "matters": "Users of the app's Russian translation can turn their own text files into PDFs."
+    },
+    {
+      "number": 50,
+      "merged": "2026-12-07",
+      "title": "Songs with album art convert to M4A",
+      "broken": "Converting an MP3 or FLAC with cover art to M4A failed and left an empty file behind. Most bought or ripped songs have cover art.",
+      "changed": "The cover picture is now carried over as album art instead of being treated as video.",
+      "matters": "Music converts as expected and keeps its cover."
+    },
+    {
+      "number": 51,
+      "merged": "2026-12-07",
+      "title": "Converted phone videos play on any device",
+      "broken": "Converting HDR videos from recent iPhones and many Android phones gave files that Windows, browsers, phones and TVs could not play.",
+      "changed": "Converted videos are now saved in the standard format every player supports.",
+      "matters": "Phone videos can be converted and shared without needing a special player."
+    },
+    {
+      "number": 52,
+      "merged": "2026-12-07",
+      "title": "Browser downloads in a watched folder get converted",
+      "broken": "Browsers save a download under a temporary name and rename it when done. A watched folder ignored renamed files, so no download was ever converted and nothing was logged.",
+      "changed": "Files renamed into a watched folder are now picked up like new files.",
+      "matters": "Setting Downloads as a watched folder works as people expect."
     }
   ]
 }

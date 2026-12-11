@@ -4,6 +4,14 @@
   "stars": 7517,
   "prs": [
     {
+      "number": 2920,
+      "merged": "2026-12-09",
+      "title": "Telegram and Slack secrets stay out of the logs",
+      "broken": "When a Telegram or Slack message failed to send, the full bot password or private posting link was written to the log for anyone to read.",
+      "changed": "Those secrets are now blanked out of log lines, as was already done for Discord.",
+      "matters": "Sharing a log to get help no longer gives away control of a bot or chat channel."
+    },
+    {
       "number": 2897,
       "merged": "2026-11-14",
       "title": "Clear message when qBittorrent already has a release",

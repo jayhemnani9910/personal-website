@@ -1,0 +1,23 @@
+{
+  "repo": "dmtrKovalenko/odiff",
+  "about": "A very fast tool that compares two images and shows which pixels differ, used to catch visual changes in websites.",
+  "stars": 3316,
+  "prs": [
+    {
+      "number": 188,
+      "merged": "2026-12-08",
+      "title": "Image compare no longer misses real changes as smoothing",
+      "broken": "With the option to ignore edge smoothing on, some real pixel changes were wrongly ignored, so differences between screenshots were missed.",
+      "changed": "The smoothing check now follows the rule the tool says it uses.",
+      "matters": "Screenshot tests catch the changes they should."
+    },
+    {
+      "number": 189,
+      "merged": "2026-12-08",
+      "title": "BMP images compare with the right colors",
+      "broken": "Comparing a BMP image with the same picture saved as PNG reported every colored pixel as different, because red and blue were swapped when reading BMP files.",
+      "changed": "BMP files are now read with colors in the same order as other formats.",
+      "matters": "BMP screenshots can be compared without false differences."
+    }
+  ]
+}

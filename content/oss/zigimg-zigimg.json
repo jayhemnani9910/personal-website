@@ -77,6 +77,22 @@
       "broken": "Transparent GIFs loaded with their see-through pixels filled in black or the background color.",
       "changed": "I made the reader mark the transparent color as fully see-through.",
       "matters": "GIFs with transparency look right after loading."
+    },
+    {
+      "number": 364,
+      "merged": "2026-12-06",
+      "title": "Saving an image as JPEG no longer crashes",
+      "broken": "Saving most PNG images as JPEG crashed the whole program and left an empty file.",
+      "changed": "Unsupported image types now give a clear error instead, like the other formats do.",
+      "matters": "Apps can handle the problem instead of crashing."
+    },
+    {
+      "number": 365,
+      "merged": "2026-12-07",
+      "title": "PCX images with fewer colors can be opened",
+      "broken": "Saving an image with fewer than 256 colors as PCX made a file no program could open correctly, including this library.",
+      "changed": "The color table is now always filled out to its full size.",
+      "matters": "Saved PCX files open in any viewer with the right colors."
     }
   ]
 }

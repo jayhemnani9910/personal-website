@@ -10,6 +10,14 @@
       "broken": "A recipe yield of 4 dozen cookies came back as 4 cookies, losing the dozen.",
       "changed": "Dozen is now kept as the unit whenever it appears, as the documentation already promised.",
       "matters": "Recipe apps that scale by servings are no longer twelve times off for cookies and muffins."
+    },
+    {
+      "number": 2114,
+      "merged": "2026-12-07",
+      "title": "Recipes from three popular cooking sites load again",
+      "broken": "After these sites changed their page layout, reading a recipe crashed, returned no ingredients, or lost the number of servings.",
+      "changed": "The readers for these sites now understand both the old and new layouts.",
+      "matters": "Recipe apps can import from three popular sites again."
     }
   ]
 }

@@ -10,6 +10,14 @@
       "broken": "For SQLite, a primary key made of two columns was listed three times: once per column and once for the real key. That wrongly said each column alone was a key.",
       "changed": "The docs now list the real key once, over all its columns.",
       "matters": "The generated docs describe the database correctly instead of misleading readers."
+    },
+    {
+      "number": 902,
+      "merged": "2026-12-09",
+      "title": "Database docs list SQLite columns worked out from others",
+      "broken": "SQLite columns whose values are worked out from other columns were left out of the generated docs and diagrams.",
+      "changed": "Those columns are now listed like any other.",
+      "matters": "Database docs show every column in the table."
     }
   ]
 }

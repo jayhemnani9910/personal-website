@@ -1,0 +1,15 @@
+{
+  "repo": "Qloapps/QloApps",
+  "about": "Free hotel software that runs a hotel's website, online booking and front desk.",
+  "stars": 14614,
+  "prs": [
+    {
+      "number": 2016,
+      "merged": "2026-12-09",
+      "title": "Hotel booking requests work for shops that show prices before tax",
+      "broken": "For hotels showing prices before tax, the default in the US, every booking request through the connection for other apps failed with an error. The booking was still made, so a retry booked the room twice.",
+      "changed": "The missing tax setting now defaults to before tax.",
+      "matters": "Booking sites and apps get a clean answer and no longer double book rooms."
+    }
+  ]
+}

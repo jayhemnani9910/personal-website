@@ -1,0 +1,23 @@
+{
+  "repo": "zzet/gortex",
+  "about": "A tool that maps how the pieces of a codebase connect, so coding assistants and editors can find callers, tests and safe renames.",
+  "stars": 2902,
+  "prs": [
+    {
+      "number": 1983,
+      "merged": "2026-12-08",
+      "title": "Renaming a method no longer breaks calls to a same-named function",
+      "broken": "When a file had a function and a method with the same name, calls to the function were linked to the method. Renaming the method then broke the code while claiming high confidence.",
+      "changed": "Plain calls now link to the function in the same file.",
+      "matters": "Renames and caller lists can be trusted."
+    },
+    {
+      "number": 1984,
+      "merged": "2026-12-08",
+      "title": "Picking tests to run includes the indirect ones",
+      "broken": "When a changed piece of code had one direct test, every test that used it through other code was skipped from the list of tests to run.",
+      "changed": "The search for tests that reach the change now always runs.",
+      "matters": "Changes get checked by all the tests they affect."
+    }
+  ]
+}

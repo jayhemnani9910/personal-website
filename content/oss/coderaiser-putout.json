@@ -4,12 +4,38 @@
   "stars": 804,
   "prs": [
     {
+      "number": 253,
+      "merged": "2026-12-07",
+      "title": "Timer functions get the right import",
+      "broken": "Auto-fix added the waiting version of the timer functions to every file using them, so ordinary timers that call a function later crashed.",
+      "changed": "A new rule picks the right version based on how each timer is used, and leaves unclear cases alone.",
+      "matters": "Auto-fix no longer breaks working timer code."
+    },
+    {
+      "number": 252,
+      "merged": "2026-12-07",
+      "title": "Auto-fix no longer flips yes-or-no settings",
+      "broken": "The auto-fix rewrote a common way of reading a yes-or-no setting so that it gave the opposite answer. The result looked fine, so nothing flagged it.",
+      "changed": "The fix now wraps the setting being read, not the place it is stored.",
+      "matters": "Running auto-fix no longer silently changes how a program behaves.",
+      "top": true
+    },
+    {
+      "number": 251,
+      "merged": "2026-12-07",
+      "title": "Files with older-style loop counters can be checked",
+      "broken": "Any file with a loop counter written the older way caused an error, so no checks or fixes ran on that whole file. Many older libraries are written this way.",
+      "changed": "The rule now finds where the counter really lives before looking at it.",
+      "matters": "Those files get checked and fixed like any other."
+    },
+    {
       "number": 249,
       "merged": "2026-12-05",
       "title": "Auto-fix no longer breaks files that export an empty function",
       "broken": "Auto-fixing a file that exported an empty function removed the function's declaration, so loading the file crashed.",
       "changed": "Two rules no longer undo each other's change on that pattern, so the declaration stays.",
-      "matters": "Running the fixer on a project can't leave it with code that fails to load."
+      "matters": "Running the fixer on a project can't leave it with code that fails to load.",
+      "top": true
     },
     {
       "number": 248,
@@ -25,7 +51,8 @@
       "title": "Number separators no longer break binary numbers",
       "broken": "The rule that adds underscores to long numbers also touched binary and uppercase hex or octal numbers, putting separators in places that changed or broke the code.",
       "changed": "The rule now skips those prefixed numbers.",
-      "matters": "Running the fixer never turns working number literals into errors."
+      "matters": "Running the fixer never turns working number literals into errors.",
+      "top": true
     }
   ]
 }

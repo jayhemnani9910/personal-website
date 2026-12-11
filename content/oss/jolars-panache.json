@@ -18,6 +18,14 @@
       "broken": "Wrapping a list item could put a reference like @fig-scatter. at the start of a line, where Pandoc and Quarto read it as a new list item and lost the reference.",
       "changed": "The wrapper now keeps those references off the start of a line.",
       "matters": "Cross-references and citations survive formatting."
+    },
+    {
+      "number": 663,
+      "merged": "2026-12-07",
+      "title": "Indented tables with captions stay tables",
+      "broken": "Formatting a document with an indented table and an unindented caption, laid out as in the pandoc manual, pushed the table in so far it became a code block.",
+      "changed": "The indent check now ignores the caption line, so the table is not pushed in again.",
+      "matters": "Tables survive formatting and still show as tables."
     }
   ]
 }

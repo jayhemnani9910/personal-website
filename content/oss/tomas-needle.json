@@ -10,6 +10,14 @@
       "broken": "After following a redirect, the first response was never read, so its connection stayed busy. Scripts hung for 30 seconds before exiting, and limited connection pools stopped answering.",
       "changed": "The redirect response is now drained before following it.",
       "matters": "Scripts exit right away, and apps with a connection limit keep working."
+    },
+    {
+      "number": 451,
+      "merged": "2026-12-08",
+      "title": "Same-site redirect options follow redirects",
+      "broken": "The options to follow a redirect only within the same site or the same protocol never followed any redirect at all.",
+      "changed": "Redirects are now compared properly with the original address, and short relative ones work too.",
+      "matters": "These options do what their names say."
     }
   ]
 }

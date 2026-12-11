@@ -37,6 +37,22 @@
       "broken": "In the admin user editor, changes to the prompt close button setting and to new file templates were thrown away on save.",
       "changed": "Both settings are now included when the edited user is saved.",
       "matters": "Admins can set these options for other users and have them stick."
+    },
+    {
+      "number": 3462,
+      "merged": "2026-12-07",
+      "title": "Archives made from inside a folder can be unpacked",
+      "broken": "Unpacking a tar.gz archive made from inside a folder, a very common way to make one, failed with an error and nothing was extracted.",
+      "changed": "The entry that stands for the folder itself is now skipped, while every other file is still checked for safety.",
+      "matters": "These everyday archives unpack normally."
+    },
+    {
+      "number": 3480,
+      "merged": "2026-12-07",
+      "title": "Archiving a folder into itself no longer deletes everything",
+      "broken": "Saving an archive inside the folder being archived, with delete after archiving on, deleted the folder and the new archive too, while saying it worked.",
+      "changed": "That combination is now refused before anything is written or deleted.",
+      "matters": "People cannot lose a whole folder by picking the wrong save spot."
     }
   ]
 }

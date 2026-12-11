@@ -69,6 +69,14 @@
       "broken": "\"By end of day\" gave a deadline that ended at midnight the night before, so it had already passed. \"By end of week\" and \"by eod\" were right.",
       "changed": "When the date already sits at the end of the day, it is now used as the deadline as it is.",
       "matters": "Tasks due by the end of the day get today as their deadline."
+    },
+    {
+      "number": 1314,
+      "merged": "2026-12-07",
+      "title": "\"Next year\" and \"last year\" work with seasons and holidays",
+      "broken": "Phrases like \"summer last year\" or \"christmas last year\" ignored the year part, and \"thanksgiving last year\" even landed two years off.",
+      "changed": "\"This\", \"next\" and \"last year\" are now read after quarters, seasons and holidays.",
+      "matters": "Dates written in plain words land in the right year."
     }
   ]
 }

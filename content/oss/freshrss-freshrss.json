@@ -18,6 +18,14 @@
       "broken": "Exporting a user and importing it again dropped every article's attachments, so a starred podcast episode came back without its audio, and refreshing the feed could not bring it back.",
       "changed": "The import now reads the attachments the export already writes.",
       "matters": "Moving or restoring a FreshRSS account keeps saved episodes playable."
+    },
+    {
+      "number": 9727,
+      "merged": "2026-12-07",
+      "title": "Phone apps no longer skip unread articles",
+      "broken": "Reader apps that load unread articles a page at a time and mark each page read missed the first article of every later page. Those articles stayed unread and unseen.",
+      "changed": "The server now only drops the starting article when it really is the one already sent.",
+      "matters": "Readers using these apps see every new article."
     }
   ]
 }

@@ -45,6 +45,30 @@
       "broken": "Listing a large bucket by folder showed every folder again on each page of results.",
       "changed": "Folders and files are now paged together, in order, as S3 does.",
       "matters": "Tools and scripts see each folder once, the same as on AWS."
+    },
+    {
+      "number": 1071,
+      "merged": "2026-12-10",
+      "title": "Queue messages with extra details work with the Java client",
+      "broken": "Messages carrying extra details failed in the standard Java AWS client on both sending and receiving, because a check value AWS always sends was missing.",
+      "changed": "Replies now include that check value, worked out the same way AWS does.",
+      "matters": "Java apps can send and read these messages against the emulator."
+    },
+    {
+      "number": 1072,
+      "merged": "2026-12-10",
+      "title": "Deleted files no longer show in bucket listings",
+      "broken": "In a storage bucket that keeps old versions, a deleted file still showed up in listings as an empty file, and its folder stayed too.",
+      "changed": "Listings now skip files whose latest version is a delete, as AWS does.",
+      "matters": "Apps see the same bucket contents locally as on AWS."
+    },
+    {
+      "number": 1074,
+      "merged": "2026-12-10",
+      "title": "Queue messages being worked on survive a restart",
+      "broken": "With saving to disk turned on, a message that was picked up but not finished was lost on restart instead of coming back to be tried again.",
+      "changed": "Those messages are now saved too and return to the queue when their time runs out.",
+      "matters": "Work is not lost when the emulator restarts."
     }
   ]
 }

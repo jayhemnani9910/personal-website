@@ -1,0 +1,15 @@
+{
+  "repo": "WGDashboard/WGDashboard",
+  "about": "A web dashboard for running a WireGuard VPN server and its users.",
+  "stars": 3807,
+  "prs": [
+    {
+      "number": 1421,
+      "merged": "2026-12-08",
+      "title": "Restoring a VPN setup from backup brings back its users",
+      "broken": "Restoring a deleted WireGuard setup from its backup failed with an error, and the setup came back without any of its users or their names.",
+      "changed": "The restore now passes along the missing setting, so it finishes.",
+      "matters": "A backup restore brings back the whole setup, users included."
+    }
+  ]
+}

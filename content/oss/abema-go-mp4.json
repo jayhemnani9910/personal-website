@@ -1,0 +1,15 @@
+{
+  "repo": "abema/go-mp4",
+  "about": "A building block for programs that read and write MP4 video files.",
+  "stars": 549,
+  "prs": [
+    {
+      "number": 194,
+      "merged": "2026-12-08",
+      "title": "Screen recordings and other high-quality videos can be read",
+      "broken": "MP4 files using a common high-quality video setting, the default for screen captures with ffmpeg, could not be opened and stopped with an error.",
+      "changed": "The extra video details these files carry are now read for every video type that has them.",
+      "matters": "Programs using this library can open these common files."
+    }
+  ]
+}

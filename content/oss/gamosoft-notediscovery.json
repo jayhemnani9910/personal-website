@@ -18,6 +18,14 @@
       "broken": "A link to a note that didn't exist yet never showed in the graph after the note was created, until a restart.",
       "changed": "Creating a note now resolves links that other notes already have to it.",
       "matters": "Clicking a missing link to create the note shows the connection in the graph right away."
+    },
+    {
+      "number": 354,
+      "merged": "2026-12-09",
+      "title": "Deleting a folder ends its notes' share links",
+      "broken": "Deleting a folder left share links to its notes working. A new private note saved later at the same place became public through the old link.",
+      "changed": "Deleting a folder now cancels the share links of every note inside it.",
+      "matters": "Private notes cannot leak through old links."
     }
   ]
 }

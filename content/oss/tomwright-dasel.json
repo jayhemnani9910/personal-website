@@ -1,0 +1,23 @@
+{
+  "repo": "TomWright/dasel",
+  "about": "A command-line tool for reading, changing and converting data files like JSON, YAML, TOML and CSV.",
+  "stars": 8245,
+  "prs": [
+    {
+      "number": 572,
+      "merged": "2026-12-09",
+      "title": "Converting to CSV keeps every column",
+      "broken": "Converting data to a spreadsheet file took the columns from the first row only. Later fields were silently dropped, or the whole conversion failed.",
+      "changed": "All fields from all rows now become columns, with blanks where a row has no value.",
+      "matters": "No data goes missing when converting lists to CSV."
+    },
+    {
+      "number": 579,
+      "merged": "2026-12-09",
+      "title": "Dates in TOML files stay dates after an edit",
+      "broken": "Editing a TOML file turned every date and time into quoted text. Programs that expected a date, such as blog site builders, then misread or rejected the file.",
+      "changed": "Dates and times are now written back in their original form.",
+      "matters": "Editing one setting no longer changes the meaning of others."
+    }
+  ]
+}

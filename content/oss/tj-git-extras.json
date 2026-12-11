@@ -53,6 +53,22 @@
       "broken": "git sed also replaced text inside binary files like jars and PDFs, breaking them, and could commit the broken files.",
       "changed": "It now edits only text files.",
       "matters": "A search and replace across a repo no longer corrupts its binary files."
+    },
+    {
+      "number": 1300,
+      "merged": "2026-12-07",
+      "title": "Copying a file no longer sweeps in other changes",
+      "broken": "Copying a file with its history also committed anything already staged, and unsaved edits to the file left the project stuck on a temporary branch.",
+      "changed": "The command now stops before doing anything if there are staged changes or edits to the file.",
+      "matters": "Copying a file changes only that file."
+    },
+    {
+      "number": 1301,
+      "merged": "2026-12-09",
+      "title": "Starting a fresh branch keeps ignored files",
+      "broken": "Starting a fresh empty branch deleted files the project ignores, such as secret settings and local databases, without asking. Those files could not be got back.",
+      "changed": "The cleanup now leaves ignored files alone.",
+      "matters": "Local secrets and data survive a branch switch."
     }
   ]
 }

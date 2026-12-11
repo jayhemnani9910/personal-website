@@ -53,6 +53,14 @@
       "broken": "After moving a site from Docusaurus, every image and download in the docs was missing, because the static folder that holds them was left in the backup folder.",
       "changed": "The static folder is now kept next to the docs, where the new site serves it from.",
       "matters": "Migrated docs show their pictures and files."
+    },
+    {
+      "number": 322,
+      "merged": "2026-12-09",
+      "title": "Links to pages with spaces or accents in their names work",
+      "broken": "A page whose file name had a space, accent or plus sign got a cleaned-up web address, but links to it kept the original name and went nowhere.",
+      "changed": "Links are now cleaned up the same way page addresses are.",
+      "matters": "Docs sites no longer have broken links to those pages."
     }
   ]
 }

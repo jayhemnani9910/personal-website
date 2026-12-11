@@ -1,0 +1,31 @@
+{
+  "repo": "DemoMacro/docen",
+  "about": "A Word document editor that runs in the browser and converts between Word files and plain text notes.",
+  "stars": 76,
+  "prs": [
+    {
+      "number": 44,
+      "merged": "2026-12-08",
+      "title": "Bullet lists from Word stay as bullet lists",
+      "broken": "Turning a Word or LibreOffice document into plain text notes changed every bullet list into a numbered list.",
+      "changed": "The converter now looks up whether each list is bullets or numbers before writing it out.",
+      "matters": "Converted documents keep the list style the author chose."
+    },
+    {
+      "number": 45,
+      "merged": "2026-12-08",
+      "title": "Bullets show up in Word files that also have numbered lists",
+      "broken": "A document with both bullet and numbered lists was saved so that Word and LibreOffice showed the bullets as plain paragraphs.",
+      "changed": "Bullet lists now always carry their own list style in the saved file.",
+      "matters": "Mixed documents open in Word looking the way they were written."
+    },
+    {
+      "number": 46,
+      "merged": "2026-12-08",
+      "title": "Documents with an indented first list item convert",
+      "broken": "A list that started one step indented made the whole conversion to plain text notes fail with an error, including many Word files.",
+      "changed": "Lists are now built from their shallowest item, so an indented start is handled.",
+      "matters": "Those documents now convert instead of failing outright."
+    }
+  ]
+}

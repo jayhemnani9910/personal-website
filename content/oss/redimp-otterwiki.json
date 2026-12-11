@@ -10,6 +10,14 @@
       "broken": "Renaming a page moves its subpages along, but wiki links to those subpages kept the old path and pointed at pages that no longer existed.",
       "changed": "I made the rename update links to subpages too, as it already did for normal Markdown links.",
       "matters": "Reorganizing a wiki no longer leaves a trail of broken links."
+    },
+    {
+      "number": 622,
+      "merged": "2026-12-07",
+      "title": "Saving a page no longer wipes someone else's changes",
+      "broken": "If two people edited a page at once, the second save silently replaced the first person's changes. The same happened when two people created the same new page.",
+      "changed": "A save is now kept as a draft when the page changed meanwhile, and the editor shows what changed.",
+      "matters": "Nobody's work is lost when edits overlap."
     }
   ]
 }

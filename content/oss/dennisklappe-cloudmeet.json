@@ -9,7 +9,8 @@
       "title": "Correct booking times for New Zealand hosts and on clock change days",
       "broken": "For hosts thirteen or fourteen hours ahead of UTC, like New Zealand in summer, slots showed a day late and booking them failed. On clock change days slots were an hour off.",
       "changed": "Times are now worked out from the full date and time in the host's zone.",
-      "matters": "Guests see and can book the hours the host actually set."
+      "matters": "Guests see and can book the hours the host actually set.",
+      "top": true
     },
     {
       "number": 46,
@@ -25,7 +26,33 @@
       "title": "Outlook vacations and later events now block bookings",
       "broken": "Visitors could book a host during an Outlook out-of-office, such as a vacation. Events past the first page of the calendar were also treated as free.",
       "changed": "Out-of-office time now counts as busy, and every page of the calendar is read.",
-      "matters": "People can no longer book meetings when the host is away or already busy."
+      "matters": "People can no longer book meetings when the host is away or already busy.",
+      "top": true
+    },
+    {
+      "number": 48,
+      "merged": "2026-12-10",
+      "title": "Reminders follow a meeting to its new time",
+      "broken": "When an attendee accepted a new time for a meeting, the reminders kept the old time. A stuck reminder could say a meeting a week away starts in an hour.",
+      "changed": "Accepting a new time now cancels the old reminders and sets new ones for the new time.",
+      "matters": "Attendees get reminders that match when the meeting really is."
+    },
+    {
+      "number": 49,
+      "merged": "2026-12-10",
+      "title": "Cancelling or moving a Teams meeting updates Outlook",
+      "broken": "For meetings sent from Outlook, an attendee cancelling left the meeting in both calendars and the slot stayed blocked. Moving it sent a second invite on a different meeting service.",
+      "changed": "Cancel and reschedule now remove or move the Outlook meeting itself.",
+      "matters": "Calendars stay correct and freed slots can be booked again.",
+      "top": true
+    },
+    {
+      "number": 50,
+      "merged": "2026-12-10",
+      "title": "Email subject lines show the meeting time in the right time zone",
+      "broken": "Custom email subjects showed the meeting time in world standard time, so an evening meeting in New York showed up as 1:30 AM the next day.",
+      "changed": "Subject lines now use the booking's time zone and the host's 12 or 24 hour choice.",
+      "matters": "The subject and the email body show the same date and time."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "repo": "node-modules/compressing",
+  "about": "A building block for programs that make and unpack zip, tar and gzip archives.",
+  "stars": 459,
+  "prs": [
+    {
+      "number": 149,
+      "merged": "2026-12-08",
+      "title": "Tar archives keep each file's date",
+      "broken": "Files packed into a tar archive were stamped with the time the archive was made instead of when each file was last changed. Zip archives were fine.",
+      "changed": "Each file's own last-changed time is now stored in the archive.",
+      "matters": "Unpacked files keep their real dates, which backups and build tools rely on."
+    }
+  ]
+}

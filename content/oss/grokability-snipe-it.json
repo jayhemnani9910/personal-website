@@ -9,7 +9,8 @@
       "title": "Warranty end dates stay in the right month",
       "broken": "A one month warranty bought on August 31 ended on October 1, because the date spilled past the shorter month. Expiry alerts used the same sum.",
       "changed": "Warranty dates and the alert window now stop on the last day of the month, so that purchase ends on September 30.",
-      "matters": "Staff see the true warranty end date and get alerts on time."
+      "matters": "Staff see the true warranty end date and get alerts on time.",
+      "top": true
     },
     {
       "number": 20018,
@@ -25,7 +26,17 @@
       "title": "Backups work in Docker against MySQL 8.4 and newer",
       "broken": "With SSL skipped for backups, the Docker images passed a setting their dump tool does not know when the database was MySQL 8.4 or newer. Backups failed, and so did restores.",
       "changed": "The SSL setting can now be chosen, and the Docker images pick the one their dump tool understands.",
-      "matters": "Teams on current MySQL can back up and restore their asset data again."
+      "matters": "Teams on current MySQL can back up and restore their asset data again.",
+      "top": true
+    },
+    {
+      "number": 20243,
+      "merged": "2026-12-09",
+      "title": "Removing duplicate asset tags keeps the checked out asset",
+      "broken": "The cleanup for duplicate asset tags could keep an empty copy and delete the asset that was checked out to someone, losing who had it.",
+      "changed": "A checked out asset now counts as real data, so it is kept, and unclear cases are left for a person to sort out.",
+      "matters": "Cleaning up duplicates no longer loses track of equipment.",
+      "top": true
     }
   ]
 }

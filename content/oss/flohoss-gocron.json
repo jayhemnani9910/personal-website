@@ -1,0 +1,15 @@
+{
+  "repo": "flohoss/gocron",
+  "about": "A small app that runs commands on a schedule, set up from one settings file, with a web page to watch them.",
+  "stars": 632,
+  "prs": [
+    {
+      "number": 62,
+      "merged": "2026-12-10",
+      "title": "One job's settings no longer break other jobs",
+      "broken": "Settings given to one job leaked into the whole app. Changing the search path in one job made every later job fail until a restart, and jobs run together mixed up their settings.",
+      "changed": "Each job's settings now go only to its own commands.",
+      "matters": "Jobs run with their own settings and do not affect each other."
+    }
+  ]
+}

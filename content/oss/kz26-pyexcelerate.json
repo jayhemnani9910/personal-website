@@ -18,6 +18,14 @@
       "broken": "A table with an empty date wrote a value Excel files cannot hold, so the saved file could not be opened by pandas or openpyxl.",
       "changed": "A missing date is now written as an error cell, the same as a missing number.",
       "matters": "Spreadsheets with gaps in a date column open normally."
+    },
+    {
+      "number": 293,
+      "merged": "2026-12-07",
+      "title": "Writing a date no longer turns other cells into dates",
+      "broken": "When many cells shared one style, writing a date into one of them gave every cell that style's date format. Invoice numbers and amounts showed up as dates from 1902.",
+      "changed": "The date format is now added to a separate copy of the style, and only when no format was set.",
+      "matters": "Spreadsheets show numbers as numbers and dates as dates."
     }
   ]
 }

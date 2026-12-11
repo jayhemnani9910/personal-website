@@ -9,7 +9,34 @@
       "title": "Code from Python docs sites stays a code block",
       "broken": "Code blocks without an inner code tag, as on docs.python.org and Read the Docs, came out broken: comments became headings and indented code was split apart.",
       "changed": "These blocks are now written as fenced code blocks.",
-      "matters": "Scraped documentation keeps its code examples intact."
+      "matters": "Scraped documentation keeps its code examples intact.",
+      "top": true
+    },
+    {
+      "number": 849,
+      "merged": "2026-12-08",
+      "title": "Site maps list real pages instead of broken links",
+      "broken": "Mapping a website turned links on folder-style pages into wrong addresses. On one docs site, 15 of 36 found addresses were missing pages, while the real ones were left out.",
+      "changed": "Links are now read relative to the page's final address after any redirect.",
+      "matters": "Site maps list the pages that really exist.",
+      "top": true
+    },
+    {
+      "number": 850,
+      "merged": "2026-12-08",
+      "title": "Paragraphs after a nested list stay separate",
+      "broken": "When a page was turned into plain text, a paragraph after a list within a list was stuck onto the last list item, so it looked like part of the list.",
+      "changed": "The blank line that separates them is now kept.",
+      "matters": "Saved pages read the same way as the original."
+    },
+    {
+      "number": 851,
+      "merged": "2026-12-08",
+      "title": "Wikipedia sentences are no longer cut in half",
+      "broken": "Most Wikipedia articles came out with sentences broken across two paragraphs, because of a hidden style tag in the middle of the text.",
+      "changed": "Those hidden tags are now removed before the page is turned into text.",
+      "matters": "Saved articles keep each sentence whole, which also helps when the text is split for search.",
+      "top": true
     }
   ]
 }

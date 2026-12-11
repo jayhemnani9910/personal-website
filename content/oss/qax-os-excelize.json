@@ -10,6 +10,14 @@
       "broken": "After saving a file with a new or copied sheet, later edits and formulas on that sheet could go to the wrong cells, with no error.",
       "changed": "Each sheet is now reloaded in full after it is saved, so its rows and cells stay where they belong.",
       "matters": "Programs that save a report and keep editing it no longer corrupt the data."
+    },
+    {
+      "number": 2484,
+      "merged": "2026-12-07",
+      "title": "Net present value uses the whole range",
+      "broken": "The net present value formula used only the first cell of a range, giving a wrong answer with no error.",
+      "changed": "Every number in the range is now used, and blanks and text are skipped.",
+      "matters": "Investment sums match what other spreadsheet apps give."
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "repo": "py-pdf/pdfly",
+  "about": "A command-line tool for joining, splitting, shrinking and reading details from PDF files.",
+  "stars": 581,
+  "prs": [
+    {
+      "number": 313,
+      "merged": "2026-12-06",
+      "title": "Phone photos stand upright in PDFs",
+      "broken": "Portrait photos taken on a phone went into the PDF sideways, though every photo viewer shows them upright.",
+      "changed": "The photo's rotation setting is now applied before it is added to the page.",
+      "matters": "Making a PDF from phone photos gives upright pages."
+    },
+    {
+      "number": 315,
+      "merged": "2026-12-06",
+      "title": "Removing several page ranges gives one clean file",
+      "broken": "Removing more than one set of pages from a file, as in the tool's own help example, gave several copies of the file joined together instead.",
+      "changed": "All the listed ranges are now removed from one copy of the file.",
+      "matters": "The command does what its help text says."
+    },
+    {
+      "number": 316,
+      "merged": "2026-12-06",
+      "title": "Shrinking or rotating a PDF keeps forms and bookmarks",
+      "broken": "Shrinking or rotating a PDF dropped its fillable form fields and its bookmarks, so the form could no longer be filled in.",
+      "changed": "Both commands now start from a full copy of the document instead of just its pages.",
+      "matters": "PDFs keep everything that makes them usable after being shrunk or rotated."
+    }
+  ]
+}
