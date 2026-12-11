@@ -9,7 +9,8 @@
       "title": "E-invoice totals now add up to the cent",
       "broken": "Exported e-invoices could have totals off by one cent, like 17.50 plus 3.33 VAT shown as 20.82, so invoice validators rejected them.",
       "changed": "Every total is now built from the same rounded amounts the invoice lines already use.",
-      "matters": "Invoices pass the checks that governments and buyers run on them."
+      "matters": "Invoices pass the checks that governments and buyers run on them.",
+      "top": true
     },
     {
       "number": 368,
@@ -26,6 +27,32 @@
       "broken": "An invoice issued on the evening of 30 November in Los Angeles was counted in December's report, and its date picker showed 1 December.",
       "changed": "Report ranges and the date picker now use the local start and end of each day.",
       "matters": "Monthly totals match the dates on the invoices, in any time zone."
+    },
+    {
+      "number": 380,
+      "merged": "2026-12-07",
+      "title": "Reports count only unpaid invoices as overdue",
+      "broken": "The reports page counted paid and closed invoices as overdue once their due date passed, so the number kept growing and stopped meaning anything.",
+      "changed": "Only invoices still owed are now counted as overdue, as the invoice list already did.",
+      "matters": "The overdue count shows who actually needs a reminder."
+    },
+    {
+      "number": 378,
+      "merged": "2026-12-09",
+      "title": "Invoice dates stay put on PostgreSQL",
+      "broken": "With a PostgreSQL database, every invoice, due and payment date moved by the server's time zone when read back, and moved again on each backup and restore. Some landed on another day.",
+      "changed": "Dates are now read back in world standard time, the way they were saved.",
+      "matters": "PDFs, reports and overdue flags show the real dates.",
+      "top": true
+    },
+    {
+      "number": 379,
+      "merged": "2026-12-09",
+      "title": "E-invoices pass European checks with exact quantities",
+      "broken": "E-invoices failed the European invoice checks when a quantity had three decimals, or when a bank was given without a bank code.",
+      "changed": "Quantities now keep all their decimals, and the empty bank branch is left out.",
+      "matters": "Invoices are accepted by the e-invoicing network the first time.",
+      "top": true
     }
   ]
 }

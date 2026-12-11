@@ -1,0 +1,15 @@
+{
+  "repo": "p0n1/epub_to_audiobook",
+  "about": "A tool that turns ebooks into audiobooks using computer voices.",
+  "stars": 2094,
+  "prs": [
+    {
+      "number": 194,
+      "merged": "2026-12-10",
+      "title": "Audiobooks follow the book's reading order",
+      "broken": "Ebooks were narrated in the order their files were listed, not the reading order. In Frankenstein the opening letters came after the last chapter, and the contents page was read out too.",
+      "changed": "Chapters are now read in the book's own reading order, skipping pages outside it.",
+      "matters": "Audiobooks play from start to end as the author meant."
+    }
+  ]
+}

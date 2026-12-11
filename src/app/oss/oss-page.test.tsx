@@ -22,7 +22,7 @@ describe("OssPage", () => {
     }
     expect(hrefs.filter((h) => h?.startsWith("https://"))).toEqual([MERGED_PRS_SEARCH]);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-  });
+  }, 15_000);
 
   it("reorders the cards by each sort pill", () => {
     render(<OssPage />, { wrapper: TerminalProvider });

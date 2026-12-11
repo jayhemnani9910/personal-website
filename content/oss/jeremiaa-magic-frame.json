@@ -10,6 +10,14 @@
       "broken": "Repeating events that started long ago did not appear. The app stopped counting after a few dozen past dates, so a weekly event from last year never reached today.",
       "changed": "I made it count only the dates inside the shown window.",
       "matters": "Regular events like weekly practice or daily reminders now show on the home display."
+    },
+    {
+      "number": 150,
+      "merged": "2026-12-10",
+      "title": "Repeating events that are still going show on the calendar",
+      "broken": "A repeating event that began before today but was still going, such as a weekend away or a night shift, was left off the calendar.",
+      "changed": "Repeating events are now shown if they are still running, the same as one-off events.",
+      "matters": "The display shows what is happening right now."
     }
   ]
 }

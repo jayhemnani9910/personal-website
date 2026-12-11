@@ -17,7 +17,8 @@
       "title": "Books with % in their names open",
       "broken": "A book or folder with a percent sign in its name could not be opened. The server gave an error, or served a different file.",
       "changed": "The server no longer decodes the address a second time.",
-      "matters": "Every book in the folder can be downloaded, whatever its name."
+      "matters": "Every book in the folder can be downloaded, whatever its name.",
+      "top": true
     },
     {
       "number": 83,
@@ -25,7 +26,25 @@
       "title": "Books with several authors list all of them",
       "broken": "An EPUB with more than one author showed only the last one, and a book with a subtitle was listed by its subtitle instead of its title.",
       "changed": "All authors are now kept and joined, and the first title is used.",
-      "matters": "Reading apps show the right title and every author for each book."
+      "matters": "Reading apps show the right title and every author for each book.",
+      "top": true
+    },
+    {
+      "number": 86,
+      "merged": "2026-12-08",
+      "title": "Books with \"cover\" in the name show up",
+      "broken": "Books such as Undercover or Discover were hidden from every listing and search, and a folder's cover picture was never shown.",
+      "changed": "Only the exact cover and info files from the Calibre library app are hidden now, and the cover picture is used for the folder.",
+      "matters": "Every book appears in the reader app, with folder covers."
+    },
+    {
+      "number": 87,
+      "merged": "2026-12-08",
+      "title": "One locked PDF no longer hides a whole folder",
+      "broken": "A single PDF with copy or print limits, common from banks and publishers, made its whole folder come back empty in the reader app, with nothing in the log.",
+      "changed": "Such a PDF is now listed without its extra details instead of breaking the page.",
+      "matters": "Every other book in the folder stays visible.",
+      "top": true
     }
   ]
 }

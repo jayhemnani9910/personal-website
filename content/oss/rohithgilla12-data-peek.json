@@ -37,6 +37,30 @@
       "changed": "Dates and times are now written in MySQL's own format, in the time stored.",
       "matters": "Exported MySQL tables with dates restore cleanly, with the right times.",
       "top": true
+    },
+    {
+      "number": 383,
+      "merged": "2026-12-07",
+      "title": "Text with lines starting with two dashes survives an import",
+      "broken": "Importing a database backup quietly removed any line inside saved text that started with two dashes, such as email signatures or page dividers.",
+      "changed": "Comments are now removed only before each command, not inside saved text.",
+      "matters": "Restored data matches the data that was exported."
+    },
+    {
+      "number": 384,
+      "merged": "2026-12-08",
+      "title": "Exported databases can take new rows after restore",
+      "broken": "Exporting a database dropped the setting that numbers new rows on their own. After restoring, every new row was refused.",
+      "changed": "Exports now keep that auto-numbering and pick up where the numbering left off.",
+      "matters": "A restored database works like the original, including for most modern web app databases."
+    },
+    {
+      "number": 392,
+      "merged": "2026-12-08",
+      "title": "Editing large numbers and time spans saves the exact value",
+      "broken": "Editing very large whole numbers or precise amounts in a table saved rounded values, and a time span column saved 3 as 3 seconds. Each showed a success message.",
+      "changed": "Large numbers are now saved exactly as typed, and time spans are edited as text.",
+      "matters": "Edits save what was typed, so ids and money amounts stay right."
     }
   ]
 }

@@ -77,6 +77,22 @@
       "broken": "Opening and saving a workbook made by Python tools, with a logo or other picture, lost the picture's shape, and Python could no longer open the file.",
       "changed": "The picture's shape is now read correctly in the short form those tools write.",
       "matters": "Reports made in Python can be edited and saved without breaking them."
+    },
+    {
+      "number": 432,
+      "merged": "2026-12-07",
+      "title": "Charts pinned to one cell are kept",
+      "broken": "Charts placed with a single corner in a spreadsheet were dropped when the file was opened and saved again.",
+      "changed": "This chart placement is now read and written along with the usual one.",
+      "matters": "Spreadsheets keep all their charts after being edited."
+    },
+    {
+      "number": 434,
+      "merged": "2026-12-07",
+      "title": "Negative percentages keep their minus sign",
+      "broken": "Formats with a separate style for negative percentages showed -25% as 25%, or showed a bracketed value without multiplying by 100.",
+      "changed": "The minus sign and brackets around a percentage are now kept, and the value is scaled correctly.",
+      "matters": "Shown numbers match what Excel shows for the same cell."
     }
   ]
 }

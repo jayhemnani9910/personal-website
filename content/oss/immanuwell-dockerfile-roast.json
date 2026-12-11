@@ -18,6 +18,14 @@
       "broken": "The linter said some copied files were excluded by .dockerignore when Docker in fact includes them, such as files in an allowed folder.",
       "changed": "Ignore patterns are now matched the way Docker matches them.",
       "matters": "Builds that work are no longer flagged as broken."
+    },
+    {
+      "number": 66,
+      "merged": "2026-12-08",
+      "title": "Container build checks follow the ignore file like Docker does",
+      "broken": "With an ignore file that leaves out everything and then lets some folders back in, the checker still said files from those folders were missing, though Docker copies them.",
+      "changed": "The checker now reads ignore rules folder by folder, the way Docker does.",
+      "matters": "No false errors for a common, careful setup."
     }
   ]
 }

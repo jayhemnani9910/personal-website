@@ -10,6 +10,14 @@
       "broken": "If the remote's default branch was not recorded, the tool assumed it was called main. On projects using master, any pipeline with change rules crashed.",
       "changed": "I made it check whether main or master exists on the remote and use that one, and name it in the warning.",
       "matters": "Older projects, and ones first pushed from a fresh local repo, can test their pipelines locally."
+    },
+    {
+      "number": 2011,
+      "merged": "2026-12-08",
+      "title": "Pipelines run in projects that have not been pushed yet",
+      "broken": "In a project with no main branch online yet, any pipeline with a rule based on changed files stopped before running anything.",
+      "changed": "When there is nothing to compare with, such rules now count as changed, as GitLab does.",
+      "matters": "New projects can run their pipelines locally from the start."
     }
   ]
 }

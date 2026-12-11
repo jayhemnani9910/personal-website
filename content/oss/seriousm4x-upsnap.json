@@ -1,0 +1,15 @@
+{
+  "repo": "seriousm4x/UpSnap",
+  "about": "A web app for waking up and shutting down computers on a home or office network.",
+  "stars": 6501,
+  "prs": [
+    {
+      "number": 1781,
+      "merged": "2026-12-08",
+      "title": "Non-admin users can wake or shut down a group of computers",
+      "broken": "Wake group and shut down group were always refused for regular users, even when they had power rights on every computer in the group. The button did nothing.",
+      "changed": "The check now looks at each computer in the group, not the group itself.",
+      "matters": "Users can use the group buttons they are shown."
+    }
+  ]
+}

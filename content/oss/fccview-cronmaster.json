@@ -1,0 +1,23 @@
+{
+  "repo": "fccview/cronmaster",
+  "about": "A web app for managing scheduled jobs on a server, with plain-language schedules and logs.",
+  "stars": 1420,
+  "prs": [
+    {
+      "number": 114,
+      "merged": "2026-12-08",
+      "title": "Editing a scheduled job changes the right line",
+      "broken": "When the schedule file had settings at the top, which is common, editing, deleting or pausing a job changed the setting line above it instead. A job could end up running twice.",
+      "changed": "Jobs are now counted the same way everywhere, skipping setting lines.",
+      "matters": "Changes in the app land on the job that was picked."
+    },
+    {
+      "number": 115,
+      "merged": "2026-12-08",
+      "title": "Restored paused jobs stay paused",
+      "broken": "Restoring a backup of a paused job brought it back switched on, so it started running again on its schedule.",
+      "changed": "Restored jobs now keep their paused state.",
+      "matters": "Bringing back a job from backup no longer runs something that was meant to be off."
+    }
+  ]
+}

@@ -10,6 +10,14 @@
       "broken": "Albums with two discs of the same songs, like mono and stereo mixes, sent both copies to the same file name. Half the songs overwrote the others, and moving deleted the originals.",
       "changed": "The tool now stops with an error before moving or copying anything when two songs would land on the same file.",
       "matters": "Users no longer lose half of a multi-disc album without being told."
+    },
+    {
+      "number": 268,
+      "merged": "2026-12-08",
+      "title": "Album covers are never a sound chart",
+      "broken": "When the only pictures in an album folder were sound charts of the tracks, one of them was saved as the album cover and the real cover was never fetched.",
+      "changed": "Sound charts are no longer treated as possible covers, so the real cover is downloaded.",
+      "matters": "Music libraries show proper album art."
     }
   ]
 }

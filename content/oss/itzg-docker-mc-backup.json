@@ -18,6 +18,14 @@
       "broken": "When a backup failed, for example on a full disk, the broken file stayed. Cleanup counted it as the newest and deleted a good backup, and the latest link pointed at the broken one.",
       "changed": "A backup that fails is now deleted, and the latest link is left alone.",
       "matters": "Minecraft servers keep their good backups when the disk fills up."
+    },
+    {
+      "number": 345,
+      "merged": "2026-12-07",
+      "title": "Minecraft backups keep the number of days asked for",
+      "broken": "With one backup method, setting how many days of backups to keep did nothing. Backups older than 7 days were always deleted, losing worlds people meant to keep.",
+      "changed": "That backup method now uses the documented setting.",
+      "matters": "World backups last as long as the setting says."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "repo": "babybuddy/babybuddy",
+  "about": "A web app that helps parents and carers log a baby's sleep, feeds, nappy changes and growth.",
+  "stars": 2964,
+  "prs": [
+    {
+      "number": 1191,
+      "merged": "2026-12-08",
+      "title": "Weights and temperatures can be entered with a decimal comma",
+      "broken": "On iPhones set to regions that write 3,5 instead of 3.5, the number keyboard has no point, so decimal weights, heights and temperatures were refused.",
+      "changed": "A single comma in a number field is now read as a decimal point.",
+      "matters": "Parents in those regions can log exact measurements from their phone."
+    }
+  ]
+}

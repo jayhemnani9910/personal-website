@@ -1,0 +1,15 @@
+{
+  "repo": "thunderbird/appointment",
+  "about": "Thunderbird's booking tool that lets others pick a free time on your calendar.",
+  "stars": 562,
+  "prs": [
+    {
+      "number": 1904,
+      "merged": "2026-12-10",
+      "title": "Time slots shown on the booking page can be booked",
+      "broken": "For hosts in places like Sydney or Los Angeles, some slots on the booking page were refused as too early when someone tried to book them.",
+      "changed": "Slots are now checked against the schedule for the day before, of and after, which covers these cases.",
+      "matters": "Every slot offered can really be booked."
+    }
+  ]
+}

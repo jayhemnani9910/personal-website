@@ -9,7 +9,8 @@
       "title": "XLOOKUP returns a real #N/A when nothing matches",
       "broken": "When XLOOKUP found nothing, it returned the text \"#N/A!\" instead of the error. ISNA and IFNA did not see it as an error.",
       "changed": "It now returns the real #N/A error, as Excel does.",
-      "matters": "Formulas that catch a missing lookup with IFNA or ISNA work the same as in Excel."
+      "matters": "Formulas that catch a missing lookup with IFNA or ISNA work the same as in Excel.",
+      "top": true
     },
     {
       "number": 5096,
@@ -25,7 +26,25 @@
       "title": "COUNTIF now counts empty cells",
       "broken": "Counting empty cells with COUNTIF, or cells not equal to a value, gave wrong totals. Empty cells were thrown away before the check, so they could never match.",
       "changed": "Empty cells now stay in the range and are matched the way Excel matches them.",
-      "matters": "Spreadsheets that count blanks or exclusions give the same numbers as in Excel."
+      "matters": "Spreadsheets that count blanks or exclusions give the same numbers as in Excel.",
+      "top": true
+    },
+    {
+      "number": 5151,
+      "merged": "2026-12-08",
+      "title": "Trend and growth formulas give the right totals",
+      "broken": "Adding up the results of the trend or growth formulas used only the first value, and some forms of those formulas crashed instead of giving an answer.",
+      "changed": "Both formulas now return their results as a proper column of numbers and accept a single new value.",
+      "matters": "Forecasts in spreadsheets match what Excel calculates."
+    },
+    {
+      "number": 5162,
+      "merged": "2026-12-08",
+      "title": "Turning date and time text into a number keeps the date",
+      "broken": "Converting text such as a date with a time into a number kept only the time, giving a small wrong number with no error.",
+      "changed": "The date part is now added back, the same way Excel does it.",
+      "matters": "Timestamps imported from other files calculate correctly.",
+      "top": true
     }
   ]
 }

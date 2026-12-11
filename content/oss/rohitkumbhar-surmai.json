@@ -37,6 +37,14 @@
       "broken": "Exporting a trip and importing it again dropped every expense split, so who owes what had to be entered again.",
       "changed": "Splits are now saved in the export and restored on import, linked to the right travellers.",
       "matters": "Trips moved to another server or shared with a fellow traveller keep their shared costs."
+    },
+    {
+      "number": 407,
+      "merged": "2026-12-10",
+      "title": "Trips land on the right days in calendar apps",
+      "broken": "Exporting a trip to a calendar put it on the wrong days for anyone outside the Americas. A June 1 to 10 trip from Paris showed as May 31 to June 9.",
+      "changed": "The export now works out the trip's local days and ends the event the day after the last day, as calendars expect.",
+      "matters": "Trips show on the right dates wherever people live."
     }
   ]
 }

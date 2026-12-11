@@ -1,0 +1,15 @@
+{
+  "repo": "cinar/indicator",
+  "about": "A toolkit of stock market indicators and strategy testing for traders who write their own programs.",
+  "stars": 1951,
+  "prs": [
+    {
+      "number": 539,
+      "merged": "2026-12-09",
+      "title": "Aroon indicator matches the standard trading library",
+      "broken": "The Aroon trend indicator gave different numbers from the standard reference library traders use, so strategies built on it acted on wrong signals.",
+      "changed": "It now looks back over the right number of days and breaks ties the same way the reference library does.",
+      "matters": "Results can be trusted and compared with other trading tools."
+    }
+  ]
+}

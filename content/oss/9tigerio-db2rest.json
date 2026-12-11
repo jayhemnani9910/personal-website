@@ -4,6 +4,14 @@
   "stars": 473,
   "prs": [
     {
+      "number": 995,
+      "merged": "2026-12-07",
+      "title": "Tables with empty text-list columns can be read",
+      "broken": "Reading a PostgreSQL table through the API crashed when any row had an empty list-of-text column. The whole table became unreadable.",
+      "changed": "An empty list column now comes back as an empty value instead of crashing.",
+      "matters": "Tables with optional list columns work through the API like any other table."
+    },
+    {
       "number": 993,
       "merged": "2026-11-28",
       "title": "Dates, times and IDs save correctly on PostgreSQL",

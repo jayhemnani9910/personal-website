@@ -1,0 +1,15 @@
+{
+  "repo": "zk-org/zk",
+  "about": "A note-taking assistant for keeping linked notes in plain text files.",
+  "stars": 2936,
+  "prs": [
+    {
+      "number": 799,
+      "merged": "2026-12-08",
+      "title": "Listing a folder with a trailing slash finds the folder",
+      "broken": "When a note and a folder shared a name, asking for the folder with a slash at the end listed only the note.",
+      "changed": "A trailing slash now means that folder and everything in it.",
+      "matters": "People get the notes in the folder they asked for."
+    }
+  ]
+}

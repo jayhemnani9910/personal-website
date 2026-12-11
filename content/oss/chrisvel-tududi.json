@@ -10,6 +10,14 @@
       "broken": "Finishing a monthly task set the next due date a day early or late for many time zones, and a last-day-of-month task could skip a month.",
       "changed": "I made the next date work from the user's own local date instead of the UTC clock.",
       "matters": "Monthly bills and chores show up on the day the user picked."
+    },
+    {
+      "number": 2150,
+      "merged": "2026-12-11",
+      "title": "Daily and weekly tasks stay on the right day around clock changes",
+      "broken": "When clocks changed for daylight saving time, a daily task skipped a day, a Monday task moved to Tuesday, and timed tasks drifted an hour until the next change.",
+      "changed": "Daily and weekly repeats now count days on the local calendar, as monthly ones already did.",
+      "matters": "Repeating tasks come due when people expect them."
     }
   ]
 }

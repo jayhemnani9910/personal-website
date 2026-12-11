@@ -18,6 +18,14 @@
       "broken": "Passing a list, like several ids, to a request's query or form failed with a builder error, even though the types said lists were allowed.",
       "changed": "Lists are now sent as repeated keys, the same way the URL helper already did.",
       "matters": "Common API calls that take several values for one parameter work without workarounds."
+    },
+    {
+      "number": 62,
+      "merged": "2026-12-06",
+      "title": "Test requests to Flask and Django apps carry their body",
+      "broken": "When testing a Flask or Django app directly, every form or data request arrived with an empty body.",
+      "changed": "The request now tells the app how long its body is, so the app reads it.",
+      "matters": "Tests of apps that accept data actually send that data."
     }
   ]
 }

@@ -61,6 +61,30 @@
       "broken": "A blob uploaded in blocks without a file type, which is how the Azure SDKs send large files, was stored as XML, so downloads came back labelled as XML.",
       "changed": "These uploads now get the generic binary type, the same default as real Azure.",
       "matters": "Large files download with the same type on the emulator as on Azure."
+    },
+    {
+      "number": 887,
+      "merged": "2026-12-07",
+      "title": "Smallest and largest value work on text and dates",
+      "broken": "Asking the database for the newest date or first name in order returned 0, and an empty set also gave 0, which looks like a real value.",
+      "changed": "These now compare text, numbers and true or false like Azure does, and an empty set gives no result.",
+      "matters": "Local tests give the same answers as the real Azure database."
+    },
+    {
+      "number": 896,
+      "merged": "2026-12-07",
+      "title": "Updating a secret without naming a version works",
+      "broken": "Changing a secret's details, such as tags, without naming a version was refused, though Azure tools do it by default.",
+      "changed": "The latest version is now updated when no version is given, as Azure does.",
+      "matters": "Standard Azure tools and code work against the emulator."
+    },
+    {
+      "number": 895,
+      "merged": "2026-12-08",
+      "title": "Settings filters with lists and patterns return results",
+      "broken": "Common ways to look up app settings, such as a list of labels or a label pattern, returned nothing locally, so apps started with no settings while working on Azure.",
+      "changed": "All the filter forms Azure supports are now handled.",
+      "matters": "Apps load the same settings locally as on Azure."
     }
   ]
 }

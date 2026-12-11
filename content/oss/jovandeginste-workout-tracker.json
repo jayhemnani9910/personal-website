@@ -37,6 +37,14 @@
       "changed": "Points with no height are now left out of the climb and lowest-height numbers.",
       "matters": "Elevation stats for imported workouts are believable again.",
       "top": true
+    },
+    {
+      "number": 953,
+      "merged": "2026-12-07",
+      "title": "Weekly stats count every workout",
+      "broken": "Weekly statistics dropped workouts, around New Year on one database and in most weeks on the other, because one week was split in two and one half replaced the other.",
+      "changed": "Workouts are now grouped by the Monday that starts their week.",
+      "matters": "Weekly totals show all the exercise that was done."
     }
   ]
 }

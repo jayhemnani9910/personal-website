@@ -10,6 +10,14 @@
       "broken": "Importing a Trello board failed when a label name had punctuation or spaces that tag names do not allow.",
       "changed": "Label names are now turned into valid tag names during the import.",
       "matters": "Real Trello boards import in one go."
+    },
+    {
+      "number": 393,
+      "merged": "2026-12-06",
+      "title": "Outlook calendars show up in the agenda",
+      "broken": "Calendars shared from Outlook or Microsoft 365 name time zones the Windows way, so the whole feed was refused and no events showed.",
+      "changed": "Windows time zone names are now matched to the standard names.",
+      "matters": "Outlook calendars work, as the docs promise."
     }
   ]
 }

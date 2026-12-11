@@ -9,7 +9,8 @@
       "title": "Draft posts stay out of the sitemap",
       "broken": "Draft posts, the drafts page and draft feeds that did not exist were listed in the sitemap, so search engines found drafts and broken links.",
       "changed": "The sitemap now leaves out drafts and everything that lists them.",
-      "matters": "Unpublished posts stay hidden, as the docs promise."
+      "matters": "Unpublished posts stay hidden, as the docs promise.",
+      "top": true
     },
     {
       "number": 574,
@@ -26,6 +27,24 @@
       "broken": "A draft that linked to a published post showed up in that post's back-links, with its title and address, for every reader to see.",
       "changed": "Back-links on published content now skip drafts.",
       "matters": "Unfinished posts stay hidden until they are published."
+    },
+    {
+      "number": 594,
+      "merged": "2026-12-07",
+      "title": "Post dates in file names beat folder defaults",
+      "broken": "A date or section in a post's file name was ignored when its folder had default settings, so posts got the folder's date and section, throwing off order, archives and feeds.",
+      "changed": "The file name now wins over folder defaults, as the docs say.",
+      "matters": "Posts show their real dates and land in the right section.",
+      "top": true
+    },
+    {
+      "number": 595,
+      "merged": "2026-12-07",
+      "title": "Links to translated posts no longer go nowhere",
+      "broken": "Tag, archive, author and series pages, and their feeds, linked translated posts at addresses that did not exist, so readers hit a missing page.",
+      "changed": "Those pages are now rebuilt after translated posts get their final addresses.",
+      "matters": "Every link to a translated post opens it.",
+      "top": true
     }
   ]
 }

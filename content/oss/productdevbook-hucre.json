@@ -18,6 +18,14 @@
       "broken": "Saving to ODS dropped the decimals of currency formats that Excel writes with the currency's country code first, so 1234.50 euros showed as 1,235.",
       "changed": "The country code is now skipped when counting decimal places.",
       "matters": "Money amounts look the same after saving as they did in Excel."
+    },
+    {
+      "number": 686,
+      "merged": "2026-12-08",
+      "title": "Opening and saving a spreadsheet keeps its formatting",
+      "broken": "Following the guide's own example to open, change and save a spreadsheet wiped all formatting, including bold, colors, borders and number formats.",
+      "changed": "Formatting is now read by default when a file is opened.",
+      "matters": "Editing a cell no longer strips the look of the whole file."
     }
   ]
 }

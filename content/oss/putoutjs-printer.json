@@ -1,0 +1,15 @@
+{
+  "repo": "putoutjs/printer",
+  "about": "The part of the Putout code fixer that writes changed JavaScript code back out as text.",
+  "stars": 20,
+  "prs": [
+    {
+      "number": 8,
+      "merged": "2026-12-07",
+      "title": "Auto-fix no longer breaks code with end-of-line notes",
+      "broken": "When a line with a note at its end sat inside an if, auto-fix could swallow the closing bracket into the note, leaving a file that would not run.",
+      "changed": "A note at the end of such a line now always ends the line.",
+      "matters": "Fixed files still run."
+    }
+  ]
+}

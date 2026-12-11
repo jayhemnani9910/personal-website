@@ -4,12 +4,22 @@
   "stars": 1246,
   "prs": [
     {
+      "number": 351,
+      "merged": "2026-12-07",
+      "title": "Paragraphs end where browsers end them",
+      "broken": "A paragraph without a closing tag swallowed the heading or list after it, so searching for those headings or lists found nothing. Shrunk web pages often leave these tags out.",
+      "changed": "Paragraphs now close before headings, lists and other blocks, as the web standard says.",
+      "matters": "Pages are read the same way a browser sees them.",
+      "top": true
+    },
+    {
       "number": 346,
       "merged": "2026-12-05",
       "title": "Dropdowns without closing tags keep all their options",
       "broken": "A dropdown written without closing option tags, common on minified pages, kept only one of its options, and the content after it ended up inside the dropdown.",
       "changed": "A new option or group now closes the one before it, as browsers do.",
-      "matters": "Pages scraped with the parser keep every choice in their dropdowns."
+      "matters": "Pages scraped with the parser keep every choice in their dropdowns.",
+      "top": true
     },
     {
       "number": 339,
@@ -25,7 +35,8 @@
       "title": "Script and style text is returned as written",
       "broken": "Reading the text of a script or style tag decoded escaped characters such as ampersands, which browsers never do. Structured data scripts then failed to parse as JSON.",
       "changed": "Script and style tags now give back their text unchanged, and setting their text stores it unchanged. Other tags work as before.",
-      "matters": "Tools that read a page's structured data get valid JSON."
+      "matters": "Tools that read a page's structured data get valid JSON.",
+      "top": true
     }
   ]
 }

@@ -9,7 +9,8 @@
       "title": "Phone photos converted to PNG or AVIF stay upright",
       "broken": "Phone photos converted to PNG or AVIF came out sideways, because the note saying which way is up was dropped. Print photos in CMYK color failed to convert to PNG at all.",
       "changed": "I made both formats turn the photo upright first, and change CMYK colors to normal screen colors for PNG.",
-      "matters": "Converted photos look the way they did on the phone, and print images convert."
+      "matters": "Converted photos look the way they did on the phone, and print images convert.",
+      "top": true
     },
     {
       "number": 1055,
@@ -26,6 +27,24 @@
       "broken": "Converting a transparent GIF or a compressed PNG to PDF filled the see-through parts with black, while other transparent PNGs got white.",
       "changed": "These images now go through the same step as other transparent images, so they land on white.",
       "matters": "Logos and icons converted to PDF look clean instead of sitting on a black box."
+    },
+    {
+      "number": 1074,
+      "merged": "2026-12-09",
+      "title": "Print photos keep their colors when saved as AVIF",
+      "broken": "Converting print-ready photos to AVIF kept their print color settings, so viewers showed red as blue.",
+      "changed": "Color settings that no longer match the image are now left out, as was already done for PNG and WebP.",
+      "matters": "Converted photos look like the originals.",
+      "top": true
+    },
+    {
+      "number": 1105,
+      "merged": "2026-12-09",
+      "title": "Two images with the same name both get saved",
+      "broken": "Converting two images with the same name but different types, such as a phone's HEIC and JPG copies, saved only one. The other was overwritten with no error.",
+      "changed": "The second file now gets a number added to its name, as the web version already did.",
+      "matters": "No image goes missing from the output folder.",
+      "top": true
     }
   ]
 }

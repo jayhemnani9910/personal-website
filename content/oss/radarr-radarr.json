@@ -4,6 +4,14 @@
   "stars": 14752,
   "prs": [
     {
+      "number": 12157,
+      "merged": "2026-12-09",
+      "title": "Slack posting links stay out of the logs",
+      "broken": "When a Slack message failed to send, the private posting link was written to the log. Anyone with that link can post to the channel.",
+      "changed": "Slack links are now blanked out of log lines, as Discord and Telegram secrets already were.",
+      "matters": "Logs can be shared for help without giving away the Slack channel."
+    },
+    {
       "number": 12091,
       "merged": "2026-11-14",
       "title": "Search matches movies by IMDb ID",

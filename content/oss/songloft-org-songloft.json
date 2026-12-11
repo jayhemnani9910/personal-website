@@ -1,0 +1,23 @@
+{
+  "repo": "songloft-org/songloft",
+  "about": "A self-hosted music server for streaming your own music collection.",
+  "stars": 2900,
+  "prs": [
+    {
+      "number": 624,
+      "merged": "2026-12-07",
+      "title": "Playlist backups work after the music folder moves",
+      "broken": "Restoring a playlist backup on a server where the music folder was somewhere else brought every playlist back empty, while saying the restore went fine.",
+      "changed": "Songs are now also matched by the end of their path and their length when the full path differs.",
+      "matters": "Moving to a new server or disk keeps playlists full."
+    },
+    {
+      "number": 625,
+      "merged": "2026-12-07",
+      "title": "Albums with a common track layout import the right songs",
+      "broken": "Albums ripped one file per track with gaps kept between tracks imported wrongly. Song one played twice and the last track went missing.",
+      "changed": "Each track now stays with its own file when reading the album's track list.",
+      "matters": "These albums play in the right order with every track."
+    }
+  ]
+}

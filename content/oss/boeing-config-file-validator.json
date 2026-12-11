@@ -1,0 +1,15 @@
+{
+  "repo": "Boeing/config-file-validator",
+  "about": "A tool that checks settings files of many kinds for mistakes and tidies their layout.",
+  "stars": 519,
+  "prs": [
+    {
+      "number": 733,
+      "merged": "2026-12-08",
+      "title": "Settings files with indented lists pass the check",
+      "broken": "Common Python settings files list values on indented lines below a key. The checker called them broken, and the fixer flattened them so tools lost their settings.",
+      "changed": "Indented lines under a key are now read as part of that key's value, the same way Python reads them.",
+      "matters": "Checking a normal Python project no longer reports false errors or breaks its settings."
+    }
+  ]
+}

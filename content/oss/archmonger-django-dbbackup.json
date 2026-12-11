@@ -10,6 +10,22 @@
       "broken": "On a SQLite database in WAL mode, a restore copied the backup over the file, then SQLite replayed its leftover log on top. The command said it worked, but the data stayed unchanged.",
       "changed": "The restore now goes through SQLite's own backup feature into the live connection, the same way backups are made.",
       "matters": "A restore after a mistake gives back the saved data instead of quietly keeping the bad state."
+    },
+    {
+      "number": 692,
+      "merged": "2026-12-10",
+      "title": "SQLite restores keep rows that point to other tables",
+      "broken": "Restoring a SQLite backup into a new database quietly lost rows, such as comments linked to posts, because tables came back in the wrong order. The restore still said it worked.",
+      "changed": "The restore now holds off the link checks until every row is loaded, as SQLite's own backups do.",
+      "matters": "A restored database has all the rows the backup had."
+    },
+    {
+      "number": 693,
+      "merged": "2026-12-10",
+      "title": "Restoring text with a line ending in a bracket no longer loses rows",
+      "broken": "If a saved text value had a first line ending in a closing bracket and semicolon, the restore split the row in two. Both halves failed and the row was lost.",
+      "changed": "The first line of each row is now checked the same careful way as the lines after it.",
+      "matters": "Comments, notes and other free text come back whole after a restore."
     }
   ]
 }

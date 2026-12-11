@@ -4,6 +4,14 @@
   "stars": 35,
   "prs": [
     {
+      "number": 285,
+      "merged": "2026-12-07",
+      "title": "Moving an investment to a later date no longer doubles it",
+      "broken": "Changing the date of a purchase to two or more months later counted it twice, doubling units owned and amount invested, and throwing off returns.",
+      "changed": "Totals are now worked out again starting from the earlier of the old and new dates.",
+      "matters": "Fixing a typo in a date keeps the portfolio numbers right."
+    },
+    {
       "number": 278,
       "merged": "2026-11-28",
       "title": "Backups keep transaction tags",
