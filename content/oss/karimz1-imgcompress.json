@@ -45,6 +45,14 @@
       "changed": "The second file now gets a number added to its name, as the web version already did.",
       "matters": "No image goes missing from the output folder.",
       "top": true
+    },
+    {
+      "number": 1106,
+      "merged": "2026-12-11",
+      "title": "16-bit gray images no longer turn white",
+      "broken": "A 16-bit grayscale image, like a scanner or microscope picture, came out almost all white when converted to JPEG, AVIF or PDF, with no error shown.",
+      "changed": "These images are now scaled down to normal 8-bit gray before converting, as WebP already did.",
+      "matters": "Scans and science images convert with their real shades."
     }
   ]
 }

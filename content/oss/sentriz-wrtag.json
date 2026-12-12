@@ -18,6 +18,14 @@
       "broken": "When the only pictures in an album folder were sound charts of the tracks, one of them was saved as the album cover and the real cover was never fetched.",
       "changed": "Sound charts are no longer treated as possible covers, so the real cover is downloaded.",
       "matters": "Music libraries show proper album art."
+    },
+    {
+      "number": 269,
+      "merged": "2026-12-11",
+      "title": "Lyrics from Genius are complete and start with the song",
+      "broken": "Lyrics fetched from Genius held only the first part of a song, and began with page text like contributor counts and translations. Later runs never fixed the saved lyrics.",
+      "changed": "Every part of the lyrics is now read in order, and the page header is left out.",
+      "matters": "Music files get the full, clean lyrics."
     }
   ]
 }
