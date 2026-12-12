@@ -1345,6 +1345,11 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "sivchari/kumo", number: "#1074", href: "https://github.com/sivchari/kumo/pull/1074" },
   { repo: "thunderbird/appointment", number: "#1904", href: "https://github.com/thunderbird/appointment/pull/1904" },
   { repo: "chrisvel/tududi", number: "#2150", href: "https://github.com/chrisvel/tududi/pull/2150" },
+  { repo: "PHPOffice/PhpSpreadsheet", number: "#5179", href: "https://github.com/PHPOffice/PhpSpreadsheet/pull/5179" },
+  { repo: "Skardyy/mcat", number: "#127", href: "https://github.com/Skardyy/mcat/pull/127" },
+  { repo: "jsonata-js/jsonata", number: "#897", href: "https://github.com/jsonata-js/jsonata/pull/897" },
+  { repo: "karimz1/imgcompress", number: "#1106", href: "https://github.com/karimz1/imgcompress/pull/1106" },
+  { repo: "sentriz/wrtag", number: "#269", href: "https://github.com/sentriz/wrtag/pull/269" },
 ];
 
 /**

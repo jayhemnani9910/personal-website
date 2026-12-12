@@ -45,6 +45,14 @@
       "changed": "The date part is now added back, the same way Excel does it.",
       "matters": "Timestamps imported from other files calculate correctly.",
       "top": true
+    },
+    {
+      "number": 5179,
+      "merged": "2026-12-11",
+      "title": "AVERAGEA works on ranges with empty or text cells",
+      "broken": "AVERAGEA over a range gave a #VALUE! error as soon as one cell was empty or held text, and numbers stored as text were added as numbers.",
+      "changed": "Empty cells are now skipped and text cells count as zero, the same as Excel.",
+      "matters": "Spreadsheets that use AVERAGEA give the same answer as in Excel."
     }
   ]
 }

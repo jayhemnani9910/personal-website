@@ -37,6 +37,14 @@
       "changed": "Those characters are now escaped inside cells, so each value stays in its own cell.",
       "matters": "Spreadsheets and document tables turn into Markdown tables you can trust.",
       "top": true
+    },
+    {
+      "number": 127,
+      "merged": "2026-12-11",
+      "title": "Merged table cells keep the other cells in their columns",
+      "broken": "A table in a Word or OpenDocument file with a merged cell shifted every later cell in that row one column to the left, so numbers sat under the wrong headings.",
+      "changed": "Merged cells now leave empty cells in the columns they cover, across both columns and rows.",
+      "matters": "Converted tables keep each value under the right heading."
     }
   ]
 }

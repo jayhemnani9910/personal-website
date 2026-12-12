@@ -1,0 +1,15 @@
+{
+  "repo": "jsonata-js/jsonata",
+  "about": "A query and transform language for JSON data.",
+  "stars": 2714,
+  "prs": [
+    {
+      "number": 897,
+      "merged": "2026-12-11",
+      "title": "Docs explain how a two-digit year is read",
+      "broken": "Reading a date with a two-digit year, like 23, gave 1923, not 2023. The docs did not say so, so dates written out and read back came out a century off.",
+      "changed": "The docs now say a two-digit year means 1900 to 1999, and show the four-digit format to use instead.",
+      "matters": "Users know how to read dates back without losing a hundred years."
+    }
+  ]
+}
