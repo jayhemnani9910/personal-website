@@ -1,0 +1,15 @@
+{
+  "repo": "Jasonzhu1207/ZenConverter",
+  "about": "An Android app that converts files on the phone, with no ads, accounts or uploads.",
+  "stars": 2108,
+  "prs": [
+    {
+      "number": 44,
+      "merged": "2026-12-12",
+      "title": "Font conversion to and from WOFF works on real fonts",
+      "broken": "Turning a WOFF web font into TTF failed on every real file tried. Fonts saved as WOFF were refused by Chrome and Firefox.",
+      "changed": "Small font tables that are stored without compression are now read and written that way, as the WOFF format says.",
+      "matters": "Web fonts convert both ways and the results load in browsers."
+    }
+  ]
+}

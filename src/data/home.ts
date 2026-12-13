@@ -759,7 +759,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "uutils/sed", number: "#624", href: "https://github.com/uutils/sed/pull/624" },
   { repo: "denizsafak/AutoSubSync", number: "#104", href: "https://github.com/denizsafak/AutoSubSync/pull/104" },
   { repo: "denizsafak/AutoSubSync", number: "#105", href: "https://github.com/denizsafak/AutoSubSync/pull/105" },
-  { repo: "mini-software/MiniExcel", number: "#1044", href: "https://github.com/mini-software/MiniExcel/pull/1044" },
+  { repo: "mini-software/Luovell", number: "#1044", href: "https://github.com/mini-software/Luovell/pull/1044" },
   { repo: "casdoor/casdoor", number: "#6092", href: "https://github.com/casdoor/casdoor/pull/6092" },
   { repo: "DRYTRIX/TimeTracker", number: "#877", href: "https://github.com/DRYTRIX/TimeTracker/pull/877" },
   { repo: "TwiN/gatus", number: "#1941", href: "https://github.com/TwiN/gatus/pull/1941" },
@@ -786,7 +786,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "uutils/parse_datetime", number: "#342", href: "https://github.com/uutils/parse_datetime/pull/342" },
   { repo: "uutils/procps", number: "#822", href: "https://github.com/uutils/procps/pull/822" },
   { repo: "weshatheleopard/rubyXL", number: "#485", href: "https://github.com/weshatheleopard/rubyXL/pull/485" },
-  { repo: "mini-software/MiniExcel", number: "#1045", href: "https://github.com/mini-software/MiniExcel/pull/1045" },
+  { repo: "mini-software/Luovell", number: "#1045", href: "https://github.com/mini-software/Luovell/pull/1045" },
   { repo: "qax-os/excelize", number: "#2482", href: "https://github.com/qax-os/excelize/pull/2482" },
   { repo: "igorshubovych/markdownlint-cli", number: "#690", href: "https://github.com/igorshubovych/markdownlint-cli/pull/690" },
   { repo: "Sicos1977/MSGReader", number: "#550", href: "https://github.com/Sicos1977/MSGReader/pull/550" },
@@ -867,7 +867,7 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "jarun/buku", number: "#926", href: "https://github.com/jarun/buku/pull/926" },
   { repo: "jarun/buku", number: "#927", href: "https://github.com/jarun/buku/pull/927" },
   { repo: "jbms/beancount-import", number: "#300", href: "https://github.com/jbms/beancount-import/pull/300" },
-  { repo: "mini-software/MiniExcel", number: "#1046", href: "https://github.com/mini-software/MiniExcel/pull/1046" },
+  { repo: "mini-software/Luovell", number: "#1046", href: "https://github.com/mini-software/Luovell/pull/1046" },
   { repo: "nilsteampassnet/TeamPass", number: "#5471", href: "https://github.com/nilsteampassnet/TeamPass/pull/5471" },
   { repo: "nilsteampassnet/TeamPass", number: "#5472", href: "https://github.com/nilsteampassnet/TeamPass/pull/5472" },
   { repo: "ranaroussi/yfinance", number: "#3047", href: "https://github.com/ranaroussi/yfinance/pull/3047" },
@@ -1350,6 +1350,9 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "jsonata-js/jsonata", number: "#897", href: "https://github.com/jsonata-js/jsonata/pull/897" },
   { repo: "karimz1/imgcompress", number: "#1106", href: "https://github.com/karimz1/imgcompress/pull/1106" },
   { repo: "sentriz/wrtag", number: "#269", href: "https://github.com/sentriz/wrtag/pull/269" },
+  { repo: "Jasonzhu1207/ZenConverter", number: "#44", href: "https://github.com/Jasonzhu1207/ZenConverter/pull/44" },
+  { repo: "micahkepe/jsongrep", number: "#69", href: "https://github.com/micahkepe/jsongrep/pull/69" },
+  { repo: "eugenioenko/ttt", number: "#1007", href: "https://github.com/eugenioenko/ttt/pull/1007" },
 ];
 
 /**
