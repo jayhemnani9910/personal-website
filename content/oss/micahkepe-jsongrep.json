@@ -18,6 +18,14 @@
       "broken": "A query starting with an optional or repeated group of several steps returned the wrong results or missed matches.",
       "changed": "The query engine now works out where such a group ends correctly.",
       "matters": "Queries return the same results wherever the group sits."
+    },
+    {
+      "number": 69,
+      "merged": "2026-12-12",
+      "title": "YAML merge keys are followed",
+      "broken": "Values a YAML file shares between sections with a merge key could not be found, so searches on typical config files came back empty.",
+      "changed": "YAML files now have their merge keys applied before searching, and keys set locally still win.",
+      "matters": "Docker Compose, GitLab CI and Rails config files search the way yq reads them."
     }
   ]
 }
