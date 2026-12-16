@@ -18,6 +18,14 @@
       "broken": "If two people edited a page at once, the second save silently replaced the first person's changes. The same happened when two people created the same new page.",
       "changed": "A save is now kept as a draft when the page changed meanwhile, and the editor shows what changed.",
       "matters": "Nobody's work is lost when edits overlap."
+    },
+    {
+      "number": 623,
+      "merged": "2026-12-15",
+      "title": "Wiki sync works when both sides changed",
+      "broken": "If someone changed the remote copy while a page was saved in the wiki, sync stopped working. The only ways out threw away one side of the changes.",
+      "changed": "Both sets of changes are now merged. If they touch the same text, nothing is changed and the pages are named.",
+      "matters": "Teams can edit in the wiki and from their own computers without losing work."
     }
   ]
 }

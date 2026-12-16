@@ -1,0 +1,23 @@
+{
+  "repo": "knowsuchagency/mcp2cli",
+  "about": "A tool that turns online services into commands for the terminal.",
+  "stars": 2457,
+  "prs": [
+    {
+      "number": 137,
+      "merged": "2026-12-14",
+      "title": "Services that expect form data can be called",
+      "broken": "Calls to services that take form data, like Twilio and Stripe, had no options for the data and went out empty.",
+      "changed": "Form fields now become command options and are sent in the form the service expects.",
+      "matters": "Sending a text message or creating a payment works from the command line."
+    },
+    {
+      "number": 140,
+      "merged": "2026-12-14",
+      "title": "The Stripe description loads in under a second",
+      "broken": "Loading the Stripe service description never finished. Memory kept growing until the program was killed, because every linked part was copied into every other.",
+      "changed": "Only the parts needed to build commands are now followed.",
+      "matters": "All 618 Stripe commands are listed in about a third of a second."
+    }
+  ]
+}

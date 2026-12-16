@@ -18,6 +18,14 @@
       "broken": "The import multiplied Lose It's calories by the logged amount, although they were already totals, so 50 g of oats counted as 9,250 kcal.",
       "changed": "The logged amount is now kept as the portion, and the calories are used as they are.",
       "matters": "Imported days show the same totals Lose It did."
+    },
+    {
+      "number": 356,
+      "merged": "2026-12-15",
+      "title": "Diary imports show up in single-user mode",
+      "broken": "Importing food into a day that already had entries reported success, but the day looked unchanged. Each import quietly added a second copy of the day.",
+      "changed": "The import now updates the existing day.",
+      "matters": "Imported meals appear where they should, and each day is stored once."
     }
   ]
 }

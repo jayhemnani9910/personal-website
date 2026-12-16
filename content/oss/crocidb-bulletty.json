@@ -10,6 +10,14 @@
       "broken": "Posts from Blogger feeds used the comments feed as their link, so opening one in the browser showed a page of raw feed data.",
       "changed": "The reader now picks the link that points to the post itself, and falls back to the first link as before.",
       "matters": "Posts from Blogger sites open as normal web pages."
+    },
+    {
+      "number": 245,
+      "merged": "2026-12-16",
+      "title": "Posts with the same title are all kept",
+      "broken": "Posts that shared a title were saved to the same file, so only the first one was kept. The same happened to photo posts without a title.",
+      "changed": "A post with a taken title now gets its own numbered file.",
+      "matters": "Weekly posts that reuse a title all show up in the library."
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "repo": "jonas/tig",
+  "about": "A text screen for working with git: history, changes and commits in the terminal.",
+  "stars": 13397,
+  "prs": [
+    {
+      "number": 1467,
+      "merged": "2026-12-13",
+      "title": "Unstaging a renamed file unstages all of it",
+      "broken": "Undoing a staged rename in the status view only took back the old name. The new file stayed staged, so the next commit included it by accident.",
+      "changed": "Unstaging now takes back both sides of a rename, and the right side of a copy.",
+      "matters": "What the screen shows as unstaged really is left out of the commit."
+    }
+  ]
+}

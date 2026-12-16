@@ -9,7 +9,8 @@
       "title": "Bank imports book money the right way round",
       "broken": "Importing a bank OFX or QFX file booked every transaction with the wrong sign, so deposits lowered the account and purchases raised it.",
       "changed": "Amounts are now booked on the imported account with their real sign.",
-      "matters": "Imported bank statements match the real balance."
+      "matters": "Imported bank statements match the real balance.",
+      "top": true
     },
     {
       "number": 75,
@@ -25,7 +26,25 @@
       "title": "A space after an amount no longer drops it",
       "broken": "A space or tab after an amount on a posting line turned the amount into part of the account name. The money vanished from every report and no error was shown.",
       "changed": "Posting lines are now trimmed before they are read.",
-      "matters": "Balances are right even when a file has stray spaces at line ends."
+      "matters": "Balances are right even when a file has stray spaces at line ends.",
+      "top": true
+    },
+    {
+      "number": 77,
+      "merged": "2026-12-13",
+      "title": "Amounts written as sums are rounded correctly",
+      "broken": "An amount written as a sum, like 3 times 4.10, could come out a tenth of a cent low. The transaction then did not balance, and the whole file refused to load.",
+      "changed": "Amounts are now rounded to the nearest value instead of cut off.",
+      "matters": "Everyday price times quantity entries balance, and totals do not drift."
+    },
+    {
+      "number": 78,
+      "merged": "2026-12-13",
+      "title": "Adding a transaction on the web page keeps the file valid",
+      "broken": "If the file ended right after its last line, a transaction added from the web page was glued onto the one before it. Every report then failed until the file was fixed by hand.",
+      "changed": "The missing blank line is now written first.",
+      "matters": "Adding an entry in the browser can no longer break a hand-edited file.",
+      "top": true
     }
   ]
 }

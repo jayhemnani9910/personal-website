@@ -117,6 +117,9 @@ export const FEATURED: FeaturedProject[] = [
  * comments on the PRs state, so those commits are linked as
  * `landed`. That is also why they do not appear in MERGED_PRS_SEARCH below.
  *
+ * jonas/tig #1467 was put on master by the maintainer as commit 32c1dfc, so it
+ * shows as Closed too and is linked as `landed`.
+ *
  * A2UI #407 was merged under google/A2UI; the repo has since moved to
  * a2ui-project/a2ui, so the name and link use its current home.
  */
@@ -1353,6 +1356,32 @@ export const MERGED_PRS: { repo: string; number: string; href: string; landed?: 
   { repo: "Jasonzhu1207/ZenConverter", number: "#44", href: "https://github.com/Jasonzhu1207/ZenConverter/pull/44" },
   { repo: "micahkepe/jsongrep", number: "#69", href: "https://github.com/micahkepe/jsongrep/pull/69" },
   { repo: "eugenioenko/ttt", number: "#1007", href: "https://github.com/eugenioenko/ttt/pull/1007" },
+  { repo: "D4Vinci/Scrapling", number: "#553", href: "https://github.com/D4Vinci/Scrapling/pull/553" },
+  { repo: "D4Vinci/Scrapling", number: "#594", href: "https://github.com/D4Vinci/Scrapling/pull/594" },
+  { repo: "DuarteSantos8/openGym", number: "#1589", href: "https://github.com/DuarteSantos8/openGym/pull/1589" },
+  { repo: "Kovah/LinkAce", number: "#1192", href: "https://github.com/Kovah/LinkAce/pull/1192" },
+  { repo: "Kovah/LinkAce", number: "#1199", href: "https://github.com/Kovah/LinkAce/pull/1199" },
+  { repo: "howeyc/ledger", number: "#77", href: "https://github.com/howeyc/ledger/pull/77" },
+  { repo: "howeyc/ledger", number: "#78", href: "https://github.com/howeyc/ledger/pull/78" },
+  {
+    repo: "jonas/tig",
+    number: "#1467",
+    href: "https://github.com/jonas/tig/pull/1467",
+    landed: "https://github.com/jonas/tig/commit/32c1dfcc730b6e6adaeeda297d1624fc3d4274aa",
+  },
+  { repo: "openinary/openinary", number: "#270", href: "https://github.com/openinary/openinary/pull/270" },
+  { repo: "k1LoW/tbls", number: "#917", href: "https://github.com/k1LoW/tbls/pull/917" },
+  { repo: "knowsuchagency/mcp2cli", number: "#137", href: "https://github.com/knowsuchagency/mcp2cli/pull/137" },
+  { repo: "knowsuchagency/mcp2cli", number: "#140", href: "https://github.com/knowsuchagency/mcp2cli/pull/140" },
+  { repo: "ImageMagick/ImageMagick", number: "#9149", href: "https://github.com/ImageMagick/ImageMagick/pull/9149" },
+  { repo: "TraceApps/nutritrace", number: "#356", href: "https://github.com/TraceApps/nutritrace/pull/356" },
+  { repo: "babarot/oksskolten", number: "#136", href: "https://github.com/babarot/oksskolten/pull/136" },
+  { repo: "redimp/otterwiki", number: "#623", href: "https://github.com/redimp/otterwiki/pull/623" },
+  { repo: "FreePeak/db-mcp-server", number: "#143", href: "https://github.com/FreePeak/db-mcp-server/pull/143" },
+  { repo: "FreePeak/db-mcp-server", number: "#145", href: "https://github.com/FreePeak/db-mcp-server/pull/145" },
+  { repo: "cheaper-inference/OmniRoute", number: "#22429", href: "https://github.com/cheaper-inference/OmniRoute/pull/22429" },
+  { repo: "crocidb/bulletty", number: "#245", href: "https://github.com/crocidb/bulletty/pull/245" },
+  { repo: "superfly/flyctl", number: "#5811", href: "https://github.com/superfly/flyctl/pull/5811" },
 ];
 
 /**

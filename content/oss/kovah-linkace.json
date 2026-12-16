@@ -9,7 +9,8 @@
       "title": "Newest first and Z to A sorting work on every page",
       "broken": "List, tag and guest pages read the sort direction from the wrong setting, so choosing Newest or Title Z-A still sorted the links in ascending order.",
       "changed": "Those pages now read the direction from the right setting, as the main links, lists and tags pages already did.",
-      "matters": "Sorting does what people pick, including for guests browsing a shared collection."
+      "matters": "Sorting does what people pick, including for guests browsing a shared collection.",
+      "top": true
     },
     {
       "number": 1191,
@@ -18,6 +19,24 @@
       "broken": "Clearing the title while editing a link ended in a server error, and the edit was lost.",
       "changed": "An empty title now shows a clear message on the form. Requests that leave the title out still work.",
       "matters": "People can fix the mistake and keep their changes instead of losing them."
+    },
+    {
+      "number": 1192,
+      "merged": "2026-12-13",
+      "title": "New tags survive a failed save",
+      "broken": "Adding a link that already existed brought the form back with an error, and any new tag or list typed into it was gone.",
+      "changed": "New tags and lists now stay in the form when it comes back.",
+      "matters": "Fixing the address no longer means typing everything again.",
+      "top": true
+    },
+    {
+      "number": 1199,
+      "merged": "2026-12-13",
+      "title": "Imported bookmarks point to the right page",
+      "broken": "Browser bookmark files write the and sign in web addresses in an encoded form. The import saved it as written, so addresses with more than one parameter pointed somewhere else.",
+      "changed": "Addresses, titles and descriptions are now decoded during the import.",
+      "matters": "Imported bookmarks open the page that was saved, and importing twice makes no copies.",
+      "top": true
     }
   ]
 }
