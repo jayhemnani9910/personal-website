@@ -1,0 +1,15 @@
+{
+  "repo": "babarot/oksskolten",
+  "about": "A self-hosted RSS reader with AI features.",
+  "stars": 521,
+  "prs": [
+    {
+      "number": 136,
+      "merged": "2026-12-15",
+      "title": "Articles fall back to the text in the feed",
+      "broken": "When an article page could not be read, the app should use the text from the feed. For most blog feeds that text was lost, so the article was saved empty.",
+      "changed": "The full text that blogs put in their feeds is now read.",
+      "matters": "Articles from WordPress, Ghost and Substack have something to read even when the page fails."
+    }
+  ]
+}

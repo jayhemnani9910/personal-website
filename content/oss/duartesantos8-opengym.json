@@ -10,6 +10,14 @@
       "broken": "Imports from the Strong app ignored what kind of set each row was. Rest timers became extra sets, warm-ups counted toward volume, and sets to failure lost their mark.",
       "changed": "The importer now reads Strong's Set Order column. Rest rows are skipped, notes go on the exercise, warm-ups are marked as warm-ups, and failure sets stay flagged.",
       "matters": "Workout history moved over from Strong now shows the right sets and the right training volume."
+    },
+    {
+      "number": 1589,
+      "merged": "2026-12-13",
+      "title": "Hevy imports read distances in miles",
+      "broken": "Workout exports from Hevy accounts set to miles lost the distance of every cardio set. Sets with only a distance were skipped.",
+      "changed": "The importer now reads the miles column and converts it.",
+      "matters": "People who train in miles keep their full cardio history when they switch."
     }
   ]
 }

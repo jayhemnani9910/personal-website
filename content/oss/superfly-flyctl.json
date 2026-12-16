@@ -37,6 +37,14 @@
       "changed": "The generated setup now installs those certificates.",
       "matters": "New Go apps can call other services from the first deploy.",
       "top": true
+    },
+    {
+      "number": 5811,
+      "merged": "2026-12-16",
+      "title": "New Python projects build on the first launch",
+      "broken": "Launching a modern Python web project wrote build steps that installed the project before copying its files, so the build failed.",
+      "changed": "The project files are now copied before the install step.",
+      "matters": "FastAPI, Flask and Streamlit projects made with current tools build without edits."
     }
   ]
 }

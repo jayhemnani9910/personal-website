@@ -1,0 +1,15 @@
+{
+  "repo": "cheaper-inference/OmniRoute",
+  "about": "A gateway that gives apps one address for many AI model providers.",
+  "stars": 94438,
+  "prs": [
+    {
+      "number": 22429,
+      "merged": "2026-12-16",
+      "title": "Tool calls come without a fake empty message",
+      "broken": "When a model answered only with a tool call, the reply also got a made-up text saying the response was empty.",
+      "changed": "The placeholder is now left out when there is a tool call.",
+      "matters": "Apps see the same clean answer whether or not it is streamed."
+    }
+  ]
+}

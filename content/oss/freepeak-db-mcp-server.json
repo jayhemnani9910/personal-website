@@ -17,7 +17,26 @@
       "title": "Same-named PostgreSQL tables in different schemas stay separate",
       "broken": "When two schemas had a table with the same name, as every Supabase project does, describing it mixed both into one made-up table. Naming the schema returned nothing at all.",
       "changed": "I made it find the one table the name actually points to, and look only at that table's columns, indexes and keys.",
-      "matters": "The description matches the real table, so queries written from it work."
+      "matters": "The description matches the real table, so queries written from it work.",
+      "top": true
+    },
+    {
+      "number": 143,
+      "merged": "2026-12-16",
+      "title": "Undo works on PostgreSQL and MySQL",
+      "broken": "After a delete or update the tool offers an undo, but on PostgreSQL and MySQL the undo failed with an error and restored nothing.",
+      "changed": "The undo is now written in the form each database understands.",
+      "matters": "A wrong delete can really be taken back, not only on SQLite.",
+      "top": true
+    },
+    {
+      "number": 145,
+      "merged": "2026-12-16",
+      "title": "SQLite links between tables are enforced",
+      "broken": "The setting that makes SQLite check links between tables was written in a form that was ignored. Encrypted databases refused to open at all because of it.",
+      "changed": "Each database driver now gets the setting in the form it reads.",
+      "matters": "Orders without a customer are rejected, and encrypted databases open.",
+      "top": true
     }
   ]
 }

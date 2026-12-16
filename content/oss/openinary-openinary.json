@@ -18,6 +18,14 @@
       "broken": "With automatic format, the first browser to ask decided the format for everyone. Safari could get an AVIF image it cannot show.",
       "changed": "The cache now records which format each browser gets, as it does when no format is given.",
       "matters": "Every browser gets an image it can display."
+    },
+    {
+      "number": 270,
+      "merged": "2026-12-13",
+      "title": "Resized videos keep their shape",
+      "broken": "Asking for a video to fit or be padded into a box stretched the picture instead, so a portrait clip came back squashed.",
+      "changed": "Fit now scales the video inside the box, and pad adds black bars around it.",
+      "matters": "Videos look right at any size, the same as images already did."
     }
   ]
 }

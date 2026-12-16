@@ -9,7 +9,8 @@
       "title": "XPath questions that return a single value now work",
       "broken": "Scrapling pulls data from web pages with XPath. Asking for one value, like the text of a heading or a count of items, crashed instead of answering.",
       "changed": "The value now comes back the normal way, including an empty text or a zero.",
-      "matters": "Scripts can read text and count items in one query, with the same answers as the parsel library."
+      "matters": "Scripts can read text and count items in one query, with the same answers as the parsel library.",
+      "top": true
     },
     {
       "number": 554,
@@ -18,6 +19,24 @@
       "broken": "Scrapling can turn a curl command into its own request. Commands with the common flag for following redirects were refused with an error.",
       "changed": "The flag is now accepted. Requests already follow redirects, so nothing else changes.",
       "matters": "Curl commands copied from docs or a browser work without editing."
+    },
+    {
+      "number": 553,
+      "merged": "2026-12-13",
+      "title": "Pasted curl commands keep all their data",
+      "broken": "When a curl command passed several data options, only the last one was kept. The request went out with fields missing and no warning.",
+      "changed": "All data options are now collected and joined, the same way curl does it.",
+      "matters": "A copied command sends the same request as the original.",
+      "top": true
+    },
+    {
+      "number": 594,
+      "merged": "2026-12-13",
+      "title": "Browser-copied curl commands with apostrophes work",
+      "broken": "Browsers use a special quoting style when a copied request contains an apostrophe or a line break. The tool could not read it, so it returned nothing or sent the wrong text.",
+      "changed": "That quoting style is now decoded before the command is read.",
+      "matters": "Requests copied straight from Chrome or Firefox just work.",
+      "top": true
     }
   ]
 }

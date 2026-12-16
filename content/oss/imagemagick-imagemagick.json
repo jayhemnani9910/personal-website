@@ -1,0 +1,15 @@
+{
+  "repo": "ImageMagick/ImageMagick",
+  "about": "A free set of tools to create, edit and convert images in more than 200 formats.",
+  "stars": 18101,
+  "prs": [
+    {
+      "number": 9149,
+      "merged": "2026-12-15",
+      "title": "Small-palette PNG files keep their colors",
+      "broken": "PNG files with 16 colors or fewer changed color when converted to some other formats. A dark red could turn into pure red.",
+      "changed": "The color depth is now taken from the palette colors, not from the size of the palette.",
+      "matters": "Files shrunk by common PNG tools convert with the colors they had."
+    }
+  ]
+}

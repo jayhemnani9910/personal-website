@@ -18,6 +18,14 @@
       "broken": "SQLite columns whose values are worked out from other columns were left out of the generated docs and diagrams.",
       "changed": "Those columns are now listed like any other.",
       "matters": "Database docs show every column in the table."
+    },
+    {
+      "number": 917,
+      "merged": "2026-12-14",
+      "title": "MySQL docs show indexes built on expressions",
+      "broken": "Indexes built on an expression, like a lowercase name, were missing from the generated MySQL docs. The check for changes could not see them added or removed either.",
+      "changed": "Those indexes are now listed with their expression.",
+      "matters": "The docs match the real database, and index changes are noticed."
     }
   ]
 }
