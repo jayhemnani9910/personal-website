@@ -1,0 +1,106 @@
+---
+title: "Webhook Relay"
+summary: "A webhook delivery service in Go: publish an event once and it reaches every subscribed endpoint, with retries, dead letters and a circuit breaker per endpoint. A drill kills its workers, cache and databases mid-load and checks that no event is lost."
+description: "A webhook delivery service in Go with a Postgres queue, retries, dead letters and circuit breakers, tested by a drill that kills its databases."
+role: "Builder"
+period: "2026"
+domain: "Distributed systems"
+tags: ["distributed-systems", "queues", "reliability", "observability"]
+tech: ["Go", "PostgreSQL", "Redis", "OpenTelemetry", "Prometheus", "Docker"]
+github: "https://github.com/jayhemnani9910/webhook-relay"
+links:
+  code: "https://github.com/jayhemnani9910/webhook-relay"
+challenge: "Telling another company's server that something happened sounds like one HTTP call. But that server can be slow, down or gone, and your own worker can die between sending the call and writing down that it was sent. I wanted a service that keeps one clear promise through all of that: every event it accepts arrives at least once."
+solution:
+  - "An API that saves an event and one delivery per subscribed endpoint in a single Postgres transaction, so an accepted event is always queued. An idempotency key makes a repeated publish safe."
+  - "Workers that lease deliveries with SKIP LOCKED. If a worker dies, its lease runs out and another takes over; if it was only slow, its late result is ignored."
+  - "Retries with exponential backoff and jitter, then a dead letter queue with replay. A circuit breaker per endpoint, shared through Redis, pauses one that keeps failing."
+  - "A read replica for status reads, events partitioned by day, signed payloads, Prometheus metrics with an SLO alert, and traces that follow an event from publish to delivery."
+impact:
+  - "In the drill, a worker, Redis, the replica and the primary database are killed three seconds apart under 300 events a second. All 6,000 accepted events arrived, with 61 duplicates, which the delivery id lets a receiver ignore."
+  - "The drill found a real bug on its first day: after a restart the API's connections to the primary database led to the read-only replica, and publishing kept failing after everything was healthy."
+deepDive:
+  context: "This site is too small to need most of system design, and its How it works page says so. This project is the other half: a problem where queues, leases, idempotency, replication and circuit breakers each have a job, small enough to run on a laptop and be broken on purpose."
+  architecture: "One Go program runs in two roles. The API validates an event and writes it with its deliveries to Postgres. Workers poll the deliveries table, which is the queue, claim what is due, check the endpoint's breaker in Redis, sign the payload and send it. Results go back to the same row. A streaming replica answers status reads, and the primary is asked when the replica does not know an event yet. Metrics go to Prometheus and spans to Jaeger. Docker Compose starts all of it, with a fake customer that can be told to be slow or to fail."
+  dataFlow:
+    - step: "Publish"
+      component: "internal/api"
+      detail: "Check the key and the body, then save the event and one delivery per matching endpoint in one transaction. A repeated idempotency key returns the first event."
+    - step: "Claim"
+      component: "internal/store"
+      detail: "A worker takes as many due deliveries as it has free slots, skipping rows other workers hold, and gets a lease on each."
+    - step: "Check"
+      component: "internal/breaker"
+      detail: "If the endpoint has failed five times in a row, put the delivery back for later without using up an attempt."
+    - step: "Send"
+      component: "internal/deliver"
+      detail: "Sign the payload and post it, refusing private addresses and redirects."
+    - step: "Record"
+      component: "internal/store"
+      detail: "Mark it delivered, schedule a retry or make it a dead letter, but only if the lease is still held."
+  components:
+    - name: "internal/api"
+      purpose: "What producers call: add an endpoint, publish an event, see where its deliveries stand, and replay dead letters."
+    - name: "internal/store"
+      purpose: "The Postgres side: publishing, claiming, leases, retries, the dead letter queue, replica reads and daily partitions."
+    - name: "internal/deliver"
+      purpose: "The worker loop, backoff, payload signing, and an HTTP client that is safe to point at a stranger's URL."
+    - name: "internal/breaker"
+      purpose: "A circuit breaker per endpoint, as two short Lua scripts so all workers agree. Without Redis, deliveries go out as normal."
+    - name: "deploy/drill.sh"
+      purpose: "The load test and the chaos test. It fails if a single accepted event is missing. It also runs in CI."
+  keyDecisions:
+    - decision: "Use a Postgres table as the queue"
+      reasoning: "The event and its deliveries are saved together, so there is no gap where one exists without the other. It is also one less system to run."
+      alternatives: "Kafka or RabbitMQ (far more throughput, but then the database and the broker have to be kept in step, usually with an outbox table that is a queue in Postgres anyway)."
+    - decision: "Promise at least once, not exactly once"
+      reasoning: "If a worker dies after the customer answered, nobody can tell whether the call was handled. Sending again is the safe choice, and a stable id lets the receiver drop repeats."
+      alternatives: "At most once (simpler, and loses events on every crash)."
+    - decision: "Set the SLO on how soon a delivery is first tried"
+      reasoning: "Whether a customer's server answers is not in the relay's control. How long an event waits in line is, so that is what the alert watches."
+      alternatives: "Delivery success rate (pages someone because a customer's server is down)."
+  codeSnippets:
+    - title: "Claiming work: the lease is just a due date in the future"
+      language: "sql"
+      code: |
+        WITH due AS (
+          SELECT id FROM deliveries
+          WHERE state = 'pending' AND next_attempt_at <= now()
+          ORDER BY next_attempt_at
+          LIMIT $1
+          FOR UPDATE SKIP LOCKED
+        )
+        UPDATE deliveries d
+        SET attempts = attempts + 1, lease = gen_random_uuid(), next_attempt_at = now() + $2
+        FROM due, events e, endpoints ep
+        WHERE d.id = due.id
+          AND e.id = d.event_id AND e.created_at = d.event_created_at
+          AND ep.id = d.endpoint_id
+      explanation: "SKIP LOCKED lets many workers claim at once without waiting on each other. Nothing has to notice that a worker died: its rows become due again by themselves."
+    - title: "The fix for the bug the drill found"
+      language: "go"
+      code: |
+        // After a failover the primary's address can lead to a standby. Without
+        // this the pool keeps those connections, and every write on them fails.
+        cfg.ConnConfig.ValidateConnect = pgconn.ValidateConnectTargetSessionAttrsReadWrite
+      explanation: "Every new connection to the primary is asked whether it can write, and is dropped if it cannot."
+  metrics:
+    - value: "6,000 of 6,000"
+      label: "events delivered"
+      context: "with both databases, Redis and a worker killed"
+    - value: "61"
+      label: "duplicates in that run"
+      context: "sends whose result was never recorded"
+    - value: "300/s"
+      label: "events published"
+      context: "one laptop, everything on it"
+    - value: "1.8 ms"
+      label: "publish p99"
+      context: "the same load with nothing killed"
+  learnings:
+    - "A passing chaos test can still prove nothing. My first run passed because the breaker had paused all sending before anything was killed. Zero duplicates was the clue."
+    - "The bug was not in the queue or the retries but in the connection pool, a part I had not thought to test."
+    - "The limit I would fix next is fairness: an endpoint that is slow but still answers can hold too many worker slots."
+priority: 7
+---
+Webhook Relay takes an event once and delivers it to every endpoint that subscribed, at least once, through crashes and outages. It uses a Postgres table as its queue, with leases, retries, dead letters and replay, a circuit breaker per endpoint in Redis, a read replica, daily partitions, metrics, traces and an SLO alert. A drill kills each part under load and checks that nothing is lost.

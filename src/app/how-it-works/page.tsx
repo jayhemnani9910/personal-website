@@ -175,6 +175,10 @@ export default function HowItWorksPage() {
             <a className={LINK} href="https://github.com/jayhemnani9910/personal-website/tree/main/docs/adr">
               decision records
             </a>
+            . For a problem that does need queues, replicas and retries, see{" "}
+            <Link className={LINK} href="/projects/webhook-relay">
+              Webhook Relay
+            </Link>
             .
           </p>
         </section>
