@@ -237,6 +237,10 @@ export async function HomeDesk() {
                 {" · "}
                 <ShellButton className="cursor-pointer hover:text-tr-butter" />
                 {" · "}
+                <Link href="/how-it-works" className="hover:text-tr-butter">
+                  how it works
+                </Link>
+                {" · "}
                 <Link href="/privacy" className="hover:text-tr-butter">
                   privacy
                 </Link>

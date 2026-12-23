@@ -13,6 +13,7 @@
 // a cache hit at 30ms and sometimes a model call at 6s describes neither.
 
 import type { Redis } from "@upstash/redis";
+import { SLO_TTL_SECONDS, sloKey, sloResult } from "./fde-slo";
 
 /** What happened to one request. Exactly one of these is recorded per call. */
 export type SimOutcome =
@@ -21,6 +22,7 @@ export type SimOutcome =
   | "rate_limited"    // OUR limit, applied to the visitor
   | "no_runtime"      // GEMINI_API_KEY missing
   | "over_budget"     // the day's model-call budget is spent; a preset is shown
+  | "circuit_open"    // the breaker skipped the model; a preset is shown
   | "gave_up";        // both attempts failed, visitor got a 502
 
 // Malformed input is deliberately NOT an outcome here. That check runs before
@@ -96,6 +98,12 @@ export async function recordSim(redis: Redis | null, event: SimEvent): Promise<b
   try {
     const pipe = redis.pipeline();
     pipe.incr(keys.outcome(event.outcome));
+    const slo = sloResult(event.outcome);
+    if (slo) {
+      const key = sloKey(slo, new Date());
+      pipe.incr(key);
+      pipe.expire(key, SLO_TTL_SECONDS);
+    }
     for (const f of event.failures ?? []) pipe.incr(keys.failure(f));
     if (typeof event.latencyMs === "number" && event.latencyMs >= 0) {
       pipe.lpush(keys.latency, event.latencyMs);
@@ -162,7 +170,7 @@ export interface SimMetrics {
   tokens: { prompt: number; output: number; perAnsweredCall: number | null };
 }
 
-export const OUTCOMES: SimOutcome[] = ["ok", "cache_hit", "rate_limited", "no_runtime", "gave_up", "over_budget"];
+export const OUTCOMES: SimOutcome[] = ["ok", "cache_hit", "rate_limited", "no_runtime", "gave_up", "over_budget", "circuit_open"];
 export const FAILURES: SimFailure[] = ["http_429", "http_5xx", "http_4xx", "empty", "leak", "shape", "unparseable", "network", "timeout"];
 
 /** Read the counters back. Returns null when no store is configured. */

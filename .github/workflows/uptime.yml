@@ -22,7 +22,7 @@ jobs:
       - name: Pages and routes answer
         run: |
           fail=0
-          for path in / /projects /resume /fde /oss /blog /feed.xml /sitemap.xml /resume/jay-hemnani-fde.pdf /api/guestbook; do
+          for path in / /projects /resume /fde /oss /blog /how-it-works /feed.xml /sitemap.xml /resume/jay-hemnani-fde.pdf /api/guestbook; do
             code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 --retry 2 --retry-delay 10 "https://jayhemnani.in$path")
             echo "$code $path"
             [ "$code" = "200" ] || fail=1
