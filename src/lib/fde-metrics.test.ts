@@ -22,6 +22,7 @@ function fakeRedis(overrides: Partial<Record<string, unknown>> = {}) {
     incrby: (k: string, n: number) => calls.push(["incrby", k, n]),
     lpush: (k: string, v: number) => calls.push(["lpush", k, v]),
     ltrim: (k: string, a: number, b: number) => calls.push(["ltrim", k, a, b]),
+    expire: (k: string, s: number) => calls.push(["expire", k, s]),
     exec: vi.fn(async () => []),
   };
   return { redis: { pipeline: () => pipe, ...overrides } as unknown as Redis, calls, pipe };
@@ -155,7 +156,7 @@ describe("readSimMetrics", () => {
 
   it("aggregates counts, rates and percentiles", async () => {
     const redis = reader(
-      [60, 40, 3, 1, 6, 0],               // ok, cache_hit, rate_limited, no_runtime, gave_up, over_budget
+      [60, 40, 3, 1, 6, 0, 0],            // ok, cache_hit, rate_limited, no_runtime, gave_up, over_budget, circuit_open
       [2, 1, 0, 1, 0, 3, 1, 0, 0],
       [100, 200, 300, 400, 500],
       [60_000, 90_000],
@@ -178,7 +179,7 @@ describe("readSimMetrics", () => {
 
   it("reads time to first section from its own window", async () => {
     const m = (await readSimMetrics(
-      reader([1, 0, 0, 0, 0, 0], Array(FAILURE_COUNT).fill(0), [9000], [0, 0], [400, 800, 1200]),
+      reader([1, 0, 0, 0, 0, 0, 0], Array(FAILURE_COUNT).fill(0), [9000], [0, 0], [400, 800, 1200]),
     ))!;
     expect(m.latencyMs.p50).toBe(9000);
     expect(m.timeToFirstSectionMs).toMatchObject({ samples: 3, p50: 800 });
@@ -198,7 +199,7 @@ describe("readSimMetrics", () => {
   // Upstash can hand back numbers as strings depending on how they were written.
   it("coerces string-shaped values before doing arithmetic", async () => {
     const redis = {
-      mget: async () => ["10", "10", 0, 0, 0, 0, ...Array(FAILURE_COUNT).fill(0)],
+      mget: async () => ["10", "10", 0, 0, 0, 0, 0, ...Array(FAILURE_COUNT).fill(0)],
       lrange: async () => ["50", "150", "250"],
       get: async () => "1000",
     } as unknown as Redis;

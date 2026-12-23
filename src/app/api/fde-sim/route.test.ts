@@ -30,6 +30,11 @@ const redis = {
     store.set(k, v);
     return "OK";
   }),
+  del: vi.fn(async (...ks: string[]) => ks.filter((k) => store.delete(k)).length),
+  incrby: vi.fn(async (k: string, n: number) => {
+    counters.set(k, (counters.get(k) ?? 0) + n);
+    return counters.get(k)!;
+  }),
   pipeline: () => pipe,
 };
 
@@ -187,5 +192,20 @@ describe("fde-sim streaming route", () => {
     const { events } = await run();
     expect(fetchMock).not.toHaveBeenCalled();
     expect(events).toEqual([{ type: "error", data: { error: "over-budget" } }]);
+  });
+
+  it("stops calling a provider that keeps failing, without spending the day's budget", async () => {
+    const fetchMock = vi.fn(async () => new Response("down", { status: 503 }));
+    vi.stubGlobal("fetch", fetchMock);
+    // Two tries a run, so the third run reaches five failures in a row.
+    for (let i = 0; i < 3; i++) await run();
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+    const budgetKey = [...counters.keys()].find((k) => k.startsWith("budget:"))!;
+    const spent = counters.get(budgetKey);
+
+    const { events } = await run();
+    expect(fetchMock).toHaveBeenCalledTimes(6);
+    expect(events).toEqual([{ type: "error", data: { error: "circuit-open" } }]);
+    expect(counters.get(budgetKey)).toBe(spent);
   });
 });

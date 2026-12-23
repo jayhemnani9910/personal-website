@@ -4,6 +4,8 @@ import { clientKey } from "@/lib/client-ip";
 import { rateLimit } from "@/lib/ratelimit";
 import { dailyBudget } from "@/lib/ratelimit";
 import { defer } from "@/lib/defer";
+import { breakerAllows, breakerRecord, breakerState } from "@/lib/breaker";
+import { readSlo } from "@/lib/fde-slo";
 import { GEMINI_MODEL, buildGeminiBody, containsPromptLeak, simCacheKey } from "@/lib/fde-prompt";
 import { classifyStatus, readSimMetrics, recordSim, type SimFailure } from "@/lib/fde-metrics";
 import { JsonSectionExtractor } from "@/lib/json-sections";
@@ -355,10 +357,11 @@ export async function POST(request: NextRequest) {
         return NextResponse.json(cached, { headers: { "x-sim-cache": "hit" } });
     }
 
-    // No model configured ("no-runtime"), or today's run budget spent
-    // ("over-budget"): either way the console offers the closest prepared
-    // example, with copy that says which. The two are recorded separately.
-    const unavailable = (error: "no-runtime" | "over-budget") =>
+    // No model configured ("no-runtime"), the model failing repeatedly
+    // ("circuit-open"), or today's run budget spent ("over-budget"): each way
+    // the console offers the closest prepared example, with copy that says
+    // which. They are recorded separately.
+    const unavailable = (error: "no-runtime" | "circuit-open" | "over-budget") =>
         wantsStream
             ? sseResponse((send) => send({ type: "error", error }))
             : NextResponse.json({ error }, { status: 503 });
@@ -367,6 +370,11 @@ export async function POST(request: NextRequest) {
         console.error("[fde-sim] GEMINI_API_KEY is not set; live simulation is disabled");
         await defer(() => recordSim(getRedis(), { outcome: "no_runtime" }));
         return unavailable("no-runtime");
+    }
+    // Before the budget, so a run that never reaches the model does not spend it.
+    if (!(await breakerAllows(getRedis()))) {
+        await defer(() => recordSim(getRedis(), { outcome: "circuit_open" }));
+        return unavailable("circuit-open");
     }
     if ((await dailyBudget(getRedis(), "fde-sim", DAILY_RUNS)) === "exhausted") {
         console.error("[fde-sim] daily run budget spent; serving presets");
@@ -489,6 +497,7 @@ export async function POST(request: NextRequest) {
 
             if (!result.payload) {
                 send({ type: "error", error: failureCode(failures) });
+                await breakerRecord(getRedis(), false, failures);
                 await recordSim(getRedis(), {
                     outcome: "gave_up",
                     failures,
@@ -501,6 +510,7 @@ export async function POST(request: NextRequest) {
             }
 
             send({ type: "done" });
+            await breakerRecord(getRedis(), true, failures);
             await writeCache(key, result.payload);
             await recordSim(getRedis(), {
                 outcome: "ok",
@@ -525,6 +535,7 @@ export async function POST(request: NextRequest) {
         payload = await generate(attempt);
     }
     const latencyMs = Date.now() - startedAt;
+    await defer(() => breakerRecord(getRedis(), payload !== null, failures));
 
     if (!payload) {
         console.error(`[fde-sim] giving up (brief ${brief.length} chars, failures ${failures.join(",")})`);
@@ -548,24 +559,26 @@ export async function POST(request: NextRequest) {
  * store is configured (also the local-dev answer) or when the store fails.
  */
 export async function GET() {
-    let metrics: Awaited<ReturnType<typeof readSimMetrics>>;
+    const redis = getRedis();
+    if (!redis) {
+        return NextResponse.json({ error: "no-store" }, { status: 503 });
+    }
+    let body;
     try {
-        metrics = await readSimMetrics(getRedis());
+        const [metrics, slo, breaker] = await Promise.all([readSimMetrics(getRedis()), readSlo(redis), breakerState(redis)]);
+        body = { ...metrics, slo, breaker };
     } catch (err) {
         console.error("[fde-sim] metrics read failed:", err instanceof Error ? err.message : err);
         return NextResponse.json({ error: "store-unavailable" }, { status: 503 });
-    }
-    if (!metrics) {
-        return NextResponse.json({ error: "no-store" }, { status: 503 });
     }
     // Ten seconds, and both directions were wrong first. At 60 the CDN served a
     // minute-old body, which is exactly the wrong answer when the question is
     // "did the call I just made get counted": it cost a debugging session that
     // concluded the writes were broken when they were not. At 0, an
-    // unauthenticated GET doing five Redis reads has nothing bounding how often
+    // unauthenticated GET doing seven Redis reads has nothing bounding how often
     // it can be asked. Ten is fresh enough to answer that question and caps the
     // read rate at six a minute per region.
-    return NextResponse.json(metrics, {
+    return NextResponse.json(body, {
         headers: { "cache-control": "public, max-age=10" },
     });
 }

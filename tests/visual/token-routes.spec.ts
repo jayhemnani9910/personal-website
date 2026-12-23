@@ -20,6 +20,7 @@ const ROUTES = [
   { path: "/lab", name: "lab", why: "the tablist" },
   { path: "/resume", name: "resume", why: "the About page, whose CSS a bad ignore pattern once hid entirely" },
   { path: "/oss", name: "oss", why: "the repo cards and their top picks" },
+  { path: "/how-it-works", name: "how-it-works", why: "the request path and the pattern rows" },
   { path: "/oss/modular-modular", name: "oss-repo", why: "a repo's write-ups, with the landed-commit links" },
 ] as const;
 

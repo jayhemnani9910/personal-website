@@ -219,6 +219,15 @@ describe("FdeConsole error messages", () => {
     expect(screen.getByRole("alert").textContent).not.toMatch(/more specific brief/i);
   });
 
+  it("says live runs are paused when the breaker is open, and offers an example", async () => {
+    mockStream([frame("error", { error: "circuit-open" })]);
+    render(<FdeConsole />);
+    submit("a support team drowning in tickets");
+
+    await waitFor(() => expect(screen.getByRole("alert").textContent).toMatch(/live runs are paused/i));
+    expect(screen.getByRole("button", { name: /closest prepared example/i })).toBeTruthy();
+  });
+
   it("names the length limit on a bad-input answer", async () => {
     mockFetch(400, { error: "bad-input" });
     render(<FdeConsole />);
