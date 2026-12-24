@@ -1,0 +1,15 @@
+{
+  "repo": "dense-analysis/ale",
+  "about": "A Vim and Neovim plugin that runs linters and fixers as you type.",
+  "stars": 14027,
+  "prs": [
+    {
+      "number": 5175,
+      "merged": "2026-12-19",
+      "title": "Python lint marks land on the right spot",
+      "broken": "On lines with accented or other non-English letters, ruff and pycodestyle warnings were marked a few characters off.",
+      "changed": "Their columns are now converted the same way as other Python linters.",
+      "matters": "Warnings point at the actual problem in any language."
+    }
+  ]
+}

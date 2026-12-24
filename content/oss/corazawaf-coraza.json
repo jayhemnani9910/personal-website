@@ -1,0 +1,23 @@
+{
+  "repo": "corazawaf/coraza",
+  "about": "A web application firewall library for Go, compatible with ModSecurity rules.",
+  "stars": 4138,
+  "prs": [
+    {
+      "number": 1859,
+      "merged": "2026-12-17",
+      "title": "Audit logs include their header by default",
+      "broken": "With default settings, audit log records had no header with the time, transaction ID and addresses, and no end marker.",
+      "changed": "The default audit log parts now include the header and end marker, as documented.",
+      "matters": "Audit logs carry the details needed to trace a request."
+    },
+    {
+      "number": 1862,
+      "merged": "2026-12-17",
+      "title": "Audit log settings from code are checked",
+      "broken": "Audit log parts set from Go code were accepted without checks, so records could miss their header and end marker.",
+      "changed": "These settings now follow the same rules as the config file, and a bad list is an error.",
+      "matters": "Every audit record has the parts log tools rely on."
+    }
+  ]
+}

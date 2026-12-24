@@ -10,6 +10,14 @@
       "broken": "Fake Czech and Slovak birth numbers picked the month apart from the day, so about 1 in 80 had dates like 31 September and failed a real check. Years ending in 00 lost a digit.",
       "changed": "The month now comes from a real birth date, and the number is padded correctly.",
       "matters": "Tests that check these numbers stop failing at random."
+    },
+    {
+      "number": 2526,
+      "merged": "2026-12-17",
+      "title": "Fake Aadhaar numbers pass validation",
+      "broken": "Fake Indian Aadhaar numbers used the wrong check digit and could start with 1, so most failed real validators.",
+      "changed": "They now use the correct checksum and start with 2 to 9.",
+      "matters": "Test data works with code that validates Aadhaar numbers."
     }
   ]
 }

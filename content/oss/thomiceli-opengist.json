@@ -1,0 +1,15 @@
+{
+  "repo": "thomiceli/opengist",
+  "about": "A self-hosted pastebin powered by Git, like a private GitHub Gist.",
+  "stars": 3450,
+  "prs": [
+    {
+      "number": 853,
+      "merged": "2026-12-22",
+      "title": "Search finds text next to images",
+      "broken": "Text files that came after an image in the same gist could not be found by search.",
+      "changed": "Images and other binary files are no longer mixed into the searchable text.",
+      "matters": "Notes are found no matter what else is in the gist."
+    }
+  ]
+}

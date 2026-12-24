@@ -18,6 +18,14 @@
       "broken": "The options to follow a redirect only within the same site or the same protocol never followed any redirect at all.",
       "changed": "Redirects are now compared properly with the original address, and short relative ones work too.",
       "matters": "These options do what their names say."
+    },
+    {
+      "number": 454,
+      "merged": "2026-12-23",
+      "title": "Logins keep cookies across redirects",
+      "broken": "After a login that redirects to a short link like /dashboard, the session cookie and basic auth were dropped.",
+      "changed": "Same-site checks now use the full redirect address, so short links count as the same site.",
+      "matters": "Logins and authenticated requests survive normal redirects."
     }
   ]
 }

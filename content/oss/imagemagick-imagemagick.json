@@ -10,6 +10,14 @@
       "broken": "PNG files with 16 colors or fewer changed color when converted to some other formats. A dark red could turn into pure red.",
       "changed": "The color depth is now taken from the palette colors, not from the size of the palette.",
       "matters": "Files shrunk by common PNG tools convert with the colors they had."
+    },
+    {
+      "number": 9150,
+      "merged": "2026-12-21",
+      "title": "Animated PNGs keep their exact pixels",
+      "broken": "Saving an animated PNG quietly ran each frame through a lossy format, so edges got blocky and colors shifted.",
+      "changed": "Frames are now passed through a lossless format on the way to animated PNG.",
+      "matters": "An animated PNG looks exactly like the frames it was made from."
     }
   ]
 }

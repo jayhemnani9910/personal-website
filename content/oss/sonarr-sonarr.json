@@ -10,6 +10,14 @@
       "broken": "When a web address sat inside a JSON body, its API key was written to the logs in plain text.",
       "changed": "The log cleaner now also spots keys in that escaped form.",
       "matters": "Logs people share for support no longer leak their indexer keys."
+    },
+    {
+      "number": 9409,
+      "merged": "2026-12-20",
+      "title": "Slack webhook links stay out of the logs",
+      "broken": "When a Slack notification failed, the full webhook link was written to the log. Anyone with that link can post to the channel.",
+      "changed": "Slack webhook links are now hidden in logs, like Discord and Telegram secrets already were.",
+      "matters": "Sharing logs for support no longer leaks a Slack secret."
     }
   ]
 }
