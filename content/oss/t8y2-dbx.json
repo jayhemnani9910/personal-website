@@ -1,0 +1,15 @@
+{
+  "repo": "t8y2/dbx",
+  "about": "A lightweight desktop and web client for 100+ databases.",
+  "stars": 34489,
+  "prs": [
+    {
+      "number": 15265,
+      "merged": "2026-12-24",
+      "title": "SQLite scripts with triggers run",
+      "broken": "Running a SQLite script with a trigger stopped with an incomplete input error, because the trigger was cut at its inner semicolons.",
+      "changed": "Trigger bodies now stay together until their END, in the runner and the editor.",
+      "matters": "Schema scripts with triggers run in one go."
+    }
+  ]
+}

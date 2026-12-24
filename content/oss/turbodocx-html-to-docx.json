@@ -1,0 +1,23 @@
+{
+  "repo": "TurboDocx/html-to-docx",
+  "about": "A JavaScript library that turns HTML into Word documents.",
+  "stars": 240,
+  "prs": [
+    {
+      "number": 274,
+      "merged": "2026-12-24",
+      "title": "Code blocks keep their lines",
+      "broken": "A multi-line code block turned into one long line in Word and LibreOffice.",
+      "changed": "Lines inside code blocks are now written as real line breaks when browser layout is on.",
+      "matters": "Code samples in generated documents look like code."
+    },
+    {
+      "number": 275,
+      "merged": "2026-12-24",
+      "title": "Line breaks in code blocks make valid files",
+      "broken": "A line break inside a code block was written in a place Word does not allow, making the document invalid.",
+      "changed": "The break is now wrapped the way Word expects, like other line breaks already were.",
+      "matters": "Documents with code blocks open cleanly."
+    }
+  ]
+}

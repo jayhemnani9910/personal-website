@@ -45,6 +45,14 @@
       "broken": "Merging files side by side with pr ignored the chosen separator and width, always padding columns and joining them with a tab.",
       "changed": "Merge mode now uses the separator and width options the way GNU pr does.",
       "matters": "A common way to join files line by line, like with a comma, works again."
+    },
+    {
+      "number": 16237,
+      "merged": "2026-12-24",
+      "title": "Sort and ls ignore symbols like GNU",
+      "broken": "In a UTF-8 locale, names starting with symbols like + or ~ sorted ahead of letters and numbers, unlike GNU.",
+      "changed": "These symbols are now ignored at the first sorting level, like punctuation.",
+      "matters": "Sorted output matches the GNU tools people script against."
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "repo": "agronholm/sqlacodegen",
+  "about": "A tool that reads a database and writes SQLAlchemy model code for it.",
+  "stars": 2375,
+  "prs": [
+    {
+      "number": 492,
+      "merged": "2026-12-23",
+      "title": "Columns named uuid or datetime no longer break models",
+      "broken": "A table with a column named uuid, datetime or decimal produced model code that crashed on import.",
+      "changed": "Such columns now get a safe attribute name that does not clash with the module of the same name.",
+      "matters": "Generated models load without hand fixes."
+    },
+    {
+      "number": 493,
+      "merged": "2026-12-23",
+      "title": "Expression indexes keep their expressions",
+      "broken": "Indexes on expressions like lower(email) lost the expression, so recreating the tables failed or made the wrong index.",
+      "changed": "The index expressions are now written into the generated code.",
+      "matters": "Rules like case-insensitive unique emails survive the round trip."
+    }
+  ]
+}

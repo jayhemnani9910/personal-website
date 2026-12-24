@@ -9,7 +9,8 @@
       "title": "Removed Android permissions no longer block a release",
       "broken": "The checker flagged a permission even on the line that removes it. Apps that stripped risky permissions were still marked blocked.",
       "changed": "I made four permission checks read each manifest entry and skip ones marked for removal.",
-      "matters": "Apps that drop risky permissions pass instead of being blocked by mistake."
+      "matters": "Apps that drop risky permissions pass instead of being blocked by mistake.",
+      "top": true
     },
     {
       "number": 2458,
@@ -17,7 +18,25 @@
       "title": "A URL helper no longer looks like an outside payment system",
       "broken": "The checker blocked any app whose dependencies included a small Braintree URL helper, which many diagram and markdown tools pull in, as if the app took payments outside the store.",
       "changed": "I made the two payment checks look for Braintree's real payment libraries instead of any mention of the name.",
-      "matters": "Apps that only render diagrams or markdown pass instead of being blocked, without turning the check off."
+      "matters": "Apps that only render diagrams or markdown pass instead of being blocked, without turning the check off.",
+      "top": true
+    },
+    {
+      "number": 2494,
+      "merged": "2026-12-22",
+      "title": "Striped designs are not flagged as payments",
+      "broken": "Names like StripesBackground or StripedRow were mistaken for the Stripe payment SDK, blocking apps with no payment code.",
+      "changed": "The check now matches the Stripe SDK itself, not words that start with Stripe.",
+      "matters": "Apps are not falsely blocked over a background pattern.",
+      "top": true
+    },
+    {
+      "number": 2495,
+      "merged": "2026-12-22",
+      "title": "More account deletion screens are recognized",
+      "broken": "Apps that named their deletion screen something like AccountDeletionWebview were reported as having no way to delete an account.",
+      "changed": "The check now knows more common names for the account deletion flow.",
+      "matters": "Fewer false critical findings for apps that follow Apple's rule."
     }
   ]
 }

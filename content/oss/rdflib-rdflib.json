@@ -1,0 +1,23 @@
+{
+  "repo": "RDFLib/rdflib",
+  "about": "A Python library for working with RDF data and SPARQL queries.",
+  "stars": 2586,
+  "prs": [
+    {
+      "number": 3651,
+      "merged": "2026-12-19",
+      "title": "Not-a-number counts as false in queries",
+      "broken": "A query filter treated a NaN value as true, so rows with a NaN score passed a filter they should fail.",
+      "changed": "NaN now counts as false, as the SPARQL standard says.",
+      "matters": "Filters on numeric data return the right rows."
+    },
+    {
+      "number": 3697,
+      "merged": "2026-12-21",
+      "title": "Number filters skip text values",
+      "broken": "A filter for ages over 26 also let through text values such as n/a, because text sorted after numbers.",
+      "changed": "Comparing a number with text with greater-than or less-than is now an error that drops the row, as the standard says.",
+      "matters": "Numeric filters return only numbers, even when some values are stored as text."
+    }
+  ]
+}
