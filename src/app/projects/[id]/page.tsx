@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/page-metadata";
 import { getAllProjects, getProject } from "@/lib/content";
 import { ProjectDetail, type DeepDiveProse } from "@/components/ProjectDetail";
+import { LiveProject } from "@/components/project/LiveProject";
+import { SHOWCASE_PROJECTS } from "@/lib/showcase";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ViewCounter } from "@/components/ViewCounter";
@@ -47,8 +49,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
         notFound();
     }
 
-    // Every project renders through the same template now; the old
-    // tabbed ProjectShowcase path is gone. Order and neighbours come from
+    // Every project renders through ProjectDetail, except one whose showcase
+    // config has `live`: its page is the demo, through LiveProject. Order and neighbours come from
     // the same priority-then-id sort the work index uses, so the "01 / N"
     // counter and the next-project footer agree with what /projects shows.
     const allProjects = await getAllProjects();
@@ -56,6 +58,8 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
     const total = allProjects.length;
     const nextIndex = (index + 1) % total;
     const next = allProjects[nextIndex];
+    const nextProject = { id: next.id, title: next.title, index: nextIndex + 1 };
+    const live = SHOWCASE_PROJECTS[id]?.live;
 
     const overview = project.content.trim() ? (
         <MDXRemote source={project.content} components={overviewComponents} />
@@ -77,12 +81,11 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
         <>
             <SiteHeader meta={meta} />
             <main id="main-content" className="bg-tr-bg text-tr-text">
-                <ProjectDetail
-                    project={project}
-                    overview={overview}
-                    prose={prose}
-                    nextProject={{ id: next.id, title: next.title, index: nextIndex + 1 }}
-                />
+                {live ? (
+                    <LiveProject project={project} live={live} nextProject={nextProject} />
+                ) : (
+                    <ProjectDetail project={project} overview={overview} prose={prose} nextProject={nextProject} />
+                )}
                 <div className={`${WRAP} ${SHELL} flex justify-end pb-6`}>
                     <ViewCounter slug={id} />
                 </div>

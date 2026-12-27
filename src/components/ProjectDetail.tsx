@@ -1,11 +1,11 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import type { Project } from "@/lib/definitions";
 import { SHOWCASE_PROJECTS } from "@/lib/showcase";
 import { CodeBlock } from "./CodeBlock";
 import { ComparisonSlider } from "./project/ComparisonSlider";
 import { DataFlowStrip } from "./project/DataFlowStrip";
-import { BTN, CARD, H1, H2, HAND, LABEL, LEDE, MONO, SHELL, WRAP, pad } from "./desk";
+import { ProjectBreadcrumb, ProjectPager, type NeighborProject } from "./project/ProjectNav";
+import { CARD, H1, H2, HAND, LABEL, LEDE, MONO, SHELL, WRAP, pad } from "./desk";
 
 // Markdown prose from a deep-dive string (lists, bold, the odd fenced block).
 // Inline code is a paper chip; a fenced block is an ink panel, like CodeBlock.
@@ -22,7 +22,6 @@ import type { ComponentObj, DataFlowStep } from "./project/DataFlowStrip";
 const HAND_MAX = 160;
 
 type MetricObj = { value: string; label: string; context?: string };
-type NeighborProject = { id: string; title: string; index: number };
 
 /**
  * The deep-dive sections that are authored as one markdown string rather than
@@ -123,13 +122,7 @@ export function ProjectDetail({
 
   return (
     <>
-      {/* ── Breadcrumb ── */}
-      <nav aria-label="Breadcrumb" className={`${WRAP} ${SHELL} pt-[clamp(32px,5vw,56px)] ${MONO} text-[13px] text-tr-text-faint`}>
-        <Link href="/projects" className="text-tr-text-faint underline">
-          /work
-        </Link>
-        <span> / {project.id}</span>
-      </nav>
+      <ProjectBreadcrumb id={project.id} />
 
       {/* ── Hero ── */}
       <header
@@ -503,21 +496,7 @@ export function ProjectDetail({
         </Ruled>
       )}
 
-      {/* ── Prev / next ── */}
-      <footer className={`${WRAP} ${SHELL}`}>
-        <div className={`${RULE} flex flex-wrap items-center justify-between gap-4 py-8`}>
-          <Link href="/projects" className={BTN}>
-            ← all work
-          </Link>
-
-          <Link href={`/projects/${nextProject.id}`} className={`${BTN} min-w-0`}>
-            <span className={`${MONO} shrink-0 text-[11px] font-normal tracking-[0.08em] text-tr-text-faint`}>
-              NEXT · {pad(nextProject.index)}
-            </span>
-            <span className="min-w-0 [text-wrap:balance]">{nextProject.title} →</span>
-          </Link>
-        </div>
-      </footer>
+      <ProjectPager next={nextProject} />
     </>
   );
 }
