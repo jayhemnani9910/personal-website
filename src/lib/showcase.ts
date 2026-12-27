@@ -1,5 +1,5 @@
-// Per-project extras for the project page: an architecture diagram (`arch`)
-// and a demo block (`demo`), both rendered by ProjectDetail. Plain module (no
+// Per-project extras for the project page: a demo block (`demo`) inside
+// ProjectDetail, or a whole demo-first page (`live`), drawn by LiveProject. Plain module (no
 // "use client") so server components can read it without RSC turning it into
 // a client reference.
 
@@ -24,11 +24,32 @@ export type ShowcaseDemo =
       sample: { tool: string; request: string; response: string };
     };
 
+/** The working pieces LiveProject can put on a page. */
+export type LiveVisual = "cube-demo" | "cube-steps" | "cube-flow" | "cube-averages" | "cube-previews";
+
+/** Replaces the whole write-up with a working demo and one line per section. */
+export type LiveShowcase = {
+  hero: LiveVisual;
+  sections: { visual: LiveVisual; title: string; line: string }[];
+};
+
 export type ShowcaseConfig = {
   demo?: ShowcaseDemo;
+  live?: LiveShowcase;
 };
 
 export const SHOWCASE_PROJECTS: Record<string, ShowcaseConfig> = {
+  "rubiks-timer": {
+    live: {
+      hero: "cube-demo",
+      sections: [
+        { visual: "cube-steps", title: "Scramble, step by step.", line: "Click any move to see how the cube should look at that point." },
+        { visual: "cube-flow", title: "How a solve flows.", line: "Every solve goes through the same five stages, and the next scramble is ready right after." },
+        { visual: "cube-averages", title: "How averages work.", line: "Of your last five times, the best and the worst drop out." },
+        { visual: "cube-previews", title: "Only in the full app.", line: "It also works offline, with no account." },
+      ],
+    },
+  },
   "fifa-soccer-ds": {
     demo: {
       kind: "compare",
